@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Fostering Inclusive, Interactive, and Collaborative Learning with IKRAA Features</dcvalue>
+  <dcvalue element="contributor" qualifier="author">El Azhari, Khadija</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Hilal, Imane</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Daoudi, Najima</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Ajhoun, Rachida</dcvalue>
+  <dcvalue element="date" qualifier="issued">2024</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1109/aiccsa63423.2024.10912541</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1109/aiccsa63423.2024.10912541</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">El Azhari, Khadija; Hilal, Imane; Daoudi, Najima; Ajhoun, Rachida (2024). Fostering Inclusive, Interactive, and Collaborative Learning with IKRAA Features. 2024 IEEE/ACS 21st International Conference on Computer Systems and Applications (AICCSA). p. 1-6. https://doi.org/10.1109/aiccsa63423.2024.10912541</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-0082-5438</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-4668-3068</dcvalue>
+  <dcvalue element="description" qualifier="abstract">In recent years, the field of education has undergone a significant transformation, moving from traditional classrooms to virtual learning environments. This shift has involved various actors working together to develop educational materials, support learners, and address technical challenges. However, several major issues remain: the availability of tutors and teachers to respond to learner inquiries, the reliability of information from numerous online sources, learners' limited interaction with peers, the lack of human engagement within the virtual learning environment, and high dropout rates among learners. Therefore, additional efforts are required to support these actors throughout the distance learning process. This paper tackles these challenges by introducing IKRAA, an inclusive and collaborative educational system based on Artificial (AI) technologies, including three main services: IkraaBot, IkraaCL, and IkraaChat. These services are designed to promote inclusive interaction, foster collaboration, and support learners regardless of their differences. The proposed system not only provides reliable information but also fosters a rich, engaging learning experience.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle</dcvalue>
+  <dcvalue element="subject" qualifier="none">inclusive learning</dcvalue>
+  <dcvalue element="subject" qualifier="none">cooperative learning</dcvalue>
+  <dcvalue element="subject" qualifier="none">virtual learning environments</dcvalue>
+  <dcvalue element="subject" qualifier="none">distance education</dcvalue>
+  <dcvalue element="subject" qualifier="none">artificial intelligence in education</dcvalue>
+  <dcvalue element="subject" qualifier="none">chatbots</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">2024 IEEE/ACS 21st International Conference on Computer Systems and Applications (AICCSA)</dcvalue>
+  <dcvalue element="source" qualifier="none">2024 IEEE/ACS 21st International Conference on Computer Systems and Applications (AICCSA)</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

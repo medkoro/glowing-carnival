@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">An Intelligent Decision-Oriented Framework for Managing Digital Strategies through Enterprise Architecture</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Jalidy, Assia</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Houari, Meryeme El</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Haloui, M’Barek El</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Ettaki, Badia</dcvalue>
+  <dcvalue element="date" qualifier="issued">2026</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1109/iraset68627.2026.11538650</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1109/iraset68627.2026.11538650</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Jalidy, Assia; Houari, Meryeme El; Haloui, M’Barek El; Ettaki, Badia (2026). An Intelligent Decision-Oriented Framework for Managing Digital Strategies through Enterprise Architecture. 2026 6th International Conference on Innovative Research in Applied Science, Engineering and Technology (IRASET). p. 1-8. https://doi.org/10.1109/iraset68627.2026.11538650</dcvalue>
+  <dcvalue element="description" qualifier="abstract">In the context of digital transformation, organizations operate in dynamic environments where strategic objectives continuously evolve. However, Enterprise Architecture (EA) is still commonly treated as a static practice, mainly focused on documenting and aligning information systems with predefined strategies. This limitation reduces the ability of organizations to respond effectively to ongoing strategic changes. This paper addresses the problem of dynamic strategy handling within EA from a decision-oriented perspective. We propose a conceptual framework that integrates strategy as a dynamic and evolving element within EA to support informed architectural decision making. The framework establishes structured links between strategic changes, architectural elements, and decision criteria through an iterative feedback mechanism. ArchiMate is used as a modeling support to illustrate and structure the proposed framework. The proposed method demonstrates how EA can support strategic adaptation by making it possible to analyze architectural consequences of changing strategic inputs. In this way, the proposed framework opens perspectives for more intelligent and adaptive EA practices, and provides a conceptual basis for future intelligent decision-support agents.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle</dcvalue>
+  <dcvalue element="subject" qualifier="none">enterprise architecture</dcvalue>
+  <dcvalue element="subject" qualifier="none">digital strategy</dcvalue>
+  <dcvalue element="subject" qualifier="none">architectural decision-making</dcvalue>
+  <dcvalue element="subject" qualifier="none">strategic adaptation</dcvalue>
+  <dcvalue element="subject" qualifier="none">ArchiMate</dcvalue>
+  <dcvalue element="subject" qualifier="none">decision support</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">2026 6th International Conference on Innovative Research in Applied Science, Engineering and Technology (IRASET)</dcvalue>
+  <dcvalue element="source" qualifier="none">2026 6th International Conference on Innovative Research in Applied Science, Engineering and Technology (IRASET)</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

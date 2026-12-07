@@ -1,0 +1,24 @@
+networks:
+  dspacenet:
+    name: esi_dspacenet
+    external: true
+
+services:
+  dspace-cli:
+    image: dspace/dspace-cli:dspace-10.1
+    container_name: esi-dspace-cli
+    environment:
+      db__P__url: jdbc:postgresql://dspacedb:5432/dspace
+      solr__P__server: http://dspacesolr:8983/solr
+      dspace__P__server__P__url: http://localhost:8081/server
+      dspace__P__ui__P__url: http://localhost:4000
+    networks:
+      - dspacenet
+    volumes:
+      - assetstore:/dspace/assetstore
+      - ../import:/import
+
+volumes:
+  assetstore:
+    external: true
+    name: esi_assetstore

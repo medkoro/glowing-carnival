@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">An Annotated Dataset for Sentence Classification from Educational Problem Sets</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Benghachoua, Widad</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Afifi, Nadia</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Hilal, Imane</dcvalue>
+  <dcvalue element="date" qualifier="issued">2026</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.3390/data11100280</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.3390/data11100280</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Benghachoua, Widad; Afifi, Nadia; Hilal, Imane (2026). An Annotated Dataset for Sentence Classification from Educational Problem Sets. Data. Vol. 11(10), p. 280. https://doi.org/10.3390/data11100280</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-0082-5438</dcvalue>
+  <dcvalue element="description" qualifier="abstract">High-quality, annotated datasets are crucial for enhancing the application of natural language processing tasks. Nevertheless, in the educational domain, they are limited compared to the vast amount of learning content. In the context of smart learning environments, game-based learning and artificial intelligence technologies enable the development of interactive and engaging learning experiences. In this paper, we provide an annotated dataset for sentence classification from educational problem sets to automate educational content structuring. The initial collection was extracted from the Vaia platform, including 13 disciplines with 91,590 problem sets. A subset of 1678 problem sets was manually labeled using the Doccano tool. Our annotation schema includes four sentence categories: Background, Given Data, Instruction, and Question, which represent the required components of educational problem sets and support escape game design applications. To validate our dataset, deep learning models are tested on the proposed dataset to provide a comparative study. The results demonstrate that a simple transformer architecture, the BERT classifier, achieved the best overall performance with a Macro F1-score of 0.94.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">sentence classification</dcvalue>
+  <dcvalue element="subject" qualifier="none">annotated dataset</dcvalue>
+  <dcvalue element="subject" qualifier="none">game-based learning</dcvalue>
+  <dcvalue element="subject" qualifier="none">BERT</dcvalue>
+  <dcvalue element="subject" qualifier="none">annotation scheme</dcvalue>
+  <dcvalue element="subject" qualifier="none">smart learning environments</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Data</dcvalue>
+  <dcvalue element="source" qualifier="none">Data</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY (PDF autorisé)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

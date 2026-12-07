@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Organizational Intelligence: Ontological Modeling of Skills</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Daoudi, Najima</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Nabigh, Majda</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Hilal, Imane</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Rahimi, Hasnae</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Atiki, Fatima Zahra</dcvalue>
+  <dcvalue element="date" qualifier="issued">2020</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.3991/ijac.v13i1.10589</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.3991/ijac.v13i1.10589</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Daoudi, Najima; Nabigh, Majda; Hilal, Imane; Rahimi, Hasnae; Atiki, Fatima Zahra (2020). Organizational Intelligence: Ontological Modeling of Skills. International Journal of Advanced Corporate Learning (iJAC). Vol. 13(1), p. 4. https://doi.org/10.3991/ijac.v13i1.10589</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-0082-5438</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-4668-3068</dcvalue>
+  <dcvalue element="description" qualifier="abstract">In both the private and public sectors, human resource management processes face considerable challenges in terms of skills management within organizations. In fact, during the recruitment process, it is difficult to find the right profile for certain functions. To cope with this constraint and thus streamline this process, organizations tend to implement intelligent management of jobs and skills. Most systems of matching a job with a profile face the difficulty of developing and maintaining resources specific to each field. In view of this, ontologies are not only a tool for professional management and strategic management of human resources, but they also make it possible to base the relationship between the couple job / profile. Thus, we propose a construction approach of three ontologies that will play a key role in knowledge management in the context of the Secrétariat Chargé De L’eau but which remains valid for later use in broader contexts.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe ITS</dcvalue>
+  <dcvalue element="subject" qualifier="none">organizational intelligence</dcvalue>
+  <dcvalue element="subject" qualifier="none">skills management</dcvalue>
+  <dcvalue element="subject" qualifier="none">human resource management</dcvalue>
+  <dcvalue element="subject" qualifier="none">recruitment</dcvalue>
+  <dcvalue element="subject" qualifier="none">knowledge management</dcvalue>
+  <dcvalue element="subject" qualifier="none">ontology construction</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">International Journal of Advanced Corporate Learning (iJAC)</dcvalue>
+  <dcvalue element="source" qualifier="none">International Journal of Advanced Corporate Learning (iJAC)</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY (PDF autorisé)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

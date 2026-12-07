@@ -1,0 +1,20 @@
+{
+  "date_generation": "2026-12-06T10:08:09",
+  "notices": 70,
+  "avec_doi": 68,
+  "pdf_telecharges": 4,
+  "lots": {
+    "LyRICA_Articles_scientifiques": 20,
+    "LyRICA_Communications": 22,
+    "LyRICA_Ouvrages_et_chapitres": 3,
+    "MIKS_Articles_scientifiques": 13,
+    "MIKS_Communications": 9,
+    "MIKS_Ouvrages_et_chapitres": 1,
+    "MIKS_Theses_et_memoires": 1,
+    "LyRICA_Theses_et_memoires": 1
+  },
+  "doi_non_trouves": [
+    "10.34874/imist.prsm/jis-v25i2.66324"
+  ],
+  "oa_notices": 39
+}

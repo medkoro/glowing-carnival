@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Supervised classification by thresholds: Application to automated text categorization and opinion mining</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Cherif, Walid</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Madani, Abdellah</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Kissi, Mohamed</dcvalue>
+  <dcvalue element="date" qualifier="issued">2021</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1002/cpe.6613</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1002/cpe.6613</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Cherif, Walid; Madani, Abdellah; Kissi, Mohamed (2021). Supervised classification by thresholds: Application to automated text categorization and opinion mining. Concurrency and Computation: Practice and Experience. Vol. 34(4). https://doi.org/10.1002/cpe.6613</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Over recent years, the world has experienced explosive growth in the volume of textual data, which makes a manual analysis impossible. Machine learning techniques provided an effective solution to this problem. Due to its capacity to organize the huge and varied amounts of data, it offered valuable insights and it has become an emerging investigative field for the research community. Classification techniques are used to classify data into different classes according to desired criteria. By their simplicity, they give rise to a variety of applications: automated text categorization, opinion mining, and so forth. These processes go through three stages: text representation, features extraction, and the classification process; they still face many difficulties due both to the complex nature of text databases and to the high dimensionality of texts representations. This article presents a new classification approach that learns to classify texts from the most reliable features more accurately. The added advantage of the proposed approach is that it automatically classifies a text without necessarily processing all its features. The experimental results showed that this new classification by thresholds outperforms the state‐of‐the‐art methods. As a result, the obtained f‐measure on automatic text categorization was 95.06% while it is lower on opinion mining.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe MERIDIAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">supervised classification</dcvalue>
+  <dcvalue element="subject" qualifier="none">threshold-based classification</dcvalue>
+  <dcvalue element="subject" qualifier="none">sentiment analysis</dcvalue>
+  <dcvalue element="subject" qualifier="none">text representation</dcvalue>
+  <dcvalue element="subject" qualifier="none">feature extraction</dcvalue>
+  <dcvalue element="subject" qualifier="none">high-dimensional text data</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Concurrency and Computation: Practice and Experience</dcvalue>
+  <dcvalue element="source" qualifier="none">Concurrency and Computation: Practice and Experience</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

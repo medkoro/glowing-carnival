@@ -1,0 +1,38 @@
+The script has started
+Destination collections:
+Owning Collection: Ouvrages et chapitres
+	Loading dublin core from /import/saf/MIKS_Ouvrages_et_chapitres/item_0001/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: The LAFBAH AI Framework for a Transformative National AI Strategy: Enhancing Morocco’s Competitiveness and Strategic Intelligence
+	Schema: dc Element: contributor Qualifier: author Value: Lafram, Abdelmjid
+	Schema: dc Element: contributor Qualifier: author Value: Bahji, Salah Eddine
+	Schema: dc Element: date Qualifier: issued Value: 2025
+	Schema: dc Element: type Qualifier: none Value: Chapitre d’ouvrage
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1142/9781800616578_0014
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1142/9781800616578_0014
+	Schema: dc Element: identifier Qualifier: citation Value: Lafram, Abdelmjid; Bahji, Salah Eddine (2025). The LAFBAH AI Framework for a Transformative National AI Strategy: Enhancing Morocco’s Competitiveness and Strategic Intelligence. AI-Driven Revolution. p. 321-349. https://doi.org/10.1142/9781800616578_0014
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-0091-7914
+	Schema: dc Element: description Qualifier: abstract Value: What are the structural and transformational impacts of a national Artificial Intelligence (AI) strategy on the competitiveness and strategic intelligence of countries? This is the central question that we try to answer by focusing on the Moroccan context. Thus, this chapter attempts to explore this question by presenting our conceptual model called the “LAFBAH AI Framework” in an integrated, structured, and innovative approach for the implementation of a holistic, visionary, ethical, and impactful national AI strategy in Morocco. This framework is divided into leadership and vision, agile and accountable governance, future-ready skills and talent development, broad-based collaboration, advanced data and infrastructures, and human-centered approach. It aims to achieve strategic goals called the 5S: Smartness of Strategic State, Sovereignty, Security, Soft Power, and Sustainability. It sheds light on the strategic role of the state in its prospective vision, the competitive and structuring dimensions of public policies, and the design of sectoral strategies boosted by the transformative potential of AI. Our conceptual model is the result of a reflection supported by a mixed methodological triangulation approach. It is based on an in-depth analysis of the best global practices relating to national AI policies and strategies. In addition, a focus was placed on the impact of AI on the competitiveness and strategic intelligence of countries. By combining interviews with confirmed experts in the field of AI and a systemic approach, we diagnosed the Moroccan AI ecosystem in terms of actors and initiatives by addressing the major challenges and opportunities for an impactful, ethical, responsible, safe, and trusted AI…
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe CIAS
+	Schema: dc Element: subject Qualifier: none Value: national AI strategy
+	Schema: dc Element: subject Qualifier: none Value: AI governance
+	Schema: dc Element: subject Qualifier: none Value: AI policy
+	Schema: dc Element: subject Qualifier: none Value: national competitiveness
+	Schema: dc Element: subject Qualifier: none Value: strategic intelligence
+	Schema: dc Element: subject Qualifier: none Value: human-centered AI
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: AI-Driven Revolution
+	Schema: dc Element: source Qualifier: none Value: AI-Driven Revolution
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Ouvrages_et_chapitres/item_0001/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+0 item_0001
+Started: 2026-12-06T10:16:54.235161777Z
+Ended: 2026-12-06T10:16:58.627704737Z
+Elapsed time: 4 secs (4392 msecs)
+The script has completed
+time="2026-12-06T10:16:47Z" level=warning msg="Found orphan containers (esi-dspace-angular, esi-dspace, esi-dspacedb, esi-dspacesolr) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container esi-dspace-cli-run-57d62a86694f Creating 
+ Container esi-dspace-cli-run-57d62a86694f Created 

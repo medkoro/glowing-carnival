@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Artificial Intelligence, Strategic Foresight, and Competitive Intelligence: Towards Convergence for Morocco’s Augmented Competitiveness</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Lafram, Abdelmjid</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Bahji, Salah Eddine</dcvalue>
+  <dcvalue element="date" qualifier="issued">2025</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.34190/ecmlg.21.1.4130</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.34190/ecmlg.21.1.4130</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Lafram, Abdelmjid; Bahji, Salah Eddine (2025). Artificial Intelligence, Strategic Foresight, and Competitive Intelligence: Towards Convergence for Morocco’s Augmented Competitiveness. European Conference on Management Leadership and Governance. Vol. 21(1), p. 160-168. https://doi.org/10.34190/ecmlg.21.1.4130</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-0091-7914</dcvalue>
+  <dcvalue element="description" qualifier="abstract">This paper explores how Artificial Intelligence, Strategic Foresight and Competitive Intelligence convergence can significantly contribute to enhancing Morocco’s national competitiveness, transformational growth, and consequently, placing the new development model within a new AI-driven paradigm by converging different intelligences to serve competitiveness, performance, sovereignty, resilience, and Morocco's strategic and digital transformation. To this end, we adopted a mixed approach, combining a literature review, semi-structured interviews with experts and professionals in these fields, a benchmark of best practices for converging this triptych of AI, strategic foresight and competitive intelligence, and conceptual and systemic modelling that operationalizes this convergence across the entire Moroccan foresight and intelligence ecosystem. Thus, we proposed the LOUMAR Framework as part of a holistic, inclusive and convergent-oriented approach designed to harness the largely untapped synergistic potential between artificial intelligence, strategic foresight and competitive intelligence. This strategic and integrative model is based on six key levers, primarily focusing on Leadership and strategic vision, Organizing the National augmented foresight and intelligence ecosystem, Utilizing AI-enhanced competitive intelligence, Modelling AI-driven strategic foresight, Advancing AI-powered and intelligence-driven transformation, Resilience, realignment and continuous evaluation…</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe CIAS</dcvalue>
+  <dcvalue element="subject" qualifier="none">artificial intelligence</dcvalue>
+  <dcvalue element="subject" qualifier="none">strategic foresight</dcvalue>
+  <dcvalue element="subject" qualifier="none">competitive intelligence</dcvalue>
+  <dcvalue element="subject" qualifier="none">national competitiveness</dcvalue>
+  <dcvalue element="subject" qualifier="none">digital transformation</dcvalue>
+  <dcvalue element="subject" qualifier="none">transformational growth</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">European Conference on Management Leadership and Governance</dcvalue>
+  <dcvalue element="source" qualifier="none">European Conference on Management Leadership and Governance</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – texte intégral disponible</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

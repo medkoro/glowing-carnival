@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Identifying learners’ topical interests from social media content to enrich their course preferences in MOOCs using topic modeling and NLP techniques</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Zankadi, Hajar</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Idrissi, Abdellah</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Daoudi, Najima</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Hilal, Imane</dcvalue>
+  <dcvalue element="date" qualifier="issued">2022</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1007/s10639-022-11373-1</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1007/s10639-022-11373-1</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Zankadi, Hajar; Idrissi, Abdellah; Daoudi, Najima; Hilal, Imane (2022). Identifying learners’ topical interests from social media content to enrich their course preferences in MOOCs using topic modeling and NLP techniques. Education and Information Technologies. Vol. 28(5), p. 5567-5584. https://doi.org/10.1007/s10639-022-11373-1</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-0082-5438</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-4668-3068</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">student learning interest</dcvalue>
+  <dcvalue element="subject" qualifier="none">MOOCs</dcvalue>
+  <dcvalue element="subject" qualifier="none">course preferences</dcvalue>
+  <dcvalue element="subject" qualifier="none">social media content</dcvalue>
+  <dcvalue element="subject" qualifier="none">user-generated content</dcvalue>
+  <dcvalue element="subject" qualifier="none">topic modeling</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Education and Information Technologies</dcvalue>
+  <dcvalue element="source" qualifier="none">Education and Information Technologies</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – texte intégral disponible</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

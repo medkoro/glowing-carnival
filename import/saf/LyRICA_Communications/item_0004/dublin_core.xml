@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Improved Ureteroscopies Care Through the Use of 3D Printing Techniques</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Farahat, Zineb</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Payen, Mailys</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Zrira, Nabila</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Anouzla, Adnan</dcvalue>
+  <dcvalue element="contributor" qualifier="author">El Abdi, Bahia</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Tlemsani, Zakaria</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Benmiloud, Ibtissam</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Hilal, Imane</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Elhadiq, Rawane</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Ngote, Nabil</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Megdiche, Kawtar</dcvalue>
+  <dcvalue element="date" qualifier="issued">2023</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1145/3625007.3631603</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1145/3625007.3631603</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Farahat, Zineb; Payen, Mailys; Zrira, Nabila; Anouzla, Adnan; El Abdi, Bahia; Tlemsani, Zakaria; Benmiloud, Ibtissam; Hilal, Imane; Elhadiq, Rawane; Ngote, Nabil; Megdiche, Kawtar (2023). Improved Ureteroscopies Care Through the Use of 3D Printing Techniques. Proceedings of the International Conference on Advances in Social Networks Analysis and Mining. p. 566-570. https://doi.org/10.1145/3625007.3631603</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-0082-5438</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Simulation is widely used in medical schools, nursing programs, and other healthcare training institutions. This training method is nowadays essential and aims to reduce and limit the frequency of medical errors. Flexible ureteroscopy will allow the diagnosis and treatment of kidney stones located at the top of the urinary tract. This technique, which is efficient, reproducible, and not very traumatic, is very frequently used to treat nephrolithiasis often caused by poor hydration and/or nutrition. Complications of this surgical technique remain rare but the use of a simulator before the operation allows to initiate and prepare doctors in order to acquire good gestural techniques. From this perspective, this paper will deal with the creation and 3D printing of a urinary tract simulator named &quot;UreteroSim-Abulcasis&quot;. For this purpose, uro-scans provided by the Cheikh Zaid International Hospital in Rabat (Morocco) were used to obtain a 3D reconstruction of the urinary tract. A list of modeling and 3D reconstruction simulators was first established to determine the one that would be the most suitable, and then a prototype was created using a 3D fused deposition modeling printer.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">flexible ureteroscopy</dcvalue>
+  <dcvalue element="subject" qualifier="none">3D printing</dcvalue>
+  <dcvalue element="subject" qualifier="none">kidney stones</dcvalue>
+  <dcvalue element="subject" qualifier="none">surgical simulation</dcvalue>
+  <dcvalue element="subject" qualifier="none">fused deposition modeling</dcvalue>
+  <dcvalue element="subject" qualifier="none">3D reconstruction</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Proceedings of the International Conference on Advances in Social Networks Analysis and Mining</dcvalue>
+  <dcvalue element="source" qualifier="none">Proceedings of the International Conference on Advances in Social Networks Analysis and Mining</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – texte intégral disponible</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

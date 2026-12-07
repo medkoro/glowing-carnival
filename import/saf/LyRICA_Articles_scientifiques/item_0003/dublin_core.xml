@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Systematic Literature Review on Open Educational Resources Recommender Systems</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Sandoussi, Rima</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Hnida, Meriem</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Daoudi, Najima</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Ajhoun, Rachida</dcvalue>
+  <dcvalue element="date" qualifier="issued">2022</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.3991/ijim.v16i18.32197</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.3991/ijim.v16i18.32197</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Sandoussi, Rima; Hnida, Meriem; Daoudi, Najima; Ajhoun, Rachida (2022). Systematic Literature Review on Open Educational Resources Recommender Systems. International Journal of Interactive Mobile Technologies (iJIM). Vol. 16(18), p. 44-77. https://doi.org/10.3991/ijim.v16i18.32197</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-4668-3068</dcvalue>
+  <dcvalue element="description" qualifier="abstract">background: In recent years, recommender systems (RS) have grown in popularity among learning and education stakeholders, while open educational resources (OER) have begun to be deployed to improve the education field. The selection of OERs should not be haphazard; rather, it should be based on the learning objectives and (RS) commonly utilized to overcome the abundance of OER. Objective: The aim of this paper is to examine the current advances in OER recommenders and the different commonly used recommendation approaches and technical features, to position our future research alongside the existing. Method: A systematic literature review with a deductive approach using the grounded theory technique, combining quantitative and qualitative analysis by adopting open coding (inductive and deductive) for content analysis. Databases: we employed Google Scholar as a search engine to crawl data. Results: The findings are presented according to the (Bernard, H. Russell .2000) process. We present the results of the analysis using quotes from interviews that illuminate the theory (exemplars). Conclusion: The review reveals an emerging interest in the area; nevertheless, hybrid interactive systems; chatbot-based, dedicated to course creators are lacking. Further and future research is needed</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">open educational resources</dcvalue>
+  <dcvalue element="subject" qualifier="none">recommender systems</dcvalue>
+  <dcvalue element="subject" qualifier="none">hybrid recommendation system</dcvalue>
+  <dcvalue element="subject" qualifier="none">learning objectives</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">International Journal of Interactive Mobile Technologies (iJIM)</dcvalue>
+  <dcvalue element="source" qualifier="none">International Journal of Interactive Mobile Technologies (iJIM)</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY (PDF autorisé)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Towards a Big Data Analytics Maturity Model: A New Approach to the Assessment of Information System Alignment</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Jalila, Ezziyati</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Mina, Elmaallam</dcvalue>
+  <dcvalue element="contributor" qualifier="author">M'barek, Elhaloui</dcvalue>
+  <dcvalue element="date" qualifier="issued">2025</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1109/niss66502.2025.00026</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1109/niss66502.2025.00026</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Jalila, Ezziyati; Mina, Elmaallam; M'barek, Elhaloui (2025). Towards a Big Data Analytics Maturity Model: A New Approach to the Assessment of Information System Alignment. 2025 8th International Conference on Networking, Intelligent Systems &amp;amp; Security (NISS). p. 123-129. https://doi.org/10.1109/niss66502.2025.00026</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Most models for assessing alignment between the business and the Information System are static models that approach the achievement of alignment. However, in a context characterised by significant changes in the environment, it is becoming essential to assess both the maturity of the alignment and the organisation's ability to maintain and evolve it. Previous research has already highlighted the role of big data analytics in boosting alignment. Based on a literature review of models for assessing information system alignment, this research proposes a new model for assessing the dynamics of alignment by evaluating the maturity of big data analytics.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe IRIS</dcvalue>
+  <dcvalue element="subject" qualifier="none">big data analytics</dcvalue>
+  <dcvalue element="subject" qualifier="none">maturity model</dcvalue>
+  <dcvalue element="subject" qualifier="none">business-IT alignment</dcvalue>
+  <dcvalue element="subject" qualifier="none">alignment assessment</dcvalue>
+  <dcvalue element="subject" qualifier="none">dynamic alignment</dcvalue>
+  <dcvalue element="subject" qualifier="none">organizational change</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">2025 8th International Conference on Networking, Intelligent Systems &amp;amp; Security (NISS)</dcvalue>
+  <dcvalue element="source" qualifier="none">2025 8th International Conference on Networking, Intelligent Systems &amp;amp; Security (NISS)</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

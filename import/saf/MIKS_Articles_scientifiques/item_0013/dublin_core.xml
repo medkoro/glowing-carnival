@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Public Archives Held by Public Records Creators in Morocco</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Bouihi, Houda</dcvalue>
+  <dcvalue element="contributor" qualifier="author">El Mostafa, Fayad</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Zerouali, Hayat</dcvalue>
+  <dcvalue element="date" qualifier="issued">2026</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.34874/imist.prsm/jis-v25i2.66324</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.34874/imist.prsm/jis-v25i2.66324</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Bouihi, Houda; El Mostafa, Fayad; Zerouali, Hayat (2026). Public Archives Held by Public Records Creators in Morocco. Journal of Information Sciences.</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Public archives held by public records creators have long been perceived as a mere administrative management tool. Yet they constitute a documentary resource with a broader social purpose. In Morocco, this diversification of uses is beginning to emerge, driven by Law No. 31-13 on the right of access to information (2018). Based on an exploratory online questionnaire administered from July 2024 to March 2025 (40 usable responses), this article analyses the uses and governance of public archives in Morocco.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire MIKS — Équipe AMEPIC</dcvalue>
+  <dcvalue element="subject" qualifier="none">public archives</dcvalue>
+  <dcvalue element="subject" qualifier="none">right of access to information</dcvalue>
+  <dcvalue element="subject" qualifier="none">archival governance</dcvalue>
+  <dcvalue element="subject" qualifier="none">archival management</dcvalue>
+  <dcvalue element="subject" qualifier="none">Morocco</dcvalue>
+  <dcvalue element="language" qualifier="iso">fr</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Journal of Information Sciences</dcvalue>
+  <dcvalue element="source" qualifier="none">Journal of Information Sciences</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – Diamond OA (PDF autorisé)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

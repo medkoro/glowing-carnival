@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Lightweight Ordinal Learning for Diabetic Retinopathy Grading: Balancing Performance and Computational Efficiency</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Chigane, Youssef</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Mikram, Mounia</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Rhanoui, Maryem</dcvalue>
+  <dcvalue element="date" qualifier="issued">2026</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.3390/engproc2026168025</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.3390/engproc2026168025</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Chigane, Youssef; Mikram, Mounia; Rhanoui, Maryem (2026). Lightweight Ordinal Learning for Diabetic Retinopathy Grading: Balancing Performance and Computational Efficiency. ICATH 2026. p. 25. https://doi.org/10.3390/engproc2026168025</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Lightweight models are of growing interest for medical image analysis, particularly for screening contexts where specialised hardware is not always available. A fair comparison between such models and heavier baselines requires that every architecture be trained and evaluated under the same conditions, since differences in preprocessing, data splits, or training recipes can otherwise account for part of any observed gap. We compare eight architectures spanning 1.3 to 23.5 M parameters—six lightweight backbones (ShuffleNetV2, MobileNetV3-Small, EfficientNet-B0, MobileNetV3-Large, GhostNetV2, DeiT-Tiny) and two widely used references (DenseNet121, ResNet50)—on diabetic retinopathy (DR) grading using APTOS 2019 (3662 fundus images), with all models sharing the same five-fold stratified splits, CLAHE preprocessing, training recipe, and evaluation protocol, so that observed differences are attributable to the architectures. We additionally evaluate two ordinal regression objectives that encode the ordered structure of DR grades, where distant misclassifications carry a greater clinical cost than adjacent ones: ORCU, which targets a discretised Gaussian soft label with a unimodality penalty, and CORN, which uses K−1 conditional binary heads. Averaged across the eight backbones, ORCU improves quadratic weighted kappa (QWK) by +0.010 and CORN by +0.011 over focal cross-entropy, with the largest gains on the most compact models (up to +0.021 for ShuffleNetV2 under CORN). MobileNetV3-Large with ORCU (4.2 M parameters, 0.891 QWK) reaches a mean QWK within 0.001 of the 23.5 M-parameter ResNet50 baseline, with 82% fewer parameters, 18× fewer multiply–adds, and 4.6× lower CPU inference latency…</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe MERIDIAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">diabetic retinopathy grading</dcvalue>
+  <dcvalue element="subject" qualifier="none">lightweight neural networks</dcvalue>
+  <dcvalue element="subject" qualifier="none">ordinal regression</dcvalue>
+  <dcvalue element="subject" qualifier="none">APTOS 2019</dcvalue>
+  <dcvalue element="subject" qualifier="none">fundus images</dcvalue>
+  <dcvalue element="subject" qualifier="none">model compression</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">ICATH 2026</dcvalue>
+  <dcvalue element="source" qualifier="none">ICATH 2026</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY (PDF autorisé)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

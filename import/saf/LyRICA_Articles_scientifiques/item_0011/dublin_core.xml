@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Software quality assurance in the era of Agentic AI: a systematic mapping study</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Ouaarous, Randa</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Hilal, Imane</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Mezrioui, Abdellatif</dcvalue>
+  <dcvalue element="date" qualifier="issued">2026</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.3389/fcomp.2026.1936730</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.3389/fcomp.2026.1936730</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Ouaarous, Randa; Hilal, Imane; Mezrioui, Abdellatif (2026). Software quality assurance in the era of Agentic AI: a systematic mapping study. Frontiers in Computer Science. Vol. 8. https://doi.org/10.3389/fcomp.2026.1936730</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-0082-5438</dcvalue>
+  <dcvalue element="description" qualifier="abstract">The growing complexity of software systems has increased demand for intelligent solutions in Software Quality Assurance (SQA). Agentic Artificial Intelligence (AI) offers autonomous decision-making, adaptive behavior, and proactive quality improvement, yet its applications across SQA remain fragmented. This systematic mapping study examines Agentic AI integration in SQA, analyzing application distribution, agent characteristics, and supported stakeholder roles to identify coverage, trends, benefits, limitations, and gaps. Following systematic mapping protocols and PRISMA, five digital libraries were searched, retrieving 37 primary studies. Data were classified through frequency analysis and qualitative categorization aligned with Agentic AI behavior, architecture, and autonomy dimensions. Applications concentrate in Product Assurance, mainly test generation and defect management, with fewer studies in Process or Planning activities. Most agents exhibit goal-oriented or diagnostic behaviors, moderate autonomy, and hybrid or multi-agent architectures. Benefits include efficiency, accuracy, and maintainability improvements; limitations involve scalability, generalizability, and transparency. Role coverage focuses on execution-level stakeholders, while managerial and leadership roles receive minimal support. Agentic AI shows potential for strengthening SQA intelligence and adaptability but remains unevenly distributed across activities and roles. Transparency, validation, and leadership support are priority research gaps for developing trustworthy, process-aware Agentic systems across the full SQA lifecycle.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">software quality assurance</dcvalue>
+  <dcvalue element="subject" qualifier="none">agentic AI</dcvalue>
+  <dcvalue element="subject" qualifier="none">autonomous agents</dcvalue>
+  <dcvalue element="subject" qualifier="none">software testing</dcvalue>
+  <dcvalue element="subject" qualifier="none">test case generation</dcvalue>
+  <dcvalue element="subject" qualifier="none">defect management</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Frontiers in Computer Science</dcvalue>
+  <dcvalue element="source" qualifier="none">Frontiers in Computer Science</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY (PDF autorisé)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

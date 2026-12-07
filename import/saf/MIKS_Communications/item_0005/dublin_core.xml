@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Machine Learning Based Knowledge Organization in Online Communities</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Houda, Sekkal</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Naila, Amrous</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Samir, Bennani</dcvalue>
+  <dcvalue element="date" qualifier="issued">2019</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1145/3372938.3372965</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1145/3372938.3372965</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Houda, Sekkal; Naila, Amrous; Samir, Bennani (2019). Machine Learning Based Knowledge Organization in Online Communities. Proceedings of the 4th International Conference on Big Data and Internet of Things. p. 1-8. https://doi.org/10.1145/3372938.3372965</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Social media platforms have become a place where online communities are grouped to discuss special issues and share experiences. Online Support Groups are created in the web in order to allow people to share their problems and best experiences about health issues. However, the high volume of user-generated data created in online groups is unstructured and it is difficult to rapidly access information on these platforms. In this work, we are interested in the classification of posts published by users in an online community support about breastfeeding. This will facilitate access to shared experiences by the users who are looking for support (breastfeeding mothers) and by health professionals as well.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe IRIS</dcvalue>
+  <dcvalue element="subject" qualifier="none">online support groups</dcvalue>
+  <dcvalue element="subject" qualifier="none">breastfeeding</dcvalue>
+  <dcvalue element="subject" qualifier="none">post classification</dcvalue>
+  <dcvalue element="subject" qualifier="none">user-generated content</dcvalue>
+  <dcvalue element="subject" qualifier="none">social media</dcvalue>
+  <dcvalue element="subject" qualifier="none">knowledge organization</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Proceedings of the 4th International Conference on Big Data and Internet of Things</dcvalue>
+  <dcvalue element="source" qualifier="none">Proceedings of the 4th International Conference on Big Data and Internet of Things</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

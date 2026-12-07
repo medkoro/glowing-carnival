@@ -1,0 +1,384 @@
+The script has started
+Destination collections:
+Owning Collection: Articles scientifiques
+	Loading dublin core from /import/saf/MIKS_Articles_scientifiques/item_0001/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: RDF/OWL storage and management in relational database management systems: A comparative study
+	Schema: dc Element: contributor Qualifier: author Value: El Idrissi, Bouchra
+	Schema: dc Element: contributor Qualifier: author Value: Baïna, Salah
+	Schema: dc Element: contributor Qualifier: author Value: Mamouny, Anass
+	Schema: dc Element: contributor Qualifier: author Value: Elmaallam, Mina
+	Schema: dc Element: date Qualifier: issued Value: 2022
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1016/j.jksuci.2021.08.018
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1016/j.jksuci.2021.08.018
+	Schema: dc Element: identifier Qualifier: citation Value: El Idrissi, Bouchra; Baïna, Salah; Mamouny, Anass; Elmaallam, Mina (2022). RDF/OWL storage and management in relational database management systems: A comparative study. Journal of King Saud University - Computer and Information Sciences. Vol. 34(9), p. 7604-7620. https://doi.org/10.1016/j.jksuci.2021.08.018
+	Schema: dc Element: identifier Qualifier: orcid Value: 0009-0001-2880-2828
+	Schema: dc Element: description Qualifier: abstract Value: This paper details RDF/OWL storage and management in two popular Relational Database Management Systems (RDBMSs): Oracle and Virtuoso. Popularity, sustainability, and conformance with the SPARQL language are the main reasons for choosing these systems. This work combines empirical and analytical studies guided by a comparative framework developed and motivated in the paper. Several dimensions are considered, including RDF data type preservation, SPARQL query and update processing, reasoning capabilities, custom inferences, blank node management, and other functional and non-functional features. Furthermore, a review of the performance assessments reported in the literature has been conducted. This study’s results identify the advantages and shortcomings of these RDBMSs for storing and managing RDF/OWL. They can help improve these systems or serve as a guide in choosing an appropriate system to use in a project context. Opportunities for further research efforts are also suggested.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe IRIS
+	Schema: dc Element: subject Qualifier: none Value: RDF storage
+	Schema: dc Element: subject Qualifier: none Value: owls
+	Schema: dc Element: subject Qualifier: none Value: relational database management systems
+	Schema: dc Element: subject Qualifier: none Value: oracles
+	Schema: dc Element: subject Qualifier: none Value: Virtuoso
+	Schema: dc Element: subject Qualifier: none Value: SPARQL query processing
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Journal of King Saud University - Computer and Information Sciences
+	Schema: dc Element: source Qualifier: none Value: Journal of King Saud University - Computer and Information Sciences
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY-NC-ND (PDF autorisé, usage non commercial)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by-nc-nd/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Articles_scientifiques/item_0001/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+0 item_0001
+	Loading dublin core from /import/saf/MIKS_Articles_scientifiques/item_0002/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: AI-driven knowledge sharing : a systematic literature review and future agenda
+	Schema: dc Element: contributor Qualifier: author Value: El Kaabi, Ahmed
+	Schema: dc Element: contributor Qualifier: author Value: Abouliatim, Imane
+	Schema: dc Element: contributor Qualifier: author Value: El Maallam, Mina
+	Schema: dc Element: date Qualifier: issued Value: 2026
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.31341/jios.50.2.5
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.31341/jios.50.2.5
+	Schema: dc Element: identifier Qualifier: citation Value: El Kaabi, Ahmed; Abouliatim, Imane; El Maallam, Mina (2026). AI-driven knowledge sharing : a systematic literature review and future agenda. Journal of information and organizational sciences. Vol. 50(2), p. 349-369. https://doi.org/10.31341/jios.50.2.5
+	Schema: dc Element: description Qualifier: abstract Value: The quantity of publications devoted to Artificial Intelligence (AI) has increased significantly in recent decades, reflecting its growing incorporation within knowledge management systems. Although research has examined the value of AI technologies for solving specific problems, the precise mechanisms through which these technologies enhance and transform knowledge sharing (KS) remain underexplored. To address this gap, this study provides a systematic literature review of 35 peer-reviewed articles with the purpose of shedding new light on the connection between AI and KS. By performing a critical review of the literature, it proposes an Integrative AI-KS Framework that maps hypothesized pathways between technologies and organizational outcomes. The review synthesizes current theoretical frameworks, identifies potential outcomes and benefits, and investigates pervasive human implementation barriers. The integration of AI appears to have had three significant effects: (1) it has been associated with greater organizational effectiveness and innovation; (2) it has supported users' learning and adaptation through conversational interfaces that encourage engagement; and (3) it has enabled new knowledge-based competences, especially in the area of privacy-preserving collaboration. However, the analysis also reveals a critical Efficiency-Veracity Paradox, where the risks of algorithmic bias and hallucination offset the speed of sharing. The review contributes two concepts, the Efficiency-Veracity Paradox and a functional account of algorithmic agency, together with a future research agenda. These findings hold implications for managerial practice and provide an opportunity for theory expansion and new management strategies.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe IRIS
+	Schema: dc Element: subject Qualifier: none Value: artificial intelligence
+	Schema: dc Element: subject Qualifier: none Value: knowledge sharing
+	Schema: dc Element: subject Qualifier: none Value: knowledge management systems
+	Schema: dc Element: subject Qualifier: none Value: organizational effectiveness
+	Schema: dc Element: subject Qualifier: none Value: innovation
+	Schema: dc Element: subject Qualifier: none Value: conversational interfaces
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Journal of information and organizational sciences
+	Schema: dc Element: source Qualifier: none Value: Journal of information and organizational sciences
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY-NC-ND (PDF autorisé, usage non commercial)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by-nc-nd/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Articles_scientifiques/item_0002/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+1 item_0002
+	Loading dublin core from /import/saf/MIKS_Articles_scientifiques/item_0003/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Open-Source Digital Repositories and Preservation Systems for Digital Preservation: A Comparative Study
+	Schema: dc Element: contributor Qualifier: author Value: El-Kasri, Ouafae
+	Schema: dc Element: contributor Qualifier: author Value: El Idrissi, Bouchra
+	Schema: dc Element: date Qualifier: issued Value: 2026
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1515/pdtc-2025-0074
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1515/pdtc-2025-0074
+	Schema: dc Element: identifier Qualifier: citation Value: El-Kasri, Ouafae; El Idrissi, Bouchra (2026). Open-Source Digital Repositories and Preservation Systems for Digital Preservation: A Comparative Study. Preservation, Digital Technology & Culture. Vol. 55(2), p. 79-89. https://doi.org/10.1515/pdtc-2025-0074
+	Schema: dc Element: description Qualifier: abstract Value: This study presents a comparative analysis of open-source digital repositories and preservation systems used in digital preservation workflows. As long-term digital preservation becomes increasingly essential due to rapid technological changes, this research examines five widely adopted systems and repositories: Archivematica, DSpace, RODA, LOCKSS, and Fedora Repository. The analysis focuses on their alignment with the Open Archival Information System (OAIS) reference model, specifically in terms of the functional model, informational model, mandatory responsibilities, and terminology. Additionally, the study evaluates their essential features, strengths, and weaknesses. The results demonstrate that none of the selected systems and repositories are fully aligned with the OAIS model. The findings also provide valuable guidance for identifying appropriate systems and repositories for effective long-term digital preservation.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe IRIS
+	Schema: dc Element: subject Qualifier: none Value: digital preservation
+	Schema: dc Element: subject Qualifier: none Value: open source software
+	Schema: dc Element: subject Qualifier: none Value: digital repositories
+	Schema: dc Element: subject Qualifier: none Value: Archivematica
+	Schema: dc Element: subject Qualifier: none Value: DSpace
+	Schema: dc Element: subject Qualifier: none Value: Roda
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Preservation, Digital Technology & Culture
+	Schema: dc Element: source Qualifier: none Value: Preservation, Digital Technology & Culture
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Articles_scientifiques/item_0003/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+2 item_0003
+	Loading dublin core from /import/saf/MIKS_Articles_scientifiques/item_0004/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Utilizing Chat Generative Pre-trained Transformer (ChatGPT) to Support the Development of a Domain Ontology for World Heritage
+	Schema: dc Element: contributor Qualifier: author Value: El Idrissi, Bouchra
+	Schema: dc Element: date Qualifier: issued Value: 2025
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1177/15705838251336686
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1177/15705838251336686
+	Schema: dc Element: identifier Qualifier: citation Value: El Idrissi, Bouchra (2025). Utilizing Chat Generative Pre-trained Transformer (ChatGPT) to Support the Development of a Domain Ontology for World Heritage. Applied Ontology. Vol. 20(1), p. 107-124. https://doi.org/10.1177/15705838251336686
+	Schema: dc Element: description Qualifier: abstract Value: This study presents our experiments with ChatGPT aimed at constructing a prototype domain ontology for World Heritage. We relied on the official United Nations Educational, Scientific and Cultural Organization classification published within the World Heritage Convention and its 2023 operational guidelines document as our trusted data sources. Our focus encompassed four main tasks: (i) gathering competency questions; (ii) constructing classes along with their taxonomy and definitions; (iii) populating the ontology with automatically generated instances; and (iv) evaluating the ontology through SPARQL queries generated from competency questions. By employing a naive approach paired with in-context learning and some prompt engineering techniques, our goal is to assess the capabilities and limitations of ChatGPT in supporting the construction of prototype ontologies by nonexperts or those with limited domain knowledge for application demonstration proposals. The results indicate that while this exciting area can expedite the ontology learning process, it also encounters certain technical limitations in uncovering implicit and less explicit semantics in input data. Additionally, proficient prompting skills are required to guide the model for producing accurate results.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe IRIS
+	Schema: dc Element: subject Qualifier: none Value: ChatGPT
+	Schema: dc Element: subject Qualifier: none Value: domain ontology construction
+	Schema: dc Element: subject Qualifier: none Value: World Heritage
+	Schema: dc Element: subject Qualifier: none Value: ontology learning
+	Schema: dc Element: subject Qualifier: none Value: prompt engineering
+	Schema: dc Element: subject Qualifier: none Value: in-context learning
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Applied Ontology
+	Schema: dc Element: source Qualifier: none Value: Applied Ontology
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – texte intégral disponible
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Articles_scientifiques/item_0004/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+3 item_0004
+	Loading dublin core from /import/saf/MIKS_Articles_scientifiques/item_0005/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: The Scientific Production of the Moroccan Researchers in Computer Science from 2007 to 2016: Analysis and Assessment
+	Schema: dc Element: contributor Qualifier: author Value: Rhassate, Imane
+	Schema: dc Element: contributor Qualifier: author Value: Amrous, Naila
+	Schema: dc Element: contributor Qualifier: author Value: Bennani, Samir
+	Schema: dc Element: date Qualifier: issued Value: 2018
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.3991/ijes.v6i4.9810
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.3991/ijes.v6i4.9810
+	Schema: dc Element: identifier Qualifier: citation Value: Rhassate, Imane; Amrous, Naila; Bennani, Samir (2018). The Scientific Production of the Moroccan Researchers in Computer Science from 2007 to 2016: Analysis and Assessment. International Journal of Recent Contributions from Engineering, Science & IT (iJES). Vol. 6(4), p. 49. https://doi.org/10.3991/ijes.v6i4.9810
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0003-0905-3777
+	Schema: dc Element: description Qualifier: abstract Value: The main purpose of this research is to examine the state of scientific research in the field of Computer Science in Morocco during the last decade and compare the scientific production in this field among the 3 North African countries. Based on a bibliometric study - carried out by searching the Scopus database with a combined search strategy based on the keywords listed - and on an analysis of the data collected, this study evaluated the number of publications, co-authorship and scientific collaboration networks locally in Morocco and regionally with Algeria and Tunisia. There is a lack of communication and collaboration between universities in neighboring countries or sometimes between the universities of the same country. Finally, for conclude, our study presents recommendations for improving the visibility and ranking of the Moroccan university and the Moroccan researcher within its global scientific community.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe CIAS
+	Schema: dc Element: subject Qualifier: none Value: computer science research
+	Schema: dc Element: subject Qualifier: none Value: research output
+	Schema: dc Element: subject Qualifier: none Value: research collaboration networks
+	Schema: dc Element: subject Qualifier: none Value: co-authorship
+	Schema: dc Element: subject Qualifier: none Value: Algeria
+	Schema: dc Element: subject Qualifier: none Value: Tunisia
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: International Journal of Recent Contributions from Engineering, Science & IT (iJES)
+	Schema: dc Element: source Qualifier: none Value: International Journal of Recent Contributions from Engineering, Science & IT (iJES)
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Articles_scientifiques/item_0005/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+4 item_0005
+	Loading dublin core from /import/saf/MIKS_Articles_scientifiques/item_0006/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Knowledge Management and Reuse in Virtual Learning Communities
+	Schema: dc Element: contributor Qualifier: author Value: Sekkal, Houda
+	Schema: dc Element: contributor Qualifier: author Value: Amrous, Naila
+	Schema: dc Element: contributor Qualifier: author Value: Bennani, Samir
+	Schema: dc Element: date Qualifier: issued Value: 2019
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.3991/ijet.v14i16.10588
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.3991/ijet.v14i16.10588
+	Schema: dc Element: identifier Qualifier: citation Value: Sekkal, Houda; Amrous, Naila; Bennani, Samir (2019). Knowledge Management and Reuse in Virtual Learning Communities. International Journal of Emerging Technologies in Learning (iJET). Vol. 14(16), p. 23. https://doi.org/10.3991/ijet.v14i16.10588
+	Schema: dc Element: description Qualifier: abstract Value: One of the main sources of knowledge in the web is the social networks and especially online communitie because they contain human experiences which are considered as a rich source of information. This knowledge is in the most cases unstructured and is in the form of discussions organized generally by topics. The aim of this paper is to propose a process of knowledge extraction and Management in Online or Virtual Communities. With the widespread of communities in social media due to the services provided by those technologies, many of those communities are in the form of Learning communities created by expert to share knowledge about a topic of their interest. The knowledge shared by members in the online communities is unfortunately not structured and not capitalized. Many members try to access and learn from the shared knowledge in the community but cannot benefit from it due to its unstructured form. If that knowledge could be represented and stored in order to be reused, it would facilitate the knowledge acquisition by members. For this purpose, the present paper try to analyze the studies that treat the question of extracting and managing knowledge in Online Learning Communities based on several criteria exposed all along this paper. Then we propose a framework for managing knowledge in Virtual Learning communities inspired from the different previous frameworks presented in the analyzed studies, and try to propose and approach to overpass the different challenges present in the actual knowledge Management processes of Virtual Communities.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe CIAS
+	Schema: dc Element: subject Qualifier: none Value: knowledge management
+	Schema: dc Element: subject Qualifier: none Value: knowledge reuse
+	Schema: dc Element: subject Qualifier: none Value: online learning communities
+	Schema: dc Element: subject Qualifier: none Value: online communities
+	Schema: dc Element: subject Qualifier: none Value: knowledge extraction
+	Schema: dc Element: subject Qualifier: none Value: unstructured knowledge
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: International Journal of Emerging Technologies in Learning (iJET)
+	Schema: dc Element: source Qualifier: none Value: International Journal of Emerging Technologies in Learning (iJET)
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Articles_scientifiques/item_0006/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+5 item_0006
+	Loading dublin core from /import/saf/MIKS_Articles_scientifiques/item_0007/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: The success factors and objectives of strategic monitoring practices in Sub-Saharan Africa: a case study of Moroccan exporting SMEs
+	Schema: dc Element: contributor Qualifier: author Value: Assabane, Ibrahim
+	Schema: dc Element: contributor Qualifier: author Value: Louardy, Hanane
+	Schema: dc Element: contributor Qualifier: author Value: Bazine, Imad-dine
+	Schema: dc Element: date Qualifier: issued Value: 2026
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.22306/al.v13i1.735
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.22306/al.v13i1.735
+	Schema: dc Element: identifier Qualifier: citation Value: Assabane, Ibrahim; Louardy, Hanane; Bazine, Imad-dine (2026). The success factors and objectives of strategic monitoring practices in Sub-Saharan Africa: a case study of Moroccan exporting SMEs. Acta Logistica. Vol. 13(1), p. 127. https://doi.org/10.22306/al.v13i1.735
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-7800-8307
+	Schema: dc Element: description Qualifier: abstract Value: The aim of this paper is to clarify the role of the strategic monitoring in the process of internationalization of the Moroccan SMEs in the Sub-Saharan African market and to identify the determinants and risks that influence the success or the failure of this internationalization. The objective is to assess a roadmap for the practice of strategic monitoring adapted to SMEs in the African context. By conducting a study on 14 Moroccan SMEs, the study’s findings confirm that the strategic monitoring practices are influenced by the perceived uncertainties of internationalization relative to six environmental sectors. The management of uncertainty depends on the company's ability and its informational skills to access useful and valid information on the national and international markets. Managing the complexity of a constantly volatile environment requires strategic intelligence stimulated by strategic uncertainty. The results of analysing the collected information enable exporting SMEs to make the right strategic decisions and consequently reduce and/or eliminate perceived uncertainties.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe CIAS
+	Schema: dc Element: subject Qualifier: none Value: strategic monitoring
+	Schema: dc Element: subject Qualifier: none Value: internationalization
+	Schema: dc Element: subject Qualifier: none Value: exporting SMEs
+	Schema: dc Element: subject Qualifier: none Value: Moroccan SMEs
+	Schema: dc Element: subject Qualifier: none Value: sub-Saharan Africa
+	Schema: dc Element: subject Qualifier: none Value: strategic uncertainty
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Acta Logistica
+	Schema: dc Element: source Qualifier: none Value: Acta Logistica
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY-NC (PDF autorisé, usage non commercial)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by-nc/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Articles_scientifiques/item_0007/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+6 item_0007
+	Loading dublin core from /import/saf/MIKS_Articles_scientifiques/item_0008/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: A Bibliometric Analysis of Nearly a Quarter Century of Competitive Intelligence Research: What Contributions and What Limitations and Prospects?
+	Schema: dc Element: contributor Qualifier: author Value: ZERHOUNI, Ibtihal
+	Schema: dc Element: contributor Qualifier: author Value: ASSABANE, Ibrahim
+	Schema: dc Element: date Qualifier: issued Value: 2026
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.37380/jisib.v16i2.3119
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.37380/jisib.v16i2.3119
+	Schema: dc Element: identifier Qualifier: citation Value: ZERHOUNI, Ibtihal; ASSABANE, Ibrahim (2026). A Bibliometric Analysis of Nearly a Quarter Century of Competitive Intelligence Research: What Contributions and What Limitations and Prospects?. Journal of Intelligence Studies in Business. Vol. 16(2), p. 73-85. https://doi.org/10.37380/jisib.v16i2.3119
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-7800-8307
+	Schema: dc Element: description Qualifier: abstract Value: This article aims to enrich the scientific literature on business intelligence by exploring its evolution through a systematic review of the literature covering the period from 2000 to 2025. A total of 992 articles were selected from databases such as Scopus, ScienceDirect, etc, The analysis carried out identified the main contributions, limitations and prospects of this approach. This work broadens our understanding of business intelligence and opens up new perspectives on aspects that have not yet been sufficiently addressed, while offering ways of improving the way it operates and is managed in complex environments. This methodological approach could thus promote a better understanding of business intelligence and offer promising avenues for its development.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe CIAS
+	Schema: dc Element: subject Qualifier: none Value: competitive intelligence
+	Schema: dc Element: subject Qualifier: none Value: business intelligence
+	Schema: dc Element: subject Qualifier: none Value: research trends
+	Schema: dc Element: subject Qualifier: none Value: scientific contributions
+	Schema: dc Element: subject Qualifier: none Value: research limitations
+	Schema: dc Element: subject Qualifier: none Value: future research directions
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Journal of Intelligence Studies in Business
+	Schema: dc Element: source Qualifier: none Value: Journal of Intelligence Studies in Business
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY-NC-ND (PDF autorisé, usage non commercial)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by-nc-nd/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Articles_scientifiques/item_0008/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+7 item_0008
+	Loading dublin core from /import/saf/MIKS_Articles_scientifiques/item_0009/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: digitalisation du patrimoine culturel au service de la Diplomatie Culturelle marocaine : acquis, défis et leviers de développement
+	Schema: dc Element: contributor Qualifier: author Value: FOUINNA, Loubna
+	Schema: dc Element: contributor Qualifier: author Value: EL OUAZZANI, Hassan
+	Schema: dc Element: date Qualifier: issued Value: 2025
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.55790/journals/ressi.2025.e1799
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.55790/journals/ressi.2025.e1799
+	Schema: dc Element: identifier Qualifier: citation Value: FOUINNA, Loubna; EL OUAZZANI, Hassan (2025). digitalisation du patrimoine culturel au service de la Diplomatie Culturelle marocaine : acquis, défis et leviers de développement. Revue électronique suisse de science de l'information (RESSI). https://doi.org/10.55790/journals/ressi.2025.e1799
+	Schema: dc Element: description Qualifier: abstract Value: Cet article explore les acquis, les défis et les leviers de développement de la digitalisation du patrimoine culturel dans le domaine de la diplomatie culturelle marocaine. Le Maroc a lancé plusieurs initiatives, programmes et projets de digitalisation de son patrimoine culturel. Cependant, ces efforts demeurent disparates, sans coordination intra et interdépartementale. Cet état de fait soulève la question de la conduite de la diplomatie culturelle marocaine dans sa globalité nécessitant des leviers incontournables pour que la digitalisation puisse avoir l’impact escompté avec la participation engagée et engageante de l’ensemble des parties prenantes. Ainsi, notre problématique de recherche peut être déclinée comme suit : dans quelle mesure une stratégie de digitalisation innovante, bien intégrée, coordonnée du patrimoine culturel marocain pourrait-t-elle renforcer la diplomatie culturelle marocaine, tout en répondant aux défis inhérents liés à la digitalisation et à la protection de l’héritage culturel et historique du Maroc ? Haut du formulaire Notre recherche a mobilisé des concepts fondamentaux structurant notre démarche théorique et méthodologique, à savoir les concepts du patrimoine culturel, de la diplomatie culturelle, du soft power de Joseph Nye et de la digitalisation et ses multiples utilisations dans le domaine du rayonnement et soft power culturel des pays. Cette recherche nous a permis de brosser aussi un tableau panoramique des tendances digitales et surtout du phénomène de la plateformisation du patrimoine culturel. A cet effet, nous avons adopté une approche mixte combinant entre l’étude documentaire, le benchmark des bonnes pratiques internationales en termes de digitalisation de la diplomatie culturelle à travers le monde…
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe AMEPIC
+	Schema: dc Element: subject Qualifier: none Value: cultural heritage digitization
+	Schema: dc Element: subject Qualifier: none Value: cultural diplomacy
+	Schema: dc Element: subject Qualifier: none Value: soft power
+	Schema: dc Element: subject Qualifier: none Value: cultural heritage preservation
+	Schema: dc Element: subject Qualifier: none Value: interdepartmental coordination
+	Schema: dc Element: subject Qualifier: none Value: cultural policy
+	Schema: dc Element: language Qualifier: iso Value: fr
+	Schema: dc Element: publisher Qualifier: none Value: Revue électronique suisse de science de l'information (RESSI)
+	Schema: dc Element: source Qualifier: none Value: Revue électronique suisse de science de l'information (RESSI)
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY-SA (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by-sa/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Articles_scientifiques/item_0009/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+8 item_0009
+	Loading dublin core from /import/saf/MIKS_Articles_scientifiques/item_0010/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Digital Humanities and Museums: Cultural Practices and Ethical Issues
+	Schema: dc Element: contributor Qualifier: author Value: Ennadir, Hanane
+	Schema: dc Element: date Qualifier: issued Value: 2026
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.70792/jngr5.0.v2i1.157
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.70792/jngr5.0.v2i1.157
+	Schema: dc Element: identifier Qualifier: citation Value: Ennadir, Hanane (2026). Digital Humanities and Museums: Cultural Practices and Ethical Issues. Journal of Next-Generation Research 5.0. https://doi.org/10.70792/jngr5.0.v2i1.157
+	Schema: dc Element: description Qualifier: abstract Value: The humanities and social sciences (HSS) encompass a wide range of disciplines, from psychology to sociology, as well as anthropology, history, and many others. These disciplines analyze social relationships and their dynamics, thereby influencing how societies evolve. They play a crucial role in understanding social issues and contribute to solving certain problems and challenges. In this context, the evolution of information and communication technologies, and more specifically digital technologies and artificial intelligence, has profoundly impacted the HSS. The rise of digital humanities contributes to a significant reconfiguration of human practices and activities, both across society and in artistic and cultural domains, particularly in museum practices. However, AI raises questions about the authenticity and aura of artworks and brings up ethical, technical, and social challenges. This prompts a fundamental question: to what extent do digital humanities contribute to the preservation of cultural specificities while raising new ethical issues? Through this article, we aim to examine this issue by referring to case studies of digital museums in two culturally different countries, highlighting the role of artificial intelligence in facilitating access to and democratizing artistic and cultural practices. We also aim to emphasize the main challenges and issues resulting from this transformation.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe AMEPIC
+	Schema: dc Element: subject Qualifier: none Value: digital humanities
+	Schema: dc Element: subject Qualifier: none Value: museums
+	Schema: dc Element: subject Qualifier: none Value: artificial intelligence
+	Schema: dc Element: subject Qualifier: none Value: digital museums
+	Schema: dc Element: subject Qualifier: none Value: authenticity of artworks
+	Schema: dc Element: subject Qualifier: none Value: aura
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Journal of Next-Generation Research 5.0
+	Schema: dc Element: source Qualifier: none Value: Journal of Next-Generation Research 5.0
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY-SA (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by-sa/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Articles_scientifiques/item_0010/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+9 item_0010
+	Loading dublin core from /import/saf/MIKS_Articles_scientifiques/item_0011/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Augmented Reality and Virtual Reality in Education. Myth or Reality?
+	Schema: dc Element: contributor Qualifier: author Value: Elmqaddem, Noureddine
+	Schema: dc Element: date Qualifier: issued Value: 2019
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.3991/ijet.v14i03.9289
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.3991/ijet.v14i03.9289
+	Schema: dc Element: identifier Qualifier: citation Value: Elmqaddem, Noureddine (2019). Augmented Reality and Virtual Reality in Education. Myth or Reality?. International Journal of Emerging Technologies in Learning (iJET). Vol. 14(03), p. 234. https://doi.org/10.3991/ijet.v14i03.9289
+	Schema: dc Element: description Qualifier: abstract Value: Augmented Reality and Virtual Reality are not new technologies. But several constraints prevented their actual adoption. Recent technological progresses added to the proliferation of affordable hardware and software have made AR and VR more viable and desirable in many domains, including educa-tion; they have been relaunched with new promises previously unimaginable. The nature of AR and VR promises new teaching and learning models that better meet the needs of the 21st century learner. We’re now on a path to re-invent education. This work consists of explaining the reasons behind the new rise of AR and VR and why their actual adoption in education will be a reality in a near fu-ture.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe ITS
+	Schema: dc Element: subject Qualifier: none Value: augmented reality
+	Schema: dc Element: subject Qualifier: none Value: virtual reality
+	Schema: dc Element: subject Qualifier: none Value: educational technology adoption
+	Schema: dc Element: subject Qualifier: none Value: immersive learning
+	Schema: dc Element: subject Qualifier: none Value: 21st century learning
+	Schema: dc Element: subject Qualifier: none Value: teaching-learning model
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: International Journal of Emerging Technologies in Learning (iJET)
+	Schema: dc Element: source Qualifier: none Value: International Journal of Emerging Technologies in Learning (iJET)
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Articles_scientifiques/item_0011/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+10 item_0011
+	Loading dublin core from /import/saf/MIKS_Articles_scientifiques/item_0012/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Organizational Intelligence: Ontological Modeling of Skills
+	Schema: dc Element: contributor Qualifier: author Value: Daoudi, Najima
+	Schema: dc Element: contributor Qualifier: author Value: Nabigh, Majda
+	Schema: dc Element: contributor Qualifier: author Value: Hilal, Imane
+	Schema: dc Element: contributor Qualifier: author Value: Rahimi, Hasnae
+	Schema: dc Element: contributor Qualifier: author Value: Atiki, Fatima Zahra
+	Schema: dc Element: date Qualifier: issued Value: 2020
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.3991/ijac.v13i1.10589
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.3991/ijac.v13i1.10589
+	Schema: dc Element: identifier Qualifier: citation Value: Daoudi, Najima; Nabigh, Majda; Hilal, Imane; Rahimi, Hasnae; Atiki, Fatima Zahra (2020). Organizational Intelligence: Ontological Modeling of Skills. International Journal of Advanced Corporate Learning (iJAC). Vol. 13(1), p. 4. https://doi.org/10.3991/ijac.v13i1.10589
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-0082-5438
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-4668-3068
+	Schema: dc Element: description Qualifier: abstract Value: In both the private and public sectors, human resource management processes face considerable challenges in terms of skills management within organizations. In fact, during the recruitment process, it is difficult to find the right profile for certain functions. To cope with this constraint and thus streamline this process, organizations tend to implement intelligent management of jobs and skills. Most systems of matching a job with a profile face the difficulty of developing and maintaining resources specific to each field. In view of this, ontologies are not only a tool for professional management and strategic management of human resources, but they also make it possible to base the relationship between the couple job / profile. Thus, we propose a construction approach of three ontologies that will play a key role in knowledge management in the context of the Secrétariat Chargé De L’eau but which remains valid for later use in broader contexts.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe ITS
+	Schema: dc Element: subject Qualifier: none Value: organizational intelligence
+	Schema: dc Element: subject Qualifier: none Value: skills management
+	Schema: dc Element: subject Qualifier: none Value: human resource management
+	Schema: dc Element: subject Qualifier: none Value: recruitment
+	Schema: dc Element: subject Qualifier: none Value: knowledge management
+	Schema: dc Element: subject Qualifier: none Value: ontology construction
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: International Journal of Advanced Corporate Learning (iJAC)
+	Schema: dc Element: source Qualifier: none Value: International Journal of Advanced Corporate Learning (iJAC)
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Articles_scientifiques/item_0012/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+11 item_0012
+	Loading dublin core from /import/saf/MIKS_Articles_scientifiques/item_0013/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Public Archives Held by Public Records Creators in Morocco
+	Schema: dc Element: contributor Qualifier: author Value: Bouihi, Houda
+	Schema: dc Element: contributor Qualifier: author Value: El Mostafa, Fayad
+	Schema: dc Element: contributor Qualifier: author Value: Zerouali, Hayat
+	Schema: dc Element: date Qualifier: issued Value: 2026
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.34874/imist.prsm/jis-v25i2.66324
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.34874/imist.prsm/jis-v25i2.66324
+	Schema: dc Element: identifier Qualifier: citation Value: Bouihi, Houda; El Mostafa, Fayad; Zerouali, Hayat (2026). Public Archives Held by Public Records Creators in Morocco. Journal of Information Sciences.
+	Schema: dc Element: description Qualifier: abstract Value: Public archives held by public records creators have long been perceived as a mere administrative management tool. Yet they constitute a documentary resource with a broader social purpose. In Morocco, this diversification of uses is beginning to emerge, driven by Law No. 31-13 on the right of access to information (2018). Based on an exploratory online questionnaire administered from July 2024 to March 2025 (40 usable responses), this article analyses the uses and governance of public archives in Morocco.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS — Équipe AMEPIC
+	Schema: dc Element: subject Qualifier: none Value: public archives
+	Schema: dc Element: subject Qualifier: none Value: right of access to information
+	Schema: dc Element: subject Qualifier: none Value: archival governance
+	Schema: dc Element: subject Qualifier: none Value: archival management
+	Schema: dc Element: subject Qualifier: none Value: Morocco
+	Schema: dc Element: language Qualifier: iso Value: fr
+	Schema: dc Element: publisher Qualifier: none Value: Journal of Information Sciences
+	Schema: dc Element: source Qualifier: none Value: Journal of Information Sciences
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – Diamond OA (PDF autorisé)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Articles_scientifiques/item_0013/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+12 item_0013
+Started: 2026-12-06T10:16:22.656453361Z
+Ended: 2026-12-06T10:16:29.984491736Z
+Elapsed time: 7 secs (7328 msecs)
+The script has completed
+time="2026-12-06T10:16:15Z" level=warning msg="Found orphan containers (esi-dspace-angular, esi-dspace, esi-dspacedb, esi-dspacesolr) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container esi-dspace-cli-run-f12da9d40e33 Creating 
+ Container esi-dspace-cli-run-f12da9d40e33 Created 

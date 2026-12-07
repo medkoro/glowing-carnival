@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Energy transition and digitalization: Small modular reactors and smart grids</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Housni, Hafsa</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Majit, Nissrine</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Amrous, Naila</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Daoudi, Najima</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Malzi, Mohamed Jaoud</dcvalue>
+  <dcvalue element="date" qualifier="issued">2023</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1109/cist56084.2023.10409964</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1109/cist56084.2023.10409964</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Housni, Hafsa; Majit, Nissrine; Amrous, Naila; Daoudi, Najima; Malzi, Mohamed Jaoud (2023). Energy transition and digitalization: Small modular reactors and smart grids. 2023 7th IEEE Congress on Information Science and Technology (CiSt). p. 405-410. https://doi.org/10.1109/cist56084.2023.10409964</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-4668-3068</dcvalue>
+  <dcvalue element="description" qualifier="abstract">This article aims to critically evaluate the current state of digitalization in SGs and SMRs and explore their implications for sustainable energy systems. Herein, we have compiled a table of information sources specifically focused on the integration of digitalization in Smart Grids (SG) and Small Modular Reactors (SMRs). The selected articles were chosen based on specific eligibility, inclusion, and exclusion criteria, ensuring their relevance and quality for our analysis. By conducting an in-depth review of the application of digital technologies in the context of SGs and SMRs, key trends, challenges, and opportunities are identified. The review encompasses various aspects, including advanced sensors, data analytics, optimization techniques, communication technologies, and cybersecurity considerations. The results highlight the potential of deep learning algorithms, data-enabled physics-informed machine learning, and digital twin technology in enhancing the safety, performance, and efficiency of SMRs. Moreover, digital technologies are found to contribute to improved grid management, increased renewable energy integration, and effective demand-side management. However, challenges related to data uncertainty, quality, security, and complexity need to be addressed. The article concludes by emphasizing the transformative potential of digitalization in shaping the future of energy systems and the importance of continued research and collaboration to overcome challenges and fully realize the benefits of digital technologies in the energy transition.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe CIAS</dcvalue>
+  <dcvalue element="subject" qualifier="none">energy transition</dcvalue>
+  <dcvalue element="subject" qualifier="none">digitalization</dcvalue>
+  <dcvalue element="subject" qualifier="none">small modular reactors</dcvalue>
+  <dcvalue element="subject" qualifier="none">smart grid</dcvalue>
+  <dcvalue element="subject" qualifier="none">digital twin</dcvalue>
+  <dcvalue element="subject" qualifier="none">physics-informed machine learning</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">2023 7th IEEE Congress on Information Science and Technology (CiSt)</dcvalue>
+  <dcvalue element="source" qualifier="none">2023 7th IEEE Congress on Information Science and Technology (CiSt)</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

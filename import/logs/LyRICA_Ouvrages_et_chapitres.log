@@ -1,0 +1,91 @@
+The script has started
+Destination collections:
+Owning Collection: Ouvrages et chapitres
+	Loading dublin core from /import/saf/LyRICA_Ouvrages_et_chapitres/item_0001/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Morocco
+	Schema: dc Element: contributor Qualifier: author Value: Ajhoun, Rachida
+	Schema: dc Element: contributor Qualifier: author Value: Daoudi, Najima
+	Schema: dc Element: date Qualifier: issued Value: 2018
+	Schema: dc Element: type Qualifier: none Value: Chapitre d’ouvrage
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1007/978-3-319-68999-9_12
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1007/978-3-319-68999-9_12
+	Schema: dc Element: identifier Qualifier: citation Value: Ajhoun, Rachida; Daoudi, Najima (2018). Morocco. E-Learning in the Middle East and North Africa (MENA) Region. p. 263-283. https://doi.org/10.1007/978-3-319-68999-9_12
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-4668-3068
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: online learning
+	Schema: dc Element: subject Qualifier: none Value: Morocco
+	Schema: dc Element: subject Qualifier: none Value: education system
+	Schema: dc Element: subject Qualifier: none Value: ICT infrastructure
+	Schema: dc Element: subject Qualifier: none Value: ICT in education
+	Schema: dc Element: subject Qualifier: none Value: online learning platforms
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: E-Learning in the Middle East and North Africa (MENA) Region
+	Schema: dc Element: source Qualifier: none Value: E-Learning in the Middle East and North Africa (MENA) Region
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Ouvrages_et_chapitres/item_0001/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+0 item_0001
+	Loading dublin core from /import/saf/LyRICA_Ouvrages_et_chapitres/item_0002/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: State of the Art of Deep Learning Applications in Sentiment Analysis: Psychological Behavior Prediction
+	Schema: dc Element: contributor Qualifier: author Value: Maryame, Naji
+	Schema: dc Element: contributor Qualifier: author Value: Najima, Daoudi
+	Schema: dc Element: contributor Qualifier: author Value: Hasnae, Rahimi
+	Schema: dc Element: contributor Qualifier: author Value: Rachida, Ajhoun
+	Schema: dc Element: date Qualifier: issued Value: 2020
+	Schema: dc Element: type Qualifier: none Value: Chapitre d’ouvrage
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1007/978-981-15-0947-6_42
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1007/978-981-15-0947-6_42
+	Schema: dc Element: identifier Qualifier: citation Value: Maryame, Naji; Najima, Daoudi; Hasnae, Rahimi; Rachida, Ajhoun (2020). State of the Art of Deep Learning Applications in Sentiment Analysis: Psychological Behavior Prediction. Advances in Intelligent Systems and Computing. p. 441-451. https://doi.org/10.1007/978-981-15-0947-6_42
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: sentiment analysis
+	Schema: dc Element: subject Qualifier: none Value: social media
+	Schema: dc Element: subject Qualifier: none Value: online reviews
+	Schema: dc Element: subject Qualifier: none Value: text mining
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Advances in Intelligent Systems and Computing
+	Schema: dc Element: source Qualifier: none Value: Advances in Intelligent Systems and Computing
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Ouvrages_et_chapitres/item_0002/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+1 item_0002
+	Loading dublin core from /import/saf/LyRICA_Ouvrages_et_chapitres/item_0003/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Big Data - Open Data : Quelles valeurs ? Quels enjeux ?
+	Schema: dc Element: contributor Qualifier: author Value: Yousfi, Siham
+	Schema: dc Element: contributor Qualifier: author Value: Rhanoui, Maryem
+	Schema: dc Element: contributor Qualifier: author Value: Mikram, Mounia
+	Schema: dc Element: date Qualifier: issued Value: 2015
+	Schema: dc Element: type Qualifier: none Value: Chapitre d’ouvrage
+	Schema: dc Element: identifier Qualifier: doi Value: 10.3917/dbu.chron.2015.01.0265
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.3917/dbu.chron.2015.01.0265
+	Schema: dc Element: identifier Qualifier: citation Value: Yousfi, Siham; Rhanoui, Maryem; Mikram, Mounia (2015). Big Data - Open Data : Quelles valeurs ? Quels enjeux ?. Big Data - Open Data : Quelles valeurs ? Quels enjeux ?. p. 265-272. https://doi.org/10.3917/dbu.chron.2015.01.0265
+	Schema: dc Element: description Qualifier: abstract Value: Recently, a large amount of records, especially in electronic form, is generated every day. The traditional systems managing these records are no more able to support the indexing of these huge and fast mass of data. New technologies summarized as ‘big data’ have emerged such as MapReduce that allows parallel data processing. In this context the objective of this paper is to propose an implementation of MapReduce programming model in order to optimize Big Electronic Records semantic indexing.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe MERIDIAN
+	Schema: dc Element: subject Qualifier: none Value: big data
+	Schema: dc Element: subject Qualifier: none Value: open data
+	Schema: dc Element: subject Qualifier: none Value: MapReduce
+	Schema: dc Element: subject Qualifier: none Value: semantic indexing
+	Schema: dc Element: subject Qualifier: none Value: electronic records
+	Schema: dc Element: subject Qualifier: none Value: parallel data processing
+	Schema: dc Element: language Qualifier: iso Value: fr
+	Schema: dc Element: publisher Qualifier: none Value: Big Data - Open Data : Quelles valeurs ? Quels enjeux ?
+	Schema: dc Element: source Qualifier: none Value: Big Data - Open Data : Quelles valeurs ? Quels enjeux ?
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Ouvrages_et_chapitres/item_0003/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+2 item_0003
+Started: 2026-12-06T10:15:54.991774638Z
+Ended: 2026-12-06T10:16:00.048838205Z
+Elapsed time: 5 secs (5057 msecs)
+The script has completed
+time="2026-12-06T10:15:48Z" level=warning msg="Found orphan containers (esi-dspace-angular, esi-dspace, esi-dspacedb, esi-dspacesolr) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container esi-dspace-cli-run-15045b680683 Creating 
+ Container esi-dspace-cli-run-15045b680683 Created 

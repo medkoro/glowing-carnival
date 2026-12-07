@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Improving Alzheimer’s Disease Detection from Speech with NLP and PSO: The Impact of Stop Words</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Mettahri, Abdelaziz</dcvalue>
+  <dcvalue element="contributor" qualifier="author">El Khamlichi, Sokaina</dcvalue>
+  <dcvalue element="contributor" qualifier="author">El Haloui, M’barek</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Ettaki, Badia</dcvalue>
+  <dcvalue element="date" qualifier="issued">2026</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.3390/engproc2026168029</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.3390/engproc2026168029</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Mettahri, Abdelaziz; El Khamlichi, Sokaina; El Haloui, M’barek; Ettaki, Badia (2026). Improving Alzheimer’s Disease Detection from Speech with NLP and PSO: The Impact of Stop Words. ICATH 2026. p. 29. https://doi.org/10.3390/engproc2026168029</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Detecting Alzheimer’s Disease (AD) early through speech is an optimistic and non-invasive method. In this study, we examined how Natural Language Processing (NLP) and Particle Swarm Optimization (PSO) for hyperparameter tuning affect classification results using the Pitt Corpus dataset. We found that preprocessing has a strong impact on performance. Keeping stop words helps detection by preserving important language cues. Our feature importance analysis shows that discourse-related words are key indicators of cognitive decline. PSO also improves results, especially for ensemble models, such as Random Forest (RF-PSO), which achieved an AUC of 89.1%. Taken together, these findings confidently show that combining appropriate preprocessing techniques with optimization helps improve reliable AD detection.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle</dcvalue>
+  <dcvalue element="subject" qualifier="none">Alzheimer's disease detection</dcvalue>
+  <dcvalue element="subject" qualifier="none">speech analysis</dcvalue>
+  <dcvalue element="subject" qualifier="none">stop words</dcvalue>
+  <dcvalue element="subject" qualifier="none">particle swarm optimization</dcvalue>
+  <dcvalue element="subject" qualifier="none">hyperparameter optimization</dcvalue>
+  <dcvalue element="subject" qualifier="none">text preprocessing</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">ICATH 2026</dcvalue>
+  <dcvalue element="source" qualifier="none">ICATH 2026</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY (PDF autorisé)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

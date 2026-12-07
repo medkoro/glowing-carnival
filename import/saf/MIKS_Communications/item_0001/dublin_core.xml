@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">On The Formalization of The TOGAF Content MetaModel Using Ontologies</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Idrissi, Bouchra El</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Tetou, Chadia</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Doumi, Karim</dcvalue>
+  <dcvalue element="date" qualifier="issued">2022</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1109/iscv54655.2022.9806063</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1109/iscv54655.2022.9806063</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Idrissi, Bouchra El; Tetou, Chadia; Doumi, Karim (2022). On The Formalization of The TOGAF Content MetaModel Using Ontologies. 2022 International Conference on Intelligent Systems and Computer Vision (ISCV). p. 1-6. https://doi.org/10.1109/iscv54655.2022.9806063</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Ontology, when well designed, provides a semantic model that facilitates human interpretation of models and reduces their ambiguity and complexity. A formal-based standards ontology can be processed automatically by computer programs, providing several benefits such as automatic knowledge discovery and inference, inconsistency detection, and interoperability. Several frameworks have been developed to control the complexity of the enterprise architecture. This paper focuses on the TOGAF framework and precisely on its content metamodel. It analyses and discusses the reported approaches to its formalization using ontologies. Additionally, it proposes some possible future directions to improve this work and enhance its adoption by the industrial world and academic communities.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe IRIS</dcvalue>
+  <dcvalue element="subject" qualifier="none">TOGAF</dcvalue>
+  <dcvalue element="subject" qualifier="none">ontology (information science)</dcvalue>
+  <dcvalue element="subject" qualifier="none">formalization</dcvalue>
+  <dcvalue element="subject" qualifier="none">enterprise architecture</dcvalue>
+  <dcvalue element="subject" qualifier="none">semantic modeling</dcvalue>
+  <dcvalue element="subject" qualifier="none">knowledge discovery</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">2022 International Conference on Intelligent Systems and Computer Vision (ISCV)</dcvalue>
+  <dcvalue element="source" qualifier="none">2022 International Conference on Intelligent Systems and Computer Vision (ISCV)</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

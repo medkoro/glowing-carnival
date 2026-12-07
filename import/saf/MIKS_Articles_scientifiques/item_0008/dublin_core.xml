@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">A Bibliometric Analysis of Nearly a Quarter Century of Competitive Intelligence Research: What Contributions and What Limitations and Prospects?</dcvalue>
+  <dcvalue element="contributor" qualifier="author">ZERHOUNI, Ibtihal</dcvalue>
+  <dcvalue element="contributor" qualifier="author">ASSABANE, Ibrahim</dcvalue>
+  <dcvalue element="date" qualifier="issued">2026</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.37380/jisib.v16i2.3119</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.37380/jisib.v16i2.3119</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">ZERHOUNI, Ibtihal; ASSABANE, Ibrahim (2026). A Bibliometric Analysis of Nearly a Quarter Century of Competitive Intelligence Research: What Contributions and What Limitations and Prospects?. Journal of Intelligence Studies in Business. Vol. 16(2), p. 73-85. https://doi.org/10.37380/jisib.v16i2.3119</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-7800-8307</dcvalue>
+  <dcvalue element="description" qualifier="abstract">This article aims to enrich the scientific literature on business intelligence by exploring its evolution through a systematic review of the literature covering the period from 2000 to 2025. A total of 992 articles were selected from databases such as Scopus, ScienceDirect, etc, The analysis carried out identified the main contributions, limitations and prospects of this approach. This work broadens our understanding of business intelligence and opens up new perspectives on aspects that have not yet been sufficiently addressed, while offering ways of improving the way it operates and is managed in complex environments. This methodological approach could thus promote a better understanding of business intelligence and offer promising avenues for its development.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe CIAS</dcvalue>
+  <dcvalue element="subject" qualifier="none">competitive intelligence</dcvalue>
+  <dcvalue element="subject" qualifier="none">business intelligence</dcvalue>
+  <dcvalue element="subject" qualifier="none">research trends</dcvalue>
+  <dcvalue element="subject" qualifier="none">scientific contributions</dcvalue>
+  <dcvalue element="subject" qualifier="none">research limitations</dcvalue>
+  <dcvalue element="subject" qualifier="none">future research directions</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Journal of Intelligence Studies in Business</dcvalue>
+  <dcvalue element="source" qualifier="none">Journal of Intelligence Studies in Business</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY-NC-ND (PDF autorisé, usage non commercial)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by-nc-nd/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

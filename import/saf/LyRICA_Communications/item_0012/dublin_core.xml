@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Enhancing Large Language Models’ Utility for Medical Question-Answering: A Patient Health Question Summarization Approach</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Zekaoui, Nour Eddine</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Yousfi, Siham</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Mikram, Mounia</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Rhanoui, Maryem</dcvalue>
+  <dcvalue element="date" qualifier="issued">2023</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1109/sita60746.2023.10373720</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1109/sita60746.2023.10373720</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Zekaoui, Nour Eddine; Yousfi, Siham; Mikram, Mounia; Rhanoui, Maryem (2023). Enhancing Large Language Models’ Utility for Medical Question-Answering: A Patient Health Question Summarization Approach. 2023 14th International Conference on Intelligent Systems: Theories and Applications (SITA). p. 1-8. https://doi.org/10.1109/sita60746.2023.10373720</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Large language models (LLMs) offer tremendous potential for answering diverse questions and providing valuable insights. However, to maximize their utility, it is essential to formulate effective prompts or questions. This challenge is particularly pronounced when searching for health-related information inundates the web with questions from consumers about their health. In fact, patients with limited technical vocabulary and inadequate phrasing may struggle to submit questions that accurately convey their concerns, resulting in a significantly higher occurrence of false positives in answer generation. To address this pressing issue, we propose a solution for generating concise and understandable medical questions by summarizing consumer health questions (CHQs). Moreover, our method leverages state-of-the-art language models, has shown effective results. Specifically, we fine-tune a set of Transformer-based models, including Flan-T5, on low resources, using three different medical question summarization datasets. Furthermore, through ablation studies, we demonstrate how generative configuration choices and instruction fine-tuning can significantly impact the final results. Our best English model achieves scores of 54.32%, 38.08%, and 51.98% in terms of ROUGE-1, ROUGE-2, and ROUGE-L, respectively, outperforming exiting methods by 5.82 ROUGE-1 points and providing a potential means to craft good prompts.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe MERIDIAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">large language models</dcvalue>
+  <dcvalue element="subject" qualifier="none">medical question answering</dcvalue>
+  <dcvalue element="subject" qualifier="none">prompt engineering</dcvalue>
+  <dcvalue element="subject" qualifier="none">Flan-T5</dcvalue>
+  <dcvalue element="subject" qualifier="none">low-resource fine-tuning</dcvalue>
+  <dcvalue element="subject" qualifier="none">instruction tuning</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">2023 14th International Conference on Intelligent Systems: Theories and Applications (SITA)</dcvalue>
+  <dcvalue element="source" qualifier="none">2023 14th International Conference on Intelligent Systems: Theories and Applications (SITA)</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

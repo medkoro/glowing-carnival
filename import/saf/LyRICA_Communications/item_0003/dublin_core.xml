@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">On the Use of Modeling 3D Reconstruction and 3D Printing Methods to Improve Simulation-Based Training in Cardiology</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Farahat, Zineb</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Lalondre, Laura</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Zrira, Nabila</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Marzouki, Kamal</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Abdeljelil, Azar</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Hannat, Mohamed</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Serraji, Ikhlass</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Joualla, Wassim</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Hilal, Imane</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Benmiloud, Ibtissam</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Ngote, Nabil</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Megdiche, Kawtar</dcvalue>
+  <dcvalue element="date" qualifier="issued">2023</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1145/3625007.3631604</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1145/3625007.3631604</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Farahat, Zineb; Lalondre, Laura; Zrira, Nabila; Marzouki, Kamal; Abdeljelil, Azar; Hannat, Mohamed; Serraji, Ikhlass; Joualla, Wassim; Hilal, Imane; Benmiloud, Ibtissam; Ngote, Nabil; Megdiche, Kawtar (2023). On the Use of Modeling 3D Reconstruction and 3D Printing Methods to Improve Simulation-Based Training in Cardiology. Proceedings of the International Conference on Advances in Social Networks Analysis and Mining. p. 543-550. https://doi.org/10.1145/3625007.3631604</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-0082-5438</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Simulation in healthcare originates from risky intervention. This training method is nowadays essential and aims to help medical students master medical and surgical gestures. Also, it reduces and limits medical error frequency. Cardiac catheterization allows doctors to place a stent inside a blocked artery in order to hold it open and prevent it from blocking again. This technique remains both frequent and delicate. Therefore, the use of a simulator before practicing it on real patients will allow doctors to acquire good gestural techniques. From this perspective, this paper deals with the creation of a stenting simulator called &quot;Sim-Heart Abulcasis&quot;. Therefore, it is a two-part project, the first one consists of reconstructing a heart volume based on CT scans and then printing it in PLA material. The second is modeling a stent using SolidWorks software and then printing it in resin material. Finally, both printed pieces were fused to create a simulator prototype.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">cardiac catheterization</dcvalue>
+  <dcvalue element="subject" qualifier="none">simulation-based training</dcvalue>
+  <dcvalue element="subject" qualifier="none">3D printing</dcvalue>
+  <dcvalue element="subject" qualifier="none">medical education</dcvalue>
+  <dcvalue element="subject" qualifier="none">polylactic acid</dcvalue>
+  <dcvalue element="subject" qualifier="none">resin printing</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Proceedings of the International Conference on Advances in Social Networks Analysis and Mining</dcvalue>
+  <dcvalue element="source" qualifier="none">Proceedings of the International Conference on Advances in Social Networks Analysis and Mining</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – texte intégral disponible</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

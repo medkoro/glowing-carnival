@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Données et industries des contenus : modélisation et prototypage d’un système de recommandation pour le catalogue d’un service d’information documentaire</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Sennouni, Amine</dcvalue>
+  <dcvalue element="date" qualifier="issued">2021</dcvalue>
+  <dcvalue element="type" qualifier="none">Thèse de doctorat</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Sennouni, Amine (2021). Données et industries des contenus : modélisation et prototypage d’un système de recommandation pour le catalogue d’un service d’information documentaire. École des Sciences de l’Information, Rabat.</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Thèse de doctorat en sciences de l’information soutenue le 1er juillet 2021, préparée à l’École des Sciences de l’Information (Rabat) en codirection internationale.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire MIKS — Équipe IRIS</dcvalue>
+  <dcvalue element="subject" qualifier="none">système de recommandation</dcvalue>
+  <dcvalue element="subject" qualifier="none">industries des contenus</dcvalue>
+  <dcvalue element="subject" qualifier="none">catalogue documentaire</dcvalue>
+  <dcvalue element="subject" qualifier="none">sciences de l’information</dcvalue>
+  <dcvalue element="language" qualifier="iso">fr</dcvalue>
+  <dcvalue element="publisher" qualifier="none">École des Sciences de l’Information, Rabat</dcvalue>
+  <dcvalue element="source" qualifier="none">École des Sciences de l’Information, Rabat</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

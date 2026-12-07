@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Designing a Middleware course for a real time interactive learning in Social Learning Environment</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Zankadi, Hajar</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Hilal, Imane</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Idrissi, Abdellah</dcvalue>
+  <dcvalue element="date" qualifier="issued">2019</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1109/icssd47982.2019.9002672</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1109/icssd47982.2019.9002672</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Zankadi, Hajar; Hilal, Imane; Idrissi, Abdellah (2019). Designing a Middleware course for a real time interactive learning in Social Learning Environment. 2019 1st International Conference on Smart Systems and Data Science (ICSSD). p. 1-5. https://doi.org/10.1109/icssd47982.2019.9002672</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-0082-5438</dcvalue>
+  <dcvalue element="description" qualifier="abstract">E-learning environments have witnessed a growing demand and shown great potential to provide learning opportunities for the seeker of knowledge around the world. However, e-learning environments have been plagued by extremely high drop-out rate due to the lack of interactivity. In this context, e-learning environments should adopt a model for a new form of communication and interaction in order to improve the performance of their learners. We suggest in this paper a social course design that helps learners to explore and finish their courses in an interactive and social way. At the same time, learners will be able to evaluate the effectiveness of the course which will make it easier for tutors to have an idea about the learners’ satisfaction.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">social learning environment</dcvalue>
+  <dcvalue element="subject" qualifier="none">online course design</dcvalue>
+  <dcvalue element="subject" qualifier="none">middleware</dcvalue>
+  <dcvalue element="subject" qualifier="none">real-time interaction</dcvalue>
+  <dcvalue element="subject" qualifier="none">learner dropout</dcvalue>
+  <dcvalue element="subject" qualifier="none">student satisfaction</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">2019 1st International Conference on Smart Systems and Data Science (ICSSD)</dcvalue>
+  <dcvalue element="source" qualifier="none">2019 1st International Conference on Smart Systems and Data Science (ICSSD)</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

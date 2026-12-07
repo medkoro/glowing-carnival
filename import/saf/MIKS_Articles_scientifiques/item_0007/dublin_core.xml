@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">The success factors and objectives of strategic monitoring practices in Sub-Saharan Africa: a case study of Moroccan exporting SMEs</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Assabane, Ibrahim</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Louardy, Hanane</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Bazine, Imad-dine</dcvalue>
+  <dcvalue element="date" qualifier="issued">2026</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.22306/al.v13i1.735</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.22306/al.v13i1.735</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Assabane, Ibrahim; Louardy, Hanane; Bazine, Imad-dine (2026). The success factors and objectives of strategic monitoring practices in Sub-Saharan Africa: a case study of Moroccan exporting SMEs. Acta Logistica. Vol. 13(1), p. 127. https://doi.org/10.22306/al.v13i1.735</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-7800-8307</dcvalue>
+  <dcvalue element="description" qualifier="abstract">The aim of this paper is to clarify the role of the strategic monitoring in the process of internationalization of the Moroccan SMEs in the Sub-Saharan African market and to identify the determinants and risks that influence the success or the failure of this internationalization. The objective is to assess a roadmap for the practice of strategic monitoring adapted to SMEs in the African context. By conducting a study on 14 Moroccan SMEs, the study’s findings confirm that the strategic monitoring practices are influenced by the perceived uncertainties of internationalization relative to six environmental sectors. The management of uncertainty depends on the company's ability and its informational skills to access useful and valid information on the national and international markets. Managing the complexity of a constantly volatile environment requires strategic intelligence stimulated by strategic uncertainty. The results of analysing the collected information enable exporting SMEs to make the right strategic decisions and consequently reduce and/or eliminate perceived uncertainties.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe CIAS</dcvalue>
+  <dcvalue element="subject" qualifier="none">strategic monitoring</dcvalue>
+  <dcvalue element="subject" qualifier="none">internationalization</dcvalue>
+  <dcvalue element="subject" qualifier="none">exporting SMEs</dcvalue>
+  <dcvalue element="subject" qualifier="none">Moroccan SMEs</dcvalue>
+  <dcvalue element="subject" qualifier="none">sub-Saharan Africa</dcvalue>
+  <dcvalue element="subject" qualifier="none">strategic uncertainty</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Acta Logistica</dcvalue>
+  <dcvalue element="source" qualifier="none">Acta Logistica</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY-NC (PDF autorisé, usage non commercial)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by-nc/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

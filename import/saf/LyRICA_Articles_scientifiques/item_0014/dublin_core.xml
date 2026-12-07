@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Machine Learning Models Monitoring in MLOps Context: Metrics and Tools</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Bodor, Anas</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Hnida, Meriem</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Daoudi, Najima</dcvalue>
+  <dcvalue element="date" qualifier="issued">2023</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.3991/ijim.v17i23.43479</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.3991/ijim.v17i23.43479</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Bodor, Anas; Hnida, Meriem; Daoudi, Najima (2023). Machine Learning Models Monitoring in MLOps Context: Metrics and Tools. International Journal of Interactive Mobile Technologies (iJIM). Vol. 17(23), p. 125-139. https://doi.org/10.3991/ijim.v17i23.43479</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-4668-3068</dcvalue>
+  <dcvalue element="description" qualifier="abstract">In many machine learning projects, the lack of an effective monitoring system is a worrying issue. This leads to a series of challenges and risks that compromise the quality, reliability and sustainability of models deployed in production. As Machine Learning gains importance in various fields, poorly implemented monitoring represents a major obstacle to realizing its full potential. This article presents a comprehensive guide of machine learning models monitoring metrics and tool used in the MLOps context. The monitoring of metrics is important to evaluate and validate the performance of a machine-learning model, not only throughout the development phase but also during its deployment in the production environment. It enables real-time data to be collected on various metrics. The purpose of monitoring in MLOps context is to identify potential issues and adjustments made accordingly, guaranteeing consistent model quality and reliability. This article provides a comprehensive guide that introduces and explains a wide range of metrics used for continuous monitoring of ML systems at various stages of the MLOps lifecycle. Additionally, it presents a comparative analysis of available monitoring tools, enabling organizations to optimize their performance and ensure the seamless deployment of their machine learning applications. In essence, it underscores the critical importance of continuous monitoring and tailored metrics for ensuring the success and reliability of machine learning systems.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">MLOps</dcvalue>
+  <dcvalue element="subject" qualifier="none">monitoring indicators</dcvalue>
+  <dcvalue element="subject" qualifier="none">monitoring tools</dcvalue>
+  <dcvalue element="subject" qualifier="none">model deployment</dcvalue>
+  <dcvalue element="subject" qualifier="none">model quality</dcvalue>
+  <dcvalue element="subject" qualifier="none">continuous monitoring</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">International Journal of Interactive Mobile Technologies (iJIM)</dcvalue>
+  <dcvalue element="source" qualifier="none">International Journal of Interactive Mobile Technologies (iJIM)</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY (PDF autorisé)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

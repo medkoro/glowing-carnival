@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Internet of Things for Industry 4.0: A Systematic Literature Review of Technologies, Architectures, Applications, and Challenges</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Haqiq, Nasreddine</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Zaim, Mounia</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Haqiq, Abdelhay</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Sbihi, Mohamed</dcvalue>
+  <dcvalue element="contributor" qualifier="author">El Ouaazizi, Aziza</dcvalue>
+  <dcvalue element="date" qualifier="issued">2026</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.3390/iot7020046</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.3390/iot7020046</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Haqiq, Nasreddine; Zaim, Mounia; Haqiq, Abdelhay; Sbihi, Mohamed; El Ouaazizi, Aziza (2026). Internet of Things for Industry 4.0: A Systematic Literature Review of Technologies, Architectures, Applications, and Challenges. IoT. Vol. 7(2), p. 46. https://doi.org/10.3390/iot7020046</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-2509-9065</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Industry 4.0 is speeding up the move to connected, data-driven, and automated production, where the Internet of Things (IoT) enables sensing, communication, and real-time support for decisions. At the same time, rapid growth in industrial IoT studies has led to scattered technologies, architectures, and results. This paper fills this gap through a systematic literature review on IoT for Industry 4.0. It also helps readers compare methods and choose suitable building blocks for real deployments today. We focus on key technologies, integration architectures, application areas, challenges, trends, and reported benefits. Using PRISMA 2020, we searched five major databases (Scopus, MDPI, IEEE Xplore, ScienceDirect, and Web of Science) for 2020–2025 and found 584 records. After removing duplicates and screening, we kept 96 peer-reviewed studies for detailed analysis. Results show that most studies use a layered stack that combines sensing/actuation, industrial networking, data collection pipelines, and analytics across edge, fog, and cloud resources. MQTT, OPC UA, CoAP, LPWAN, and 5G connectivity are often used for communication, while RAMI 4.0, IIRA, and similar layered models guide system design. Many architectures follow an edge–cloud pattern, with growing focus on digital twin/CPS links and security-by-design. Applications are mainly smart manufacturing, predictive maintenance, and logistics, with added work in energy management, Construction 4.0, and agri-food monitoring. The key barriers remain interoperability, data quality and evaluation gaps, cybersecurity risks, legacy integration, and deployment limits. The review points to future work on edge AI/TinyML, deterministic connectivity, scalable digital twins, trusted data sharing, and sustainable industrial IoT.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">Industrial Internet of Things</dcvalue>
+  <dcvalue element="subject" qualifier="none">Industry 4.0</dcvalue>
+  <dcvalue element="subject" qualifier="none">IoT architecture</dcvalue>
+  <dcvalue element="subject" qualifier="none">edge-cloud architecture</dcvalue>
+  <dcvalue element="subject" qualifier="none">fog computing</dcvalue>
+  <dcvalue element="subject" qualifier="none">digital twin</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">IoT</dcvalue>
+  <dcvalue element="source" qualifier="none">IoT</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY (PDF autorisé)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dspace-dc-types>
+  <dspace-header>
+    <title>Champs de métadonnées spécifiques au dépôt ESI</title>
+    <description>Champs complémentaires utilisés par l'archive ouverte de l'ESI.</description>
+  </dspace-header>
+
+  <dc-type>
+    <schema>dc</schema>
+    <element>identifier</element>
+    <qualifier>orcid</qualifier>
+    <scope_note>Identifiant ORCID d'un auteur (format 0000-0000-0000-0000).</scope_note>
+  </dc-type>
+
+  <dc-type>
+    <schema>dc</schema>
+    <element>description</element>
+    <qualifier>affiliation</qualifier>
+    <scope_note>Structure de recherche de rattachement (laboratoire, équipe).</scope_note>
+  </dc-type>
+</dspace-dc-types>

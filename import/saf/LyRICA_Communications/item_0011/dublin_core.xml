@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Transformer-Driven segmentation of New Lesions in Multiple Sclerosis scans</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Khaoula, Alaoui Belghiti</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Mounia, Mikram</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Maryem, Rhanoui</dcvalue>
+  <dcvalue element="date" qualifier="issued">2023</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1109/sita60746.2023.10373762</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1109/sita60746.2023.10373762</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Khaoula, Alaoui Belghiti; Mounia, Mikram; Maryem, Rhanoui (2023). Transformer-Driven segmentation of New Lesions in Multiple Sclerosis scans. 2023 14th International Conference on Intelligent Systems: Theories and Applications (SITA). p. 1-7. https://doi.org/10.1109/sita60746.2023.10373762</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Multiple sclerosis (MS) is a chronic neurological disorder characterized by the development of lesions in the central nervous system, typically occurring in the brain whose diagnosis and efficacy of treatment monitoring are vital. Timely detection of new lesions is crucial to analyse disease progression and evaluate treatment efficacy. In this study, we use a novel deep learning model; ChangeFormer, for automated detection of the new and enlarging lesions in brain magnetic resonance imaging (MRI) data of MS patients. ChangeFormer utilizes a transformer-based Siamese architecture, leveraging the concept of spacial change detection we applied the model to identify the change in MRI scans, appearing as MS lesions. We evaluate the performance of the model on a publicly available MS dataset and compare it with state-of-the-art methods. Our experimental results demonstrate the effectiveness of ChangeFormer in accurately detecting new and enlarging lesions, showcasing its potential as a valuable tool in clinical practice for monitoring disease activity in MS patients.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe MERIDIAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">multiple sclerosis</dcvalue>
+  <dcvalue element="subject" qualifier="none">lesion detection</dcvalue>
+  <dcvalue element="subject" qualifier="none">lesion expansion</dcvalue>
+  <dcvalue element="subject" qualifier="none">brain MRI</dcvalue>
+  <dcvalue element="subject" qualifier="none">transformer models</dcvalue>
+  <dcvalue element="subject" qualifier="none">Siamese architecture</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">2023 14th International Conference on Intelligent Systems: Theories and Applications (SITA)</dcvalue>
+  <dcvalue element="source" qualifier="none">2023 14th International Conference on Intelligent Systems: Theories and Applications (SITA)</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

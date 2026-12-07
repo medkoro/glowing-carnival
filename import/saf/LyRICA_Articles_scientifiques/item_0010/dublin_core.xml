@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">SMART Chatbots in the E-learning Domain: A Systematic Literature Review</dcvalue>
+  <dcvalue element="contributor" qualifier="author">El Azhari, Khadija</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Hilal, Imane</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Daoudi, Najima</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Ajhoun, Rachida</dcvalue>
+  <dcvalue element="date" qualifier="issued">2023</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.3991/ijim.v17i15.40315</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.3991/ijim.v17i15.40315</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">El Azhari, Khadija; Hilal, Imane; Daoudi, Najima; Ajhoun, Rachida (2023). SMART Chatbots in the E-learning Domain: A Systematic Literature Review. International Journal of Interactive Mobile Technologies (iJIM). Vol. 17(15), p. 4-37. https://doi.org/10.3991/ijim.v17i15.40315</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-0082-5438</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-4668-3068</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Integrating Artificial Intelligence (AI) technologies implied significant growth in variousdomains. Furthermore, many companies integrate AI technologies into their products toenhance the quality of their services. Chatbots are among the AI technologies widely used inseveral areas, especially E-learning. Chatbots support learners in their learning processes byhelping them to find the appropriate answers to their questions. We aim to conduct a systematicliterature review (SLR) to uncover the use of AI chatbots to offload teachers from repetitive andmassive tasks. This article surveys the literature over the period 2016–2022 on the use of AIchatbots in the E-learning domain as they automatically answer learners’ questions. Thus, weidentify, collect, and synthesize multiple research studies on the application of AI chatbots in theE-learning field. Based on the renowned frameworks, PRISMA and PICO, we have succeeded in(1) Developing our research questions and (2) Automatically implementing a solution based onPython language to analyze selected papers, highlighting research gaps, and opening new windowsto guide our future works. Our study shows that chatbots effectively interact with learners. However, there are some drawbacks: (1) Educational chatbots are still limited in their localKnowledge Base (KB), which makes them unable to answer students’ questions correctly. Thus,Chatbot’s KB needs to be extended through external sources, enabling the chatbot to update itsKB over time, making it rich and saving time. (2) Lack of reliable external sources to enrich thechatbot’s KB and make it up to date. (3) Lack of educational chatbots with smart services suchas speech recognition and sentiment analysis to boost the user experience and make learningeasier…</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">chatbots</dcvalue>
+  <dcvalue element="subject" qualifier="none">online learning</dcvalue>
+  <dcvalue element="subject" qualifier="none">educational chatbots</dcvalue>
+  <dcvalue element="subject" qualifier="none">question answering</dcvalue>
+  <dcvalue element="subject" qualifier="none">knowledge base</dcvalue>
+  <dcvalue element="subject" qualifier="none">knowledge base enrichment</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">International Journal of Interactive Mobile Technologies (iJIM)</dcvalue>
+  <dcvalue element="source" qualifier="none">International Journal of Interactive Mobile Technologies (iJIM)</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY (PDF autorisé)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

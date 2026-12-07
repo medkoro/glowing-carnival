@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">The Scientific Production of the Moroccan Researchers in Computer Science from 2007 to 2016: Analysis and Assessment</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Rhassate, Imane</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Amrous, Naila</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Bennani, Samir</dcvalue>
+  <dcvalue element="date" qualifier="issued">2018</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.3991/ijes.v6i4.9810</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.3991/ijes.v6i4.9810</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Rhassate, Imane; Amrous, Naila; Bennani, Samir (2018). The Scientific Production of the Moroccan Researchers in Computer Science from 2007 to 2016: Analysis and Assessment. International Journal of Recent Contributions from Engineering, Science &amp; IT (iJES). Vol. 6(4), p. 49. https://doi.org/10.3991/ijes.v6i4.9810</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0003-0905-3777</dcvalue>
+  <dcvalue element="description" qualifier="abstract">The main purpose of this research is to examine the state of scientific research in the field of Computer Science in Morocco during the last decade and compare the scientific production in this field among the 3 North African countries. Based on a bibliometric study - carried out by searching the Scopus database with a combined search strategy based on the keywords listed - and on an analysis of the data collected, this study evaluated the number of publications, co-authorship and scientific collaboration networks locally in Morocco and regionally with Algeria and Tunisia. There is a lack of communication and collaboration between universities in neighboring countries or sometimes between the universities of the same country. Finally, for conclude, our study presents recommendations for improving the visibility and ranking of the Moroccan university and the Moroccan researcher within its global scientific community.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe CIAS</dcvalue>
+  <dcvalue element="subject" qualifier="none">computer science research</dcvalue>
+  <dcvalue element="subject" qualifier="none">research output</dcvalue>
+  <dcvalue element="subject" qualifier="none">research collaboration networks</dcvalue>
+  <dcvalue element="subject" qualifier="none">co-authorship</dcvalue>
+  <dcvalue element="subject" qualifier="none">Algeria</dcvalue>
+  <dcvalue element="subject" qualifier="none">Tunisia</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">International Journal of Recent Contributions from Engineering, Science &amp; IT (iJES)</dcvalue>
+  <dcvalue element="source" qualifier="none">International Journal of Recent Contributions from Engineering, Science &amp; IT (iJES)</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY (PDF autorisé)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

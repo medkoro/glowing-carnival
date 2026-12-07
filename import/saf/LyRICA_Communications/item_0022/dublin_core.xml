@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Combination of Stylo-based Features and Frequency-based Features for Identifying the Author of Short Arabic Text</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Al-Sarem, Mohammed</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Cherif, Walid</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Wahab, Ahmed Abdel</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Emara, Abdel-Hamid</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Kissi, Mohamed</dcvalue>
+  <dcvalue element="date" qualifier="issued">2018</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1145/3289402.3289500</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1145/3289402.3289500</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Al-Sarem, Mohammed; Cherif, Walid; Wahab, Ahmed Abdel; Emara, Abdel-Hamid; Kissi, Mohamed (2018). Combination of Stylo-based Features and Frequency-based Features for Identifying the Author of Short Arabic Text. Proceedings of the 12th International Conference on Intelligent Systems: Theories and Applications. p. 1-6. https://doi.org/10.1145/3289402.3289500</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Authorship verification (AV) is a binary classification task which aims at verifying whether a given text is written by a specific author. In terms of Arabic language, this task is poorly addressed especially with short texts. The current study examines the performance of authorship verifications in the context of short Arabic documents. The Bagging classifier is applied on two different datasets. First, a balanced dataset is examined with different features combinations. In terms of authorship features, two features types are used: stylo-based features (SF) and frequency-based features (FF). And secondly, the same experiment is conducted with an unbalanced dataset.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle</dcvalue>
+  <dcvalue element="subject" qualifier="none">authorship verification</dcvalue>
+  <dcvalue element="subject" qualifier="none">Arabic text</dcvalue>
+  <dcvalue element="subject" qualifier="none">short text</dcvalue>
+  <dcvalue element="subject" qualifier="none">frequency-based features</dcvalue>
+  <dcvalue element="subject" qualifier="none">feature combination</dcvalue>
+  <dcvalue element="subject" qualifier="none">bagging classifier</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Proceedings of the 12th International Conference on Intelligent Systems: Theories and Applications</dcvalue>
+  <dcvalue element="source" qualifier="none">Proceedings of the 12th International Conference on Intelligent Systems: Theories and Applications</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Optimization of support vector machine hyperparameters in the tissue classification of lung cancer via gene expression</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Salma, Hajji</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Boubker, Sbihi</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Fatima, Mourchid</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Amine, Sennouni</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Rachid, Gouarti</dcvalue>
+  <dcvalue element="date" qualifier="issued">2026</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1109/iraset68627.2026.11538528</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1109/iraset68627.2026.11538528</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Salma, Hajji; Boubker, Sbihi; Fatima, Mourchid; Amine, Sennouni; Rachid, Gouarti (2026). Optimization of support vector machine hyperparameters in the tissue classification of lung cancer via gene expression. 2026 6th International Conference on Innovative Research in Applied Science, Engineering and Technology (IRASET). p. 1-5. https://doi.org/10.1109/iraset68627.2026.11538528</dcvalue>
+  <dcvalue element="description" qualifier="abstract">According to 2022 statistics of the World Health Organization (WHO), lung cancer remained the leading cause of mortality, due to late diagnosis and insufficient treatment, which contributed to the increase in the incidence and mortality rates. This article investigates the integration of principal component analysis (PCA) for dimensionality reduction with a support vector machine (SVM) model to classify and predict lung squamous cell carcinoma (LUSC) tissue types using unbalanced cancer data. The study aims to identify optimal model hyperparameters for improved classification of gene expression data (RNA-Seq) from the TCGA-LUSC project. Model optimization involves a comparison between exhaustive search and a Bayesian-based framework, with training and evaluation conducted using classification metrics and $\mathbf{1 0}$-fold cross-validation. The findings include a tissue classification accuracy of at least 99% in cross-validation and a comprehensive list of the SVM model’s hyperparameter values.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe TICAR</dcvalue>
+  <dcvalue element="subject" qualifier="none">lung squamous cell carcinoma</dcvalue>
+  <dcvalue element="subject" qualifier="none">tissue classification</dcvalue>
+  <dcvalue element="subject" qualifier="none">gene expression</dcvalue>
+  <dcvalue element="subject" qualifier="none">support vector machine</dcvalue>
+  <dcvalue element="subject" qualifier="none">hyperparameter optimization</dcvalue>
+  <dcvalue element="subject" qualifier="none">principal component analysis</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">2026 6th International Conference on Innovative Research in Applied Science, Engineering and Technology (IRASET)</dcvalue>
+  <dcvalue element="source" qualifier="none">2026 6th International Conference on Innovative Research in Applied Science, Engineering and Technology (IRASET)</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

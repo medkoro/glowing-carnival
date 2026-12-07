@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Towards a social learning environment</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Zankadi, Hajar</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Hilal, Imane</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Daoudi, Najima</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Idrissi, Abdellah</dcvalue>
+  <dcvalue element="date" qualifier="issued">2019</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1145/3366030.3366120</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1145/3366030.3366120</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Zankadi, Hajar; Hilal, Imane; Daoudi, Najima; Idrissi, Abdellah (2019). Towards a social learning environment. Proceedings of the 21st International Conference on Information Integration and Web-based Applications &amp; Services. p. 607-610. https://doi.org/10.1145/3366030.3366120</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-0082-5438</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-4668-3068</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Nowadays, e-learning environments have proved a prominent success among the learners as they provide them with open access to educational resources. Despite their benefits, many learners decide to stop their online learning due to the lack of interaction and satisfaction. The missing of appropriate course design encourages learners to be inactive and then take the decision to dropout. Redesigned e-learning environments' courses is essential in order to respond to learners' personal needs vis-à-vis their online courses.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">social learning environment</dcvalue>
+  <dcvalue element="subject" qualifier="none">online learning</dcvalue>
+  <dcvalue element="subject" qualifier="none">learner dropout</dcvalue>
+  <dcvalue element="subject" qualifier="none">student interaction</dcvalue>
+  <dcvalue element="subject" qualifier="none">student satisfaction</dcvalue>
+  <dcvalue element="subject" qualifier="none">course design</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Proceedings of the 21st International Conference on Information Integration and Web-based Applications &amp; Services</dcvalue>
+  <dcvalue element="source" qualifier="none">Proceedings of the 21st International Conference on Information Integration and Web-based Applications &amp; Services</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

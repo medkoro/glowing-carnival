@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Implementation of a Machine Learning-Based MOOC Recommender System Using Learner Motivation Prediction</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Assami, Sara</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Daoudi, Najima</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Ajhoun, Rachida</dcvalue>
+  <dcvalue element="date" qualifier="issued">2022</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.3991/ijep.v12i5.30523</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.3991/ijep.v12i5.30523</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Assami, Sara; Daoudi, Najima; Ajhoun, Rachida (2022). Implementation of a Machine Learning-Based MOOC Recommender System Using Learner Motivation Prediction. International Journal of Engineering Pedagogy (iJEP). Vol. 12(5), p. 68-85. https://doi.org/10.3991/ijep.v12i5.30523</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-4668-3068</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0003-3796-1123</dcvalue>
+  <dcvalue element="description" qualifier="abstract">The phenomenon of high dropout rates has been the concern of MOOC providers and educators since the emergence of this disruptive technology in online learning. This led to the focus on learner motivation studies from different aspects: demotivation signs detection, learning path personalization, course recommendation, etc. Our paper aims to predict learner motivation for MOOCs to select the right MOOC for the right learner. So, we predict the motivation in an educational data mining approach by extracting and preprocessing learners' navigation traces on a MOOC platform and building a machine learning model that predicts accurately a given learner motivation for a MOOC. The comparison of the performance of four supervised learning algorithms resulted in the selection of the random forest classifier as a modeling technique for motivation prediction. Afterward, the Machine Learning-based recommendation function was tested for learners of the MOOC platform dataset to recommend the Top-10 MOOCs suitable for the target learner. Finally, further research on learner characteristics considered in recommender systems could enlarge the recommendation scope of MOOCs and maintain learner motivation.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">MOOCs</dcvalue>
+  <dcvalue element="subject" qualifier="none">course recommendation</dcvalue>
+  <dcvalue element="subject" qualifier="none">dropout</dcvalue>
+  <dcvalue element="subject" qualifier="none">educational data mining</dcvalue>
+  <dcvalue element="subject" qualifier="none">random forest</dcvalue>
+  <dcvalue element="subject" qualifier="none">recommender systems</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">International Journal of Engineering Pedagogy (iJEP)</dcvalue>
+  <dcvalue element="source" qualifier="none">International Journal of Engineering Pedagogy (iJEP)</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY (PDF autorisé)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

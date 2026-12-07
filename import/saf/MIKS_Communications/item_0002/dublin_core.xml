@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">State of Agile software development in the moroccan context and Integration of AI: A systematic review (SLR)</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Fellah, Najoua</dcvalue>
+  <dcvalue element="contributor" qualifier="author">El Maallam, Mina</dcvalue>
+  <dcvalue element="contributor" qualifier="author">El Idrissi, Bouchra</dcvalue>
+  <dcvalue element="date" qualifier="issued">2025</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1109/iraset64571.2025.11008287</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1109/iraset64571.2025.11008287</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Fellah, Najoua; El Maallam, Mina; El Idrissi, Bouchra (2025). State of Agile software development in the moroccan context and Integration of AI: A systematic review (SLR). 2025 5th International Conference on Innovative Research in Applied Science, Engineering and Technology (IRASET). p. 1-8. https://doi.org/10.1109/iraset64571.2025.11008287</dcvalue>
+  <dcvalue element="description" qualifier="abstract">The emergence of artificial intelligence offers promising prospects. The integration of AI into the various practices of agile software development should increase productivity, efficiency, quality, innovation and minimize project delays through the automation of routine tasks. AI also brings with it a central ethical challenge. Objective This study aims to determine future guidelines and gaps relating to the alliance of artificial intelligence and agility in software development, and more specifically in the Moroccan context, the authors stated that an analysis of studies established in the past and present is crucial, even inevitable, to establish and build a foundation for the future. Methodology We followed the guidelines recommended by Kitchenham to produce a systematic review. We examined 1308 papers, 16 of which were directly relevant to our problem. Six databases were chosen: IEEEXPLORE, SCOPUS, Web of Science, ACM, Science direct and DBLP. Results The results show that the perception and adoption of agility depend first and foremost on the context, the corporate culture and the mindset of teams, but also on customer requirements and the nature of projects. The benefits, challenges and barriers to adopting agility in Morocco are in line with existing literature. The application of AI in agile software development projects in Morocco remains a notable gap in the literature.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe IRIS</dcvalue>
+  <dcvalue element="subject" qualifier="none">agile software development</dcvalue>
+  <dcvalue element="subject" qualifier="none">artificial intelligence integration</dcvalue>
+  <dcvalue element="subject" qualifier="none">organizational culture</dcvalue>
+  <dcvalue element="subject" qualifier="none">AI ethics</dcvalue>
+  <dcvalue element="subject" qualifier="none">automation of routine tasks</dcvalue>
+  <dcvalue element="subject" qualifier="none">software productivity</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">2025 5th International Conference on Innovative Research in Applied Science, Engineering and Technology (IRASET)</dcvalue>
+  <dcvalue element="source" qualifier="none">2025 5th International Conference on Innovative Research in Applied Science, Engineering and Technology (IRASET)</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

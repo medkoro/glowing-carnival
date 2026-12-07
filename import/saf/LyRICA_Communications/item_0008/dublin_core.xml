@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">MLOps: Overview of Current State and Future Directions</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Bodor, Anas</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Hnida, Meriem</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Najima, Daoudi</dcvalue>
+  <dcvalue element="date" qualifier="issued">2023</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1007/978-3-031-26852-6_14</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1007/978-3-031-26852-6_14</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Bodor, Anas; Hnida, Meriem; Najima, Daoudi (2023). MLOps: Overview of Current State and Future Directions. Lecture Notes in Networks and Systems. p. 156-165. https://doi.org/10.1007/978-3-031-26852-6_14</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">MLOps</dcvalue>
+  <dcvalue element="subject" qualifier="none">machine learning pipelines</dcvalue>
+  <dcvalue element="subject" qualifier="none">machine learning lifecycle</dcvalue>
+  <dcvalue element="subject" qualifier="none">embedded machine learning</dcvalue>
+  <dcvalue element="subject" qualifier="none">edge computing</dcvalue>
+  <dcvalue element="subject" qualifier="none">Internet of Things</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Lecture Notes in Networks and Systems</dcvalue>
+  <dcvalue element="source" qualifier="none">Lecture Notes in Networks and Systems</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

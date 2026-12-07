@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Morocco</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Ajhoun, Rachida</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Daoudi, Najima</dcvalue>
+  <dcvalue element="date" qualifier="issued">2018</dcvalue>
+  <dcvalue element="type" qualifier="none">Chapitre d’ouvrage</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1007/978-3-319-68999-9_12</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1007/978-3-319-68999-9_12</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Ajhoun, Rachida; Daoudi, Najima (2018). Morocco. E-Learning in the Middle East and North Africa (MENA) Region. p. 263-283. https://doi.org/10.1007/978-3-319-68999-9_12</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-4668-3068</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">online learning</dcvalue>
+  <dcvalue element="subject" qualifier="none">Morocco</dcvalue>
+  <dcvalue element="subject" qualifier="none">education system</dcvalue>
+  <dcvalue element="subject" qualifier="none">ICT infrastructure</dcvalue>
+  <dcvalue element="subject" qualifier="none">ICT in education</dcvalue>
+  <dcvalue element="subject" qualifier="none">online learning platforms</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">E-Learning in the Middle East and North Africa (MENA) Region</dcvalue>
+  <dcvalue element="source" qualifier="none">E-Learning in the Middle East and North Africa (MENA) Region</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

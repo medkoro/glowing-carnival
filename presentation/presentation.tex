@@ -1,0 +1,563 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+\usetheme{Madrid}
+\definecolor{esiblue}{RGB}{12,52,99}
+\definecolor{esiteal}{RGB}{0,128,128}
+\setbeamercolor{structure}{fg=esiblue}
+\setbeamercolor{palette primary}{bg=esiblue,fg=white}
+\setbeamercolor{palette secondary}{bg=esiblue!85,fg=white}
+\setbeamercolor{palette tertiary}{bg=esiblue!70,fg=white}
+\setbeamercolor{frametitle}{bg=esiblue,fg=white}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{blocks}[rounded][shadow=true]
+\setbeamertemplate{itemize items}[circle]
+\setlength{\parskip}{2pt}
+
+\newcommand{\fullshot}[2]{%
+  \begin{center}
+  \IfFileExists{screenshots/#1}{%
+    \includegraphics[width=0.92\textwidth,height=0.58\textheight,keepaspectratio]{screenshots/#1}%
+  }{%
+    \fbox{\begin{minipage}[c][0.52\textheight][c]{0.86\textwidth}
+      \centering
+      {\bfseries Capture d'écran à insérer}\\[6pt]
+      {\ttfamily screenshots/#1}\\[6pt]
+      {\footnotesize #2}
+    \end{minipage}}%
+  }
+  \end{center}
+}
+
+\newcommand{\smallshot}[2]{%
+  \IfFileExists{screenshots/#1}{%
+    \includegraphics[width=\linewidth,height=0.28\textheight,keepaspectratio]{screenshots/#1}%
+  }{%
+    \fbox{\begin{minipage}[c][0.26\textheight][c]{0.92\linewidth}
+      \centering
+      {\scriptsize\bfseries Capture à insérer}\\[2pt]
+      {\tiny\ttfamily #1}\\[2pt]
+      {\tiny #2}
+    \end{minipage}}%
+  }
+}
+
+\title[Archive ouverte de l'ESI]{Archive ouverte de l'ESI}
+\subtitle{Mise en place d'un dépôt institutionnel avec DSpace 10.1}
+\author[Nom Prénom]{Nom Prénom}
+\institute[ESI]{École des Sciences de l'Information -- Rabat\\[2pt]
+  M.5.5.1 Cadre réglementaire de protection et d'accès à l'information\\[2pt]
+  Pr. Lrhoul Hanae}
+\date{Décembre 2026}
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+\begin{frame}{Plan de la présentation}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \begin{enumerate}
+        \item Contexte et objectifs
+        \item Cadre réglementaire et droits
+        \item Choix de DSpace 10.1
+        \item Architecture et déploiement
+        \item Structure de l'archive
+        \item Collecte et recensement
+      \end{enumerate}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{enumerate}
+        \setcounter{enumi}{6}
+        \item Politique de métadonnées
+        \item Import par lots
+        \item Contrôle qualité
+        \item Résultats et indicateurs
+        \item Interface et administration
+        \item Limites et perspectives
+      \end{enumerate}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Contexte et objectifs}
+  \begin{block}{Un besoin institutionnel}
+    L'ESI produit de nombreuses publications scientifiques, mais celles-ci restent dispersées
+    entre les revues, les actes de colloques et les pages personnelles.
+  \end{block}
+  \begin{itemize}
+    \item 2 départements : GDCC et GDVSRM.
+    \item 2 laboratoires : LyRICA et MIKS, soit 8 équipes de recherche.
+    \item 41 enseignants-chercheurs recensés sur le site de l'ESI.
+    \item Aucun dépôt institutionnel centralisant les publications et les thèses.
+  \end{itemize}
+  \begin{block}{Objectif}
+    Mettre en place une archive ouverte conforme aux standards, capable de collecter,
+    conserver, décrire et diffuser les publications de l'ESI.
+  \end{block}
+\end{frame}
+
+\begin{frame}{Objectifs spécifiques et livrables}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Réalisation}
+        \begin{itemize}
+          \item Installer DSpace 10.1.
+          \item Construire l'arborescence communautés et collections.
+          \item Collecter et recenser les publications.
+          \item Importer les notices par lots.
+          \item Contrôler la qualité des métadonnées.
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Livrables}
+        \begin{itemize}
+          \item Dépôt DSpace fonctionnel.
+          \item Recensement de 70 notices.
+          \item Rapport de contrôle qualité.
+          \item Support de présentation.
+          \item Guide de prise en main et de démonstration.
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+  \vfill
+  \begin{center}
+    \small Une démarche reproductible, documentée et conforme au cadre réglementaire.
+  \end{center}
+\end{frame}
+
+\begin{frame}[shrink=8]{Cadre réglementaire et droits}
+  \begin{block}{Principes appliqués}
+    \begin{itemize}
+      \item Le dépôt des métadonnées est toujours possible ; le dépôt du PDF dépend de la politique de l'éditeur.
+      \item Respect du droit d'auteur et des licences : CC BY, CC BY-SA, CC BY-ND, CC BY-NC, CC BY-NC-ND, Diamond OA.
+      \item Protection des données personnelles : seules les données scientifiques et les identifiants ORCID sont exposés.
+      \item Politique de correction et de retrait sur demande motivée.
+    \end{itemize}
+  \end{block}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \begin{block}{État du corpus}
+        \begin{itemize}
+          \item 39 notices en accès ouvert.
+          \item 31 notices en accès restreint (métadonnées seules).
+          \item 4 PDF déposés lorsque la licence l'autorise.
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Références}
+        \begin{itemize}
+          \item Loi marocaine 09-08 sur les données personnelles.
+          \item Recommandations OpenAIRE et COAR.
+          \item Bonnes pratiques des archives ouvertes institutionnelles.
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Pourquoi DSpace 10.1 ?}
+  \begin{columns}[T]
+    \begin{column}{0.52\textwidth}
+      \begin{block}{Une solution standard}
+        \begin{itemize}
+          \item Version stable la plus récente (septembre 2026).
+          \item Dublin Core, OAI-PMH, API REST et interface Angular.
+          \item Communautés, collections, workflow éditorial et gestion fine des droits.
+          \item Recherche facettée et statistiques d'usage.
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.44\textwidth}
+      \begin{block}{Pour notre projet}
+        \begin{itemize}
+          \item Logiciel libre et largement adopté.
+          \item Déploiement reproductible avec Docker Compose.
+          \item Séparation claire entre interface publique et administration.
+          \item Capacité à accueillir les dépôts des départements et laboratoires.
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+  \vfill
+  \begin{center}
+    \small Une base pérenne pour l'archive ouverte de l'ESI.
+  \end{center}
+\end{frame}
+
+\begin{frame}{Architecture et déploiement}
+  \begin{block}{Chaîne applicative}
+    \centering
+    \ttfamily Navigateur \(\rightarrow\) Angular (port 4000) \(\rightarrow\) API REST (port 8081) \(\rightarrow\) PostgreSQL + Solr + Assetstore
+  \end{block}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Composants}
+        \begin{itemize}
+          \item 4 conteneurs : interface, backend, base de données, indexation.
+          \item Un conteneur CLI pour l'administration et les imports.
+          \item Réseau Docker dédié et volumes persistants.
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Accès}
+        \begin{itemize}
+          \item Interface : \url{http://localhost:4000}
+          \item API : \url{http://localhost:8081/server/api}
+          \item Administration : compte dédié et rôles.
+          \item Journalisation et sauvegarde à prévoir en production.
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Structure de l'archive}
+  \begin{columns}[T]
+    \begin{column}{0.52\textwidth}
+      \begin{block}{Arborescence}
+        \begin{itemize}
+          \item Une communauté racine : \textbf{ESI}.
+          \item 4 communautés : GDCC, GDVSRM, LyRICA et MIKS.
+          \item 4 collections par communauté : articles, communications, ouvrages et chapitres, thèses et mémoires.
+          \item Soit 16 collections et 21 objets de structure.
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.44\textwidth}
+      \begin{block}{Handles}
+        \begin{itemize}
+          \item Racine : \texttt{123456789/1}
+          \item GDCC : \texttt{123456789/2}
+          \item GDVSRM : \texttt{123456789/7}
+          \item LyRICA : \texttt{123456789/12}
+          \item MIKS : \texttt{123456789/17}
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+  \vfill
+  \begin{center}
+    \small Chaque collection peut recevoir des dépôts et disposer de son propre workflow de validation.
+  \end{center}
+\end{frame}
+
+\begin{frame}{Arborescence dans DSpace}
+  \fullshot{structure.png}{Page de la communauté ESI avec ses quatre sous-communautés et ses collections.}
+\end{frame}
+
+\begin{frame}{Collecte et recensement}
+  \begin{columns}[T]
+    \begin{column}{0.5\textwidth}
+      \begin{block}{Sources mobilisées}
+        \begin{itemize}
+          \item OpenAlex et Crossref : 67 notices.
+          \item Compléments ciblés : site ESI, Journal of Information Sciences.
+          \item ORCID : 9 chercheurs identifiés, 43 mentions dans 33 notices.
+          \item Google Scholar : vérification manuelle, pas de moissonnage automatisé.
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \begin{block}{Corpus final}
+        \begin{itemize}
+          \item 70 notices, de 2015 à 2026.
+          \item 33 articles, 31 communications, 4 chapitres, 2 thèses.
+          \item 68 DOI, 63 résumés, 135 auteurs uniques.
+          \item 66 notices en anglais, 4 en français.
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+  \vfill
+  \begin{center}
+    \small Méthode : requêtes par affiliation, dédoublonnage par DOI, fusion des métadonnées et contrôle des droits.
+  \end{center}
+\end{frame}
+
+\begin{frame}{Politique de métadonnées Dublin Core}
+  \begin{columns}[T]
+    \begin{column}{0.5\textwidth}
+      \footnotesize
+      \begin{tabular}{@{}ll@{}}
+        \toprule
+        Champ & Statut\\
+        \midrule
+        \texttt{dc.title} & Obligatoire\\
+        \texttt{dc.contributor.author} & Obligatoire\\
+        \texttt{dc.date.issued} & Obligatoire\\
+        \texttt{dc.type} & Obligatoire\\
+        \texttt{dc.language.iso} & Obligatoire\\
+        \texttt{dc.subject} & Obligatoire\\
+        \texttt{dc.rights} & Obligatoire\\
+        \texttt{dc.identifier.doi} & Recommandé\\
+        \texttt{dc.identifier.uri} & Recommandé\\
+        \bottomrule
+      \end{tabular}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \footnotesize
+      \begin{tabular}{@{}ll@{}}
+        \toprule
+        Champ & Statut\\
+        \midrule
+        \texttt{dc.description.abstract} & Recommandé\\
+        \texttt{dc.publisher} & Recommandé\\
+        \texttt{dc.source} & Recommandé\\
+        \texttt{dc.identifier.orcid} & Recommandé\\
+        \texttt{dc.description.affiliation} & Recommandé\\
+        \bottomrule
+      \end{tabular}
+      \vspace{4pt}
+      \begin{block}{Règles de qualité}
+        \begin{itemize}
+          \item Auteurs au format \og Famille, Prénom \fg.
+          \item DOI normalisé et vérifié.
+          \item Au moins 3 mots-clés par notice.
+          \item Vocabulaire contrôlé pour les droits.
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+  \vfill
+  \begin{center}
+    \small Deux champs spécifiques ont été enregistrés : \texttt{dc.identifier.orcid} et \texttt{dc.description.affiliation}.
+  \end{center}
+\end{frame}
+
+\begin{frame}{Import par lots avec le format SAF}
+  \begin{block}{Principe}
+    Chaque lot contient un fichier \texttt{dublin\_core.xml}, un fichier \texttt{contents} et, le cas échéant, le PDF.
+    L'import est réalisé avec la commande \texttt{dspace import} et un fichier de correspondance (mapfile).
+  \end{block}
+  \begin{block}{Commande utilisée}
+    \scriptsize
+    \ttfamily
+    dspace import -a -s /import/saf/<lot> -c <handle> -e admin@esi.ac.ma -m /import/map/<lot>.map
+  \end{block}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Organisation}
+        \begin{itemize}
+          \item 8 lots, un par collection alimentée.
+          \item Mapfiles et journaux conservés.
+          \item Import idempotent et traçable.
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Résultat}
+        \begin{itemize}
+          \item 70 notices importées sur 70.
+          \item 0 échec, 4 PDF attachés.
+          \item Indexation Solr reconstruite.
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Contrôle qualité}
+  \begin{columns}[T]
+    \begin{column}{0.5\textwidth}
+      \begin{block}{Contrôles automatisés}
+        \begin{itemize}
+          \item Doublons de DOI et de titres.
+          \item Résolution des DOI auprès de doi.org.
+          \item Champs obligatoires et format des auteurs.
+          \item Richesse des mots-clés et cohérence des droits.
+          \item Présence des PDF et unicité dans DSpace.
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \begin{block}{Résultats}
+        \begin{itemize}
+          \item 68 DOI résolus sur 68.
+          \item 0 doublon, 0 erreur bloquante.
+          \item 4 PDF présents sur 4 attendus.
+          \item 6 avertissements : équipe non renseignée.
+          \item 8 collections vides : départements GDCC et GDVSRM.
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+  \vfill
+  \begin{center}
+    \small Le rapport détaillé et le fichier des anomalies sont livrés avec le dépôt.
+  \end{center}
+\end{frame}
+
+\begin{frame}{Résultats et indicateurs}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Répartition des notices}
+        \footnotesize
+        \begin{tabular}{@{}lcc@{}}
+          \toprule
+          Structure & Collections & Notices\\
+          \midrule
+          GDCC & 4 & 0\\
+          GDVSRM & 4 & 0\\
+          LyRICA & 4 & 46\\
+          MIKS & 4 & 24\\
+          \midrule
+          Total & 16 & 70\\
+          \bottomrule
+        \end{tabular}
+      \end{block}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Indicateurs clés}
+        \begin{itemize}
+          \item 56\,\% de notices en accès ouvert.
+          \item 47\,\% de notices avec ORCID.
+          \item 5,8 mots-clés par notice en moyenne.
+          \item 8 collections sur 16 alimentées.
+          \item 4 PDF disponibles en texte intégral.
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+  \vfill
+  \begin{center}
+    \small Les collections départementales sont prêtes à recevoir leurs premiers dépôts.
+  \end{center}
+\end{frame}
+
+\begin{frame}{Interface publique}
+  \begin{columns}[T]
+    \begin{column}{0.32\textwidth}
+      \centering
+      \smallshot{home.png}{Page d'accueil}
+    \end{column}
+    \begin{column}{0.32\textwidth}
+      \centering
+      \smallshot{collection.png}{Collection LyRICA}
+    \end{column}
+    \begin{column}{0.32\textwidth}
+      \centering
+      \smallshot{item.png}{Notice détaillée}
+    \end{column}
+  \end{columns}
+  \vspace{4pt}
+  \begin{itemize}
+    \item Navigation par communauté, collection et type de document.
+    \item Notice enrichie : DOI, ORCID, affiliation, droits et fichier.
+    \item Interface responsive et accessible.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}[shrink=5]{Recherche et navigation}
+  \begin{columns}[T]
+    \begin{column}{0.55\textwidth}
+      \fullshot{search.png}{Recherche facettée par auteur, type, année et langue.}
+    \end{column}
+    \begin{column}{0.42\textwidth}
+      \begin{block}{Fonctionnalités}
+        \begin{itemize}
+          \item Recherche simple et avancée.
+          \item Filtres par auteur, type, année, langue et collection.
+          \item Tri par pertinence et par date.
+          \item Accès direct au DOI et au fichier.
+        \end{itemize}
+      \end{block}
+      \begin{block}{Usage}
+        \begin{itemize}
+          \item Valorisation des publications de l'ESI.
+          \item Découverte par les étudiants et les chercheurs.
+          \item Alimentation possible via OAI-PMH.
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Administration et workflow}
+  \begin{columns}[T]
+    \begin{column}{0.32\textwidth}
+      \centering
+      \smallshot{admin.png}{Administration}
+    \end{column}
+    \begin{column}{0.32\textwidth}
+      \centering
+      \smallshot{submission.png}{Formulaire de dépôt}
+    \end{column}
+    \begin{column}{0.30\textwidth}
+      \begin{block}{Administration}
+        \begin{itemize}
+          \item Utilisateurs, groupes et rôles.
+          \item Gestion des collections.
+          \item Registre des métadonnées.
+          \item Workflow de validation.
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+  \vspace{4pt}
+  \begin{block}{Workflow recommandé}
+    \centering
+    Dépôt \(\rightarrow\) contrôle des métadonnées et des droits \(\rightarrow\) validation \(\rightarrow\) publication
+  \end{block}
+\end{frame}
+
+\begin{frame}{Limites et perspectives}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Limites}
+        \begin{itemize}
+          \item Collections GDCC et GDVSRM encore vides.
+          \item Seuls 4 PDF ont pu être déposés pour des raisons de droits.
+          \item Quelques équipes non renseignées dans les métadonnées.
+          \item Pas de moissonnage automatique de Google Scholar.
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Perspectives}
+        \begin{itemize}
+          \item Compléter les collections départementales.
+          \item Automatiser la collecte via OAI-PMH et ORCID.
+          \item Renforcer le contrôle d'autorité auteurs et ORCID.
+          \item Déployer en production : HTTPS, sauvegardes, statistiques.
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+  \vfill
+  \begin{center}
+    \small Une archive ouverte n'est pas un projet ponctuel : c'est un service à faire vivre.
+  \end{center}
+\end{frame}
+
+\begin{frame}{Conclusion}
+  \begin{block}{Ce qui a été réalisé}
+    \begin{itemize}
+      \item DSpace 10.1 installé, configuré et opérationnel.
+      \item 4 communautés et 16 collections créées.
+      \item 70 notices importées, 68 DOI vérifiés, 4 PDF déposés.
+      \item Contrôle qualité automatisé et rapport livré.
+      \item Interface publique et administration fonctionnelles.
+    \end{itemize}
+  \end{block}
+  \vfill
+  \begin{center}
+    {\Large\bfseries Merci de votre attention}\\[8pt]
+    {\large Questions et démonstration}
+  \end{center}
+\end{frame}
+
+\end{document}

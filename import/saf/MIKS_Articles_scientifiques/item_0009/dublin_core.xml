@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">digitalisation du patrimoine culturel au service de la Diplomatie Culturelle marocaine : acquis, défis et leviers de développement</dcvalue>
+  <dcvalue element="contributor" qualifier="author">FOUINNA, Loubna</dcvalue>
+  <dcvalue element="contributor" qualifier="author">EL OUAZZANI, Hassan</dcvalue>
+  <dcvalue element="date" qualifier="issued">2025</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.55790/journals/ressi.2025.e1799</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.55790/journals/ressi.2025.e1799</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">FOUINNA, Loubna; EL OUAZZANI, Hassan (2025). digitalisation du patrimoine culturel au service de la Diplomatie Culturelle marocaine : acquis, défis et leviers de développement. Revue électronique suisse de science de l'information (RESSI). https://doi.org/10.55790/journals/ressi.2025.e1799</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Cet article explore les acquis, les défis et les leviers de développement de la digitalisation du patrimoine culturel dans le domaine de la diplomatie culturelle marocaine. Le Maroc a lancé plusieurs initiatives, programmes et projets de digitalisation de son patrimoine culturel. Cependant, ces efforts demeurent disparates, sans coordination intra et interdépartementale. Cet état de fait soulève la question de la conduite de la diplomatie culturelle marocaine dans sa globalité nécessitant des leviers incontournables pour que la digitalisation puisse avoir l’impact escompté avec la participation engagée et engageante de l’ensemble des parties prenantes. Ainsi, notre problématique de recherche peut être déclinée comme suit : dans quelle mesure une stratégie de digitalisation innovante, bien intégrée, coordonnée du patrimoine culturel marocain pourrait-t-elle renforcer la diplomatie culturelle marocaine, tout en répondant aux défis inhérents liés à la digitalisation et à la protection de l’héritage culturel et historique du Maroc ? Haut du formulaire Notre recherche a mobilisé des concepts fondamentaux structurant notre démarche théorique et méthodologique, à savoir les concepts du patrimoine culturel, de la diplomatie culturelle, du soft power de Joseph Nye et de la digitalisation et ses multiples utilisations dans le domaine du rayonnement et soft power culturel des pays. Cette recherche nous a permis de brosser aussi un tableau panoramique des tendances digitales et surtout du phénomène de la plateformisation du patrimoine culturel. A cet effet, nous avons adopté une approche mixte combinant entre l’étude documentaire, le benchmark des bonnes pratiques internationales en termes de digitalisation de la diplomatie culturelle à travers le monde…</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe AMEPIC</dcvalue>
+  <dcvalue element="subject" qualifier="none">cultural heritage digitization</dcvalue>
+  <dcvalue element="subject" qualifier="none">cultural diplomacy</dcvalue>
+  <dcvalue element="subject" qualifier="none">soft power</dcvalue>
+  <dcvalue element="subject" qualifier="none">cultural heritage preservation</dcvalue>
+  <dcvalue element="subject" qualifier="none">interdepartmental coordination</dcvalue>
+  <dcvalue element="subject" qualifier="none">cultural policy</dcvalue>
+  <dcvalue element="language" qualifier="iso">fr</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Revue électronique suisse de science de l'information (RESSI)</dcvalue>
+  <dcvalue element="source" qualifier="none">Revue électronique suisse de science de l'information (RESSI)</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY-SA (PDF autorisé)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by-sa/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

@@ -1,0 +1,32 @@
+The script has started
+Destination collections:
+Owning Collection: Thèses et mémoires
+	Loading dublin core from /import/saf/MIKS_Theses_et_memoires/item_0001/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Données et industries des contenus : modélisation et prototypage d’un système de recommandation pour le catalogue d’un service d’information documentaire
+	Schema: dc Element: contributor Qualifier: author Value: Sennouni, Amine
+	Schema: dc Element: date Qualifier: issued Value: 2021
+	Schema: dc Element: type Qualifier: none Value: Thèse de doctorat
+	Schema: dc Element: identifier Qualifier: citation Value: Sennouni, Amine (2021). Données et industries des contenus : modélisation et prototypage d’un système de recommandation pour le catalogue d’un service d’information documentaire. École des Sciences de l’Information, Rabat.
+	Schema: dc Element: description Qualifier: abstract Value: Thèse de doctorat en sciences de l’information soutenue le 1er juillet 2021, préparée à l’École des Sciences de l’Information (Rabat) en codirection internationale.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS — Équipe IRIS
+	Schema: dc Element: subject Qualifier: none Value: système de recommandation
+	Schema: dc Element: subject Qualifier: none Value: industries des contenus
+	Schema: dc Element: subject Qualifier: none Value: catalogue documentaire
+	Schema: dc Element: subject Qualifier: none Value: sciences de l’information
+	Schema: dc Element: language Qualifier: iso Value: fr
+	Schema: dc Element: publisher Qualifier: none Value: École des Sciences de l’Information, Rabat
+	Schema: dc Element: source Qualifier: none Value: École des Sciences de l’Information, Rabat
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Theses_et_memoires/item_0001/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+0 item_0001
+Started: 2026-12-06T10:17:06.156363936Z
+Ended: 2026-12-06T10:17:10.788521791Z
+Elapsed time: 4 secs (4632 msecs)
+The script has completed
+time="2026-12-06T10:16:59Z" level=warning msg="Found orphan containers (esi-dspace-angular, esi-dspace, esi-dspacedb, esi-dspacesolr) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container esi-dspace-cli-run-94bea58cafc5 Creating 
+ Container esi-dspace-cli-run-94bea58cafc5 Created 

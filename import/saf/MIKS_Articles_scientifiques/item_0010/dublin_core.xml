@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Digital Humanities and Museums: Cultural Practices and Ethical Issues</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Ennadir, Hanane</dcvalue>
+  <dcvalue element="date" qualifier="issued">2026</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.70792/jngr5.0.v2i1.157</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.70792/jngr5.0.v2i1.157</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Ennadir, Hanane (2026). Digital Humanities and Museums: Cultural Practices and Ethical Issues. Journal of Next-Generation Research 5.0. https://doi.org/10.70792/jngr5.0.v2i1.157</dcvalue>
+  <dcvalue element="description" qualifier="abstract">The humanities and social sciences (HSS) encompass a wide range of disciplines, from psychology to sociology, as well as anthropology, history, and many others. These disciplines analyze social relationships and their dynamics, thereby influencing how societies evolve. They play a crucial role in understanding social issues and contribute to solving certain problems and challenges. In this context, the evolution of information and communication technologies, and more specifically digital technologies and artificial intelligence, has profoundly impacted the HSS. The rise of digital humanities contributes to a significant reconfiguration of human practices and activities, both across society and in artistic and cultural domains, particularly in museum practices. However, AI raises questions about the authenticity and aura of artworks and brings up ethical, technical, and social challenges. This prompts a fundamental question: to what extent do digital humanities contribute to the preservation of cultural specificities while raising new ethical issues? Through this article, we aim to examine this issue by referring to case studies of digital museums in two culturally different countries, highlighting the role of artificial intelligence in facilitating access to and democratizing artistic and cultural practices. We also aim to emphasize the main challenges and issues resulting from this transformation.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe AMEPIC</dcvalue>
+  <dcvalue element="subject" qualifier="none">digital humanities</dcvalue>
+  <dcvalue element="subject" qualifier="none">museums</dcvalue>
+  <dcvalue element="subject" qualifier="none">artificial intelligence</dcvalue>
+  <dcvalue element="subject" qualifier="none">digital museums</dcvalue>
+  <dcvalue element="subject" qualifier="none">authenticity of artworks</dcvalue>
+  <dcvalue element="subject" qualifier="none">aura</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Journal of Next-Generation Research 5.0</dcvalue>
+  <dcvalue element="source" qualifier="none">Journal of Next-Generation Research 5.0</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY-SA (PDF autorisé)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by-sa/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

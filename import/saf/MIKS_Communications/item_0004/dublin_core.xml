@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Adaptive user-product recommendation system using supervised and unsupervised classification models</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Sennouni, Amine</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Cherif, Walid</dcvalue>
+  <dcvalue element="date" qualifier="issued">2019</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1145/3372938.3373006</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1145/3372938.3373006</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Sennouni, Amine; Cherif, Walid (2019). Adaptive user-product recommendation system using supervised and unsupervised classification models. Proceedings of the 4th International Conference on Big Data and Internet of Things. p. 1-6. https://doi.org/10.1145/3372938.3373006</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Discovering hidden knowledge patterns in customer behavior data can help to achieve more fitting suggestions. Nowadays, Electronic Commerce (EC) provides a new gateway for customers; and the tremendous amount of data that is shared everyday by users can be analyzed and used to predict their expectations and to fit their needs through a large variety of available products. In this paper, we developed a recommendation system which analyzes both users and products by two distinct modeling functions. This bidirectional analysis is the basis of the proposed algorithm that provides more dynamic and personalized recommendations. This algorithm uses a statistical weighting scheme and two machine learning models to predict customer's expectations and products' fitting. Then, the decision is made based on an appropriate threshold. Moreover, the proposed approach gathers the utility values of similar products to further adjust the relation users-products. Experimentations on Santander dataset highlighted the outperformance of the proposed approach compared to its counterparts in the literature.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe IRIS</dcvalue>
+  <dcvalue element="subject" qualifier="none">recommender systems</dcvalue>
+  <dcvalue element="subject" qualifier="none">personalized recommendation</dcvalue>
+  <dcvalue element="subject" qualifier="none">e-commerce</dcvalue>
+  <dcvalue element="subject" qualifier="none">customer behavior data</dcvalue>
+  <dcvalue element="subject" qualifier="none">supervised classification</dcvalue>
+  <dcvalue element="subject" qualifier="none">unsupervised classification</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Proceedings of the 4th International Conference on Big Data and Internet of Things</dcvalue>
+  <dcvalue element="source" qualifier="none">Proceedings of the 4th International Conference on Big Data and Internet of Things</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

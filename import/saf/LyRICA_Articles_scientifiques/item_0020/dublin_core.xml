@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">A Multi-Aspect Transformer with Explainable AI for Recognizing Implicit Suicidal and Depressive Risk Indicators</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Boujeddaine, Aziz</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Khalifi, Hamid</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Ghanou, Youssef</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Riahi, Sara</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Cherif, Walid</dcvalue>
+  <dcvalue element="date" qualifier="issued">2026</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.3390/info17050442</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.3390/info17050442</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Boujeddaine, Aziz; Khalifi, Hamid; Ghanou, Youssef; Riahi, Sara; Cherif, Walid (2026). A Multi-Aspect Transformer with Explainable AI for Recognizing Implicit Suicidal and Depressive Risk Indicators. Information. Vol. 17(5), p. 442. https://doi.org/10.3390/info17050442</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Early detection of suicidal ideation and depressive risk remains a critical challenge, particularly when individuals express distress implicitly through metaphorical or obfuscated language. Existing approaches primarily rely on explicit linguistic signals, limiting their effectiveness in real-world settings. This paper proposes a unified multi-aspect transformer-based framework that integrates multi-source learning, multi-task optimization, affective feature fusion, and adversarial training to detect implicit psychological risk indicators in textual data. The model jointly learns suicidal ideation detection, depression severity classification, and perceived threat detection, while incorporating emotional representations derived from valence, arousal, and polarity signals. To improve robustness, an adversarial training strategy is employed to simulate obfuscated expressions, enhancing robustness and generalization under linguistic perturbations. Interpretability is ensured through a hybrid explainable AI approach combining attention mechanisms and SHAP-based feature attribution. Extensive experiments conducted on four benchmark datasets demonstrate that the proposed approach achieves state-of-the-art performance (F1-score = 0.91), with statistically significant improvements over strong baselines. Additional analyses, including ablation studies, adversarial evaluation, and calibration assessment, confirm the effectiveness, robustness, and reliability of the proposed framework. These results highlight the potential of the model for deployment in high-stakes applications such as clinical triage and online risk monitoring, where early and interpretable detection of concealed psychological distress is essential.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle</dcvalue>
+  <dcvalue element="subject" qualifier="none">suicidal ideation detection</dcvalue>
+  <dcvalue element="subject" qualifier="none">depression severity classification</dcvalue>
+  <dcvalue element="subject" qualifier="none">metaphorical language</dcvalue>
+  <dcvalue element="subject" qualifier="none">multi-task learning</dcvalue>
+  <dcvalue element="subject" qualifier="none">adversarial training</dcvalue>
+  <dcvalue element="subject" qualifier="none">explainable AI</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Information</dcvalue>
+  <dcvalue element="source" qualifier="none">Information</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY (PDF autorisé)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

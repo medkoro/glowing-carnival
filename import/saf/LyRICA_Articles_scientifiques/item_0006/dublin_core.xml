@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">MOERID: enhancing open educational resource discoverability through an artificial intelligence-powered chatbot recommender system</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Rima, Sandoussi</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Meriem, Hnida</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Najima, Daoudi</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Rachida, Ajhoun</dcvalue>
+  <dcvalue element="date" qualifier="issued">2025</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.11591/ijece.v15i3.pp3107-3117</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.11591/ijece.v15i3.pp3107-3117</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Rima, Sandoussi; Meriem, Hnida; Najima, Daoudi; Rachida, Ajhoun (2025). MOERID: enhancing open educational resource discoverability through an artificial intelligence-powered chatbot recommender system. International Journal of Electrical and Computer Engineering (IJECE). Vol. 15(3), p. 3107. https://doi.org/10.11591/ijece.v15i3.pp3107-3117</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Open educational resources (OER) are valuable assets in learning and teaching. They ensure cost-effectiveness and customizability, and contribute to global collaboration in the education realm. Hence, education stakeholders face a critical challenge in locating suitable OERs that meet their needs and pedagogical objectives. To cater to this issue, researchers propose diverse digital solutions, one being recommender systems (RS). While a wide array of the suggested tools focused on learners only, this study introduces MOERID, an AI-powered OER Recommender Chatbot aimed at the teaching community. It aspires to facilitate resource discoverability, allowing instructors to save time and energy to concentrate on other pedagogical duties. MOERID engages NLP and recommendation filtering techniques to locate and deliver relevant OERs to instructors. The study describes the implementation of MOERID, highlights its efficacy and provides actionable recommendations for future research by outlining the research gaps.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">open educational resources</dcvalue>
+  <dcvalue element="subject" qualifier="none">recommender systems</dcvalue>
+  <dcvalue element="subject" qualifier="none">chatbots</dcvalue>
+  <dcvalue element="subject" qualifier="none">artificial intelligence</dcvalue>
+  <dcvalue element="subject" qualifier="none">instructor support</dcvalue>
+  <dcvalue element="subject" qualifier="none">resource recommendation</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">International Journal of Electrical and Computer Engineering (IJECE)</dcvalue>
+  <dcvalue element="source" qualifier="none">International Journal of Electrical and Computer Engineering (IJECE)</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY-SA (PDF autorisé)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by-sa/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

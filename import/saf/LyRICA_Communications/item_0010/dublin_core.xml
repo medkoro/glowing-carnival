@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Ontology-Based Modeling for a Personalized MOOC Recommender System</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Assami, Sara</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Daoudi, Najima</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Ajhoun, Rachida</dcvalue>
+  <dcvalue element="date" qualifier="issued">2018</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1007/978-3-030-03577-8_3</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1007/978-3-030-03577-8_3</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Assami, Sara; Daoudi, Najima; Ajhoun, Rachida (2018). Ontology-Based Modeling for a Personalized MOOC Recommender System. Smart Innovation, Systems and Technologies. p. 21-28. https://doi.org/10.1007/978-3-030-03577-8_3</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-4668-3068</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0003-3796-1123</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">ontology modeling</dcvalue>
+  <dcvalue element="subject" qualifier="none">personalized recommendation systems</dcvalue>
+  <dcvalue element="subject" qualifier="none">learning pace</dcvalue>
+  <dcvalue element="subject" qualifier="none">cognitive learning styles</dcvalue>
+  <dcvalue element="subject" qualifier="none">learning history</dcvalue>
+  <dcvalue element="subject" qualifier="none">MOOC dropout</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Smart Innovation, Systems and Technologies</dcvalue>
+  <dcvalue element="source" qualifier="none">Smart Innovation, Systems and Technologies</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

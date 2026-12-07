@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">State of the Art of Deep Learning Applications in Sentiment Analysis: Psychological Behavior Prediction</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Maryame, Naji</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Najima, Daoudi</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Hasnae, Rahimi</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Rachida, Ajhoun</dcvalue>
+  <dcvalue element="date" qualifier="issued">2020</dcvalue>
+  <dcvalue element="type" qualifier="none">Chapitre d’ouvrage</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1007/978-981-15-0947-6_42</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1007/978-981-15-0947-6_42</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Maryame, Naji; Najima, Daoudi; Hasnae, Rahimi; Rachida, Ajhoun (2020). State of the Art of Deep Learning Applications in Sentiment Analysis: Psychological Behavior Prediction. Advances in Intelligent Systems and Computing. p. 441-451. https://doi.org/10.1007/978-981-15-0947-6_42</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">sentiment analysis</dcvalue>
+  <dcvalue element="subject" qualifier="none">social media</dcvalue>
+  <dcvalue element="subject" qualifier="none">online reviews</dcvalue>
+  <dcvalue element="subject" qualifier="none">text mining</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Advances in Intelligent Systems and Computing</dcvalue>
+  <dcvalue element="source" qualifier="none">Advances in Intelligent Systems and Computing</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

@@ -1,0 +1,264 @@
+The script has started
+Destination collections:
+Owning Collection: Communications
+	Loading dublin core from /import/saf/MIKS_Communications/item_0001/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: On The Formalization of The TOGAF Content MetaModel Using Ontologies
+	Schema: dc Element: contributor Qualifier: author Value: Idrissi, Bouchra El
+	Schema: dc Element: contributor Qualifier: author Value: Tetou, Chadia
+	Schema: dc Element: contributor Qualifier: author Value: Doumi, Karim
+	Schema: dc Element: date Qualifier: issued Value: 2022
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1109/iscv54655.2022.9806063
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1109/iscv54655.2022.9806063
+	Schema: dc Element: identifier Qualifier: citation Value: Idrissi, Bouchra El; Tetou, Chadia; Doumi, Karim (2022). On The Formalization of The TOGAF Content MetaModel Using Ontologies. 2022 International Conference on Intelligent Systems and Computer Vision (ISCV). p. 1-6. https://doi.org/10.1109/iscv54655.2022.9806063
+	Schema: dc Element: description Qualifier: abstract Value: Ontology, when well designed, provides a semantic model that facilitates human interpretation of models and reduces their ambiguity and complexity. A formal-based standards ontology can be processed automatically by computer programs, providing several benefits such as automatic knowledge discovery and inference, inconsistency detection, and interoperability. Several frameworks have been developed to control the complexity of the enterprise architecture. This paper focuses on the TOGAF framework and precisely on its content metamodel. It analyses and discusses the reported approaches to its formalization using ontologies. Additionally, it proposes some possible future directions to improve this work and enhance its adoption by the industrial world and academic communities.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe IRIS
+	Schema: dc Element: subject Qualifier: none Value: TOGAF
+	Schema: dc Element: subject Qualifier: none Value: ontology (information science)
+	Schema: dc Element: subject Qualifier: none Value: formalization
+	Schema: dc Element: subject Qualifier: none Value: enterprise architecture
+	Schema: dc Element: subject Qualifier: none Value: semantic modeling
+	Schema: dc Element: subject Qualifier: none Value: knowledge discovery
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: 2022 International Conference on Intelligent Systems and Computer Vision (ISCV)
+	Schema: dc Element: source Qualifier: none Value: 2022 International Conference on Intelligent Systems and Computer Vision (ISCV)
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Communications/item_0001/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+0 item_0001
+	Loading dublin core from /import/saf/MIKS_Communications/item_0002/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: State of Agile software development in the moroccan context and Integration of AI: A systematic review (SLR)
+	Schema: dc Element: contributor Qualifier: author Value: Fellah, Najoua
+	Schema: dc Element: contributor Qualifier: author Value: El Maallam, Mina
+	Schema: dc Element: contributor Qualifier: author Value: El Idrissi, Bouchra
+	Schema: dc Element: date Qualifier: issued Value: 2025
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1109/iraset64571.2025.11008287
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1109/iraset64571.2025.11008287
+	Schema: dc Element: identifier Qualifier: citation Value: Fellah, Najoua; El Maallam, Mina; El Idrissi, Bouchra (2025). State of Agile software development in the moroccan context and Integration of AI: A systematic review (SLR). 2025 5th International Conference on Innovative Research in Applied Science, Engineering and Technology (IRASET). p. 1-8. https://doi.org/10.1109/iraset64571.2025.11008287
+	Schema: dc Element: description Qualifier: abstract Value: The emergence of artificial intelligence offers promising prospects. The integration of AI into the various practices of agile software development should increase productivity, efficiency, quality, innovation and minimize project delays through the automation of routine tasks. AI also brings with it a central ethical challenge. Objective This study aims to determine future guidelines and gaps relating to the alliance of artificial intelligence and agility in software development, and more specifically in the Moroccan context, the authors stated that an analysis of studies established in the past and present is crucial, even inevitable, to establish and build a foundation for the future. Methodology We followed the guidelines recommended by Kitchenham to produce a systematic review. We examined 1308 papers, 16 of which were directly relevant to our problem. Six databases were chosen: IEEEXPLORE, SCOPUS, Web of Science, ACM, Science direct and DBLP. Results The results show that the perception and adoption of agility depend first and foremost on the context, the corporate culture and the mindset of teams, but also on customer requirements and the nature of projects. The benefits, challenges and barriers to adopting agility in Morocco are in line with existing literature. The application of AI in agile software development projects in Morocco remains a notable gap in the literature.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe IRIS
+	Schema: dc Element: subject Qualifier: none Value: agile software development
+	Schema: dc Element: subject Qualifier: none Value: artificial intelligence integration
+	Schema: dc Element: subject Qualifier: none Value: organizational culture
+	Schema: dc Element: subject Qualifier: none Value: AI ethics
+	Schema: dc Element: subject Qualifier: none Value: automation of routine tasks
+	Schema: dc Element: subject Qualifier: none Value: software productivity
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: 2025 5th International Conference on Innovative Research in Applied Science, Engineering and Technology (IRASET)
+	Schema: dc Element: source Qualifier: none Value: 2025 5th International Conference on Innovative Research in Applied Science, Engineering and Technology (IRASET)
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Communications/item_0002/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+1 item_0002
+	Loading dublin core from /import/saf/MIKS_Communications/item_0003/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Towards a Big Data Analytics Maturity Model: A New Approach to the Assessment of Information System Alignment
+	Schema: dc Element: contributor Qualifier: author Value: Jalila, Ezziyati
+	Schema: dc Element: contributor Qualifier: author Value: Mina, Elmaallam
+	Schema: dc Element: contributor Qualifier: author Value: M'barek, Elhaloui
+	Schema: dc Element: date Qualifier: issued Value: 2025
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1109/niss66502.2025.00026
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1109/niss66502.2025.00026
+	Schema: dc Element: identifier Qualifier: citation Value: Jalila, Ezziyati; Mina, Elmaallam; M'barek, Elhaloui (2025). Towards a Big Data Analytics Maturity Model: A New Approach to the Assessment of Information System Alignment. 2025 8th International Conference on Networking, Intelligent Systems &amp; Security (NISS). p. 123-129. https://doi.org/10.1109/niss66502.2025.00026
+	Schema: dc Element: description Qualifier: abstract Value: Most models for assessing alignment between the business and the Information System are static models that approach the achievement of alignment. However, in a context characterised by significant changes in the environment, it is becoming essential to assess both the maturity of the alignment and the organisation's ability to maintain and evolve it. Previous research has already highlighted the role of big data analytics in boosting alignment. Based on a literature review of models for assessing information system alignment, this research proposes a new model for assessing the dynamics of alignment by evaluating the maturity of big data analytics.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe IRIS
+	Schema: dc Element: subject Qualifier: none Value: big data analytics
+	Schema: dc Element: subject Qualifier: none Value: maturity model
+	Schema: dc Element: subject Qualifier: none Value: business-IT alignment
+	Schema: dc Element: subject Qualifier: none Value: alignment assessment
+	Schema: dc Element: subject Qualifier: none Value: dynamic alignment
+	Schema: dc Element: subject Qualifier: none Value: organizational change
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: 2025 8th International Conference on Networking, Intelligent Systems &amp; Security (NISS)
+	Schema: dc Element: source Qualifier: none Value: 2025 8th International Conference on Networking, Intelligent Systems &amp; Security (NISS)
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Communications/item_0003/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+2 item_0003
+	Loading dublin core from /import/saf/MIKS_Communications/item_0004/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Adaptive user-product recommendation system using supervised and unsupervised classification models
+	Schema: dc Element: contributor Qualifier: author Value: Sennouni, Amine
+	Schema: dc Element: contributor Qualifier: author Value: Cherif, Walid
+	Schema: dc Element: date Qualifier: issued Value: 2019
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1145/3372938.3373006
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1145/3372938.3373006
+	Schema: dc Element: identifier Qualifier: citation Value: Sennouni, Amine; Cherif, Walid (2019). Adaptive user-product recommendation system using supervised and unsupervised classification models. Proceedings of the 4th International Conference on Big Data and Internet of Things. p. 1-6. https://doi.org/10.1145/3372938.3373006
+	Schema: dc Element: description Qualifier: abstract Value: Discovering hidden knowledge patterns in customer behavior data can help to achieve more fitting suggestions. Nowadays, Electronic Commerce (EC) provides a new gateway for customers; and the tremendous amount of data that is shared everyday by users can be analyzed and used to predict their expectations and to fit their needs through a large variety of available products. In this paper, we developed a recommendation system which analyzes both users and products by two distinct modeling functions. This bidirectional analysis is the basis of the proposed algorithm that provides more dynamic and personalized recommendations. This algorithm uses a statistical weighting scheme and two machine learning models to predict customer's expectations and products' fitting. Then, the decision is made based on an appropriate threshold. Moreover, the proposed approach gathers the utility values of similar products to further adjust the relation users-products. Experimentations on Santander dataset highlighted the outperformance of the proposed approach compared to its counterparts in the literature.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe IRIS
+	Schema: dc Element: subject Qualifier: none Value: recommender systems
+	Schema: dc Element: subject Qualifier: none Value: personalized recommendation
+	Schema: dc Element: subject Qualifier: none Value: e-commerce
+	Schema: dc Element: subject Qualifier: none Value: customer behavior data
+	Schema: dc Element: subject Qualifier: none Value: supervised classification
+	Schema: dc Element: subject Qualifier: none Value: unsupervised classification
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Proceedings of the 4th International Conference on Big Data and Internet of Things
+	Schema: dc Element: source Qualifier: none Value: Proceedings of the 4th International Conference on Big Data and Internet of Things
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Communications/item_0004/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+3 item_0004
+	Loading dublin core from /import/saf/MIKS_Communications/item_0005/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Machine Learning Based Knowledge Organization in Online Communities
+	Schema: dc Element: contributor Qualifier: author Value: Houda, Sekkal
+	Schema: dc Element: contributor Qualifier: author Value: Naila, Amrous
+	Schema: dc Element: contributor Qualifier: author Value: Samir, Bennani
+	Schema: dc Element: date Qualifier: issued Value: 2019
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1145/3372938.3372965
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1145/3372938.3372965
+	Schema: dc Element: identifier Qualifier: citation Value: Houda, Sekkal; Naila, Amrous; Samir, Bennani (2019). Machine Learning Based Knowledge Organization in Online Communities. Proceedings of the 4th International Conference on Big Data and Internet of Things. p. 1-8. https://doi.org/10.1145/3372938.3372965
+	Schema: dc Element: description Qualifier: abstract Value: Social media platforms have become a place where online communities are grouped to discuss special issues and share experiences. Online Support Groups are created in the web in order to allow people to share their problems and best experiences about health issues. However, the high volume of user-generated data created in online groups is unstructured and it is difficult to rapidly access information on these platforms. In this work, we are interested in the classification of posts published by users in an online community support about breastfeeding. This will facilitate access to shared experiences by the users who are looking for support (breastfeeding mothers) and by health professionals as well.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe IRIS
+	Schema: dc Element: subject Qualifier: none Value: online support groups
+	Schema: dc Element: subject Qualifier: none Value: breastfeeding
+	Schema: dc Element: subject Qualifier: none Value: post classification
+	Schema: dc Element: subject Qualifier: none Value: user-generated content
+	Schema: dc Element: subject Qualifier: none Value: social media
+	Schema: dc Element: subject Qualifier: none Value: knowledge organization
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Proceedings of the 4th International Conference on Big Data and Internet of Things
+	Schema: dc Element: source Qualifier: none Value: Proceedings of the 4th International Conference on Big Data and Internet of Things
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Communications/item_0005/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+4 item_0005
+	Loading dublin core from /import/saf/MIKS_Communications/item_0006/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Artificial Intelligence, Strategic Foresight, and Competitive Intelligence: Towards Convergence for Morocco’s Augmented Competitiveness
+	Schema: dc Element: contributor Qualifier: author Value: Lafram, Abdelmjid
+	Schema: dc Element: contributor Qualifier: author Value: Bahji, Salah Eddine
+	Schema: dc Element: date Qualifier: issued Value: 2025
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.34190/ecmlg.21.1.4130
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.34190/ecmlg.21.1.4130
+	Schema: dc Element: identifier Qualifier: citation Value: Lafram, Abdelmjid; Bahji, Salah Eddine (2025). Artificial Intelligence, Strategic Foresight, and Competitive Intelligence: Towards Convergence for Morocco’s Augmented Competitiveness. European Conference on Management Leadership and Governance. Vol. 21(1), p. 160-168. https://doi.org/10.34190/ecmlg.21.1.4130
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-0091-7914
+	Schema: dc Element: description Qualifier: abstract Value: This paper explores how Artificial Intelligence, Strategic Foresight and Competitive Intelligence convergence can significantly contribute to enhancing Morocco’s national competitiveness, transformational growth, and consequently, placing the new development model within a new AI-driven paradigm by converging different intelligences to serve competitiveness, performance, sovereignty, resilience, and Morocco's strategic and digital transformation. To this end, we adopted a mixed approach, combining a literature review, semi-structured interviews with experts and professionals in these fields, a benchmark of best practices for converging this triptych of AI, strategic foresight and competitive intelligence, and conceptual and systemic modelling that operationalizes this convergence across the entire Moroccan foresight and intelligence ecosystem. Thus, we proposed the LOUMAR Framework as part of a holistic, inclusive and convergent-oriented approach designed to harness the largely untapped synergistic potential between artificial intelligence, strategic foresight and competitive intelligence. This strategic and integrative model is based on six key levers, primarily focusing on Leadership and strategic vision, Organizing the National augmented foresight and intelligence ecosystem, Utilizing AI-enhanced competitive intelligence, Modelling AI-driven strategic foresight, Advancing AI-powered and intelligence-driven transformation, Resilience, realignment and continuous evaluation…
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe CIAS
+	Schema: dc Element: subject Qualifier: none Value: artificial intelligence
+	Schema: dc Element: subject Qualifier: none Value: strategic foresight
+	Schema: dc Element: subject Qualifier: none Value: competitive intelligence
+	Schema: dc Element: subject Qualifier: none Value: national competitiveness
+	Schema: dc Element: subject Qualifier: none Value: digital transformation
+	Schema: dc Element: subject Qualifier: none Value: transformational growth
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: European Conference on Management Leadership and Governance
+	Schema: dc Element: source Qualifier: none Value: European Conference on Management Leadership and Governance
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – texte intégral disponible
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Communications/item_0006/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+5 item_0006
+	Loading dublin core from /import/saf/MIKS_Communications/item_0007/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Moroccan Cultural Diplomacy: Challenges, Opportunities and Levers of a New Model of Influence and Soft Power
+	Schema: dc Element: contributor Qualifier: author Value: FOUINNA, Loubna
+	Schema: dc Element: contributor Qualifier: author Value: LAFRAM, Abdelmjid
+	Schema: dc Element: date Qualifier: issued Value: 2023
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.34190/ecmlg.19.1.1843
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.34190/ecmlg.19.1.1843
+	Schema: dc Element: identifier Qualifier: citation Value: FOUINNA, Loubna; LAFRAM, Abdelmjid (2023). Moroccan Cultural Diplomacy: Challenges, Opportunities and Levers of a New Model of Influence and Soft Power. European Conference on Management Leadership and Governance. Vol. 19(1), p. 455-462. https://doi.org/10.34190/ecmlg.19.1.1843
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-0091-7914
+	Schema: dc Element: description Qualifier: abstract Value: Cultural Diplomacy has emerged as a vector of influence and a potent tool for soft power in international relations. Nowadays, the realm of cultural diplomacy has become fiercely competitive. It leveraged by many countries aware of its pivotal role in increasing their soft power and expanding their sphere of influence. Morocco, a secular kingdom and one of the oldest States in the world, is also keen on investing in the field of cultural diplomacy to bolster its soft power, increase its influence and assert its position as a regional and continental leader in this area. This paper presents a new conceptual model of a Moroccan Diplomacy which takes into account the extremely rich and distinctive cultural heritage of the Kingdom of Morocco, the various achievements in this cultural field. This model is designed to be more integrated, synergistic, well-governed in order to address internal and external challenges and capitalize on the strengths and new opportunities. The paper identifies the main challenges facing Moroccan Cultural Diplomacy that impact its proficiency, including in particular the lack of a global and integrated strategic vision and thinking, limited financial resources, lack of coordination between the different stakeholders and, weak involvement of the private sector and weak culture of assessment and performance measurement. However, the paper also identifies great opportunities, such as its impressively rich cultural heritage, characterized by its multidimensional cultural diversity, which requires a new and innovative approach based on a global and integrated strategic vision…
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe CIAS
+	Schema: dc Element: subject Qualifier: none Value: cultural diplomacy
+	Schema: dc Element: subject Qualifier: none Value: soft power
+	Schema: dc Element: subject Qualifier: none Value: cultural heritage
+	Schema: dc Element: subject Qualifier: none Value: cultural marketing
+	Schema: dc Element: subject Qualifier: none Value: public-private partnerships
+	Schema: dc Element: subject Qualifier: none Value: cultural governance
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: European Conference on Management Leadership and Governance
+	Schema: dc Element: source Qualifier: none Value: European Conference on Management Leadership and Governance
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – texte intégral disponible
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Communications/item_0007/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+6 item_0007
+	Loading dublin core from /import/saf/MIKS_Communications/item_0008/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Energy transition and digitalization: Small modular reactors and smart grids
+	Schema: dc Element: contributor Qualifier: author Value: Housni, Hafsa
+	Schema: dc Element: contributor Qualifier: author Value: Majit, Nissrine
+	Schema: dc Element: contributor Qualifier: author Value: Amrous, Naila
+	Schema: dc Element: contributor Qualifier: author Value: Daoudi, Najima
+	Schema: dc Element: contributor Qualifier: author Value: Malzi, Mohamed Jaoud
+	Schema: dc Element: date Qualifier: issued Value: 2023
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1109/cist56084.2023.10409964
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1109/cist56084.2023.10409964
+	Schema: dc Element: identifier Qualifier: citation Value: Housni, Hafsa; Majit, Nissrine; Amrous, Naila; Daoudi, Najima; Malzi, Mohamed Jaoud (2023). Energy transition and digitalization: Small modular reactors and smart grids. 2023 7th IEEE Congress on Information Science and Technology (CiSt). p. 405-410. https://doi.org/10.1109/cist56084.2023.10409964
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-4668-3068
+	Schema: dc Element: description Qualifier: abstract Value: This article aims to critically evaluate the current state of digitalization in SGs and SMRs and explore their implications for sustainable energy systems. Herein, we have compiled a table of information sources specifically focused on the integration of digitalization in Smart Grids (SG) and Small Modular Reactors (SMRs). The selected articles were chosen based on specific eligibility, inclusion, and exclusion criteria, ensuring their relevance and quality for our analysis. By conducting an in-depth review of the application of digital technologies in the context of SGs and SMRs, key trends, challenges, and opportunities are identified. The review encompasses various aspects, including advanced sensors, data analytics, optimization techniques, communication technologies, and cybersecurity considerations. The results highlight the potential of deep learning algorithms, data-enabled physics-informed machine learning, and digital twin technology in enhancing the safety, performance, and efficiency of SMRs. Moreover, digital technologies are found to contribute to improved grid management, increased renewable energy integration, and effective demand-side management. However, challenges related to data uncertainty, quality, security, and complexity need to be addressed. The article concludes by emphasizing the transformative potential of digitalization in shaping the future of energy systems and the importance of continued research and collaboration to overcome challenges and fully realize the benefits of digital technologies in the energy transition.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe CIAS
+	Schema: dc Element: subject Qualifier: none Value: energy transition
+	Schema: dc Element: subject Qualifier: none Value: digitalization
+	Schema: dc Element: subject Qualifier: none Value: small modular reactors
+	Schema: dc Element: subject Qualifier: none Value: smart grid
+	Schema: dc Element: subject Qualifier: none Value: digital twin
+	Schema: dc Element: subject Qualifier: none Value: physics-informed machine learning
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: 2023 7th IEEE Congress on Information Science and Technology (CiSt)
+	Schema: dc Element: source Qualifier: none Value: 2023 7th IEEE Congress on Information Science and Technology (CiSt)
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Communications/item_0008/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+7 item_0008
+	Loading dublin core from /import/saf/MIKS_Communications/item_0009/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: The Role of Cultural and Creative Industries as Drivers of Innovation in Strengthening Morocco’s Cultural Diplomacy and Soft Power
+	Schema: dc Element: contributor Qualifier: author Value: Fouinna, Loubna
+	Schema: dc Element: contributor Qualifier: author Value: El Ouazzani, Hassan
+	Schema: dc Element: date Qualifier: issued Value: 2025
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.34190/ecie.20.1.3867
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.34190/ecie.20.1.3867
+	Schema: dc Element: identifier Qualifier: citation Value: Fouinna, Loubna; El Ouazzani, Hassan (2025). The Role of Cultural and Creative Industries as Drivers of Innovation in Strengthening Morocco’s Cultural Diplomacy and Soft Power. European Conference on Innovation and Entrepreneurship. Vol. 20(1), p. 855-864. https://doi.org/10.34190/ecie.20.1.3867
+	Schema: dc Element: description Qualifier: abstract Value: In a globalized world marked by a race between countries for greater influence, innovation capacity, and economic productivity, Cultural and Creative Industries (CCIs) are now establishing themselves as powerful strategic levers for the socio-economic development of nations, and key drivers of innovation and influence in the service of cultural diplomacy and their soft power. The objective of this article is to examine how innovation in its various and multiple dimensions within Moroccan CCIs can play a fundamental role in strengthening Moroccan cultural diplomacy and soft power. The research addresses the following central question: to what extent do multidimensional innovation dynamics within the Moroccan Cultural and Creative Industries ecosystems contribute to strengthening Moroccan cultural diplomacy and Morocco's soft power on a global scale? Adopting an exploratory approach, this qualitative research relied on a triangular methodological approach combining a literature review focused on institutional and governmental reports and studies, case studies, an international benchmark of best practices in the field and semi-structured interviews conducted with institutional actors, professionals and experts in cultural diplomacy and CCIs. This research highlighted Morocco's growing interest in its innovative CCIs ecosystem and the diversity of partnerships established within this framework for the country's cultural influence. It identified the strategic role that innovative CCIs can play in strengthening Moroccan cultural diplomacy, while addressing the multiple challenges in this regard and identifying the structural, organizational, and other barriers that hinder the full deployment of this ecosystem of cultural and creative innovation and entrepreneurship…
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe AMEPIC
+	Schema: dc Element: subject Qualifier: none Value: cultural and creative industries
+	Schema: dc Element: subject Qualifier: none Value: cultural diplomacy
+	Schema: dc Element: subject Qualifier: none Value: soft power
+	Schema: dc Element: subject Qualifier: none Value: innovation
+	Schema: dc Element: subject Qualifier: none Value: barriers to innovation
+	Schema: dc Element: subject Qualifier: none Value: cultural entrepreneurship
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: European Conference on Innovation and Entrepreneurship
+	Schema: dc Element: source Qualifier: none Value: European Conference on Innovation and Entrepreneurship
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY-ND (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by-nd/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/MIKS_Communications/item_0009/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+8 item_0009
+Started: 2026-12-06T10:16:40.418828572Z
+Ended: 2026-12-06T10:16:46.866274306Z
+Elapsed time: 6 secs (6448 msecs)
+The script has completed
+time="2026-12-06T10:16:30Z" level=warning msg="Found orphan containers (esi-dspace-angular, esi-dspace, esi-dspacedb, esi-dspacesolr) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container esi-dspace-cli-run-546d28a25acd Creating 
+ Container esi-dspace-cli-run-546d28a25acd Created 

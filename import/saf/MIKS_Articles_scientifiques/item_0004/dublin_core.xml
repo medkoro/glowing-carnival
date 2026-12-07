@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Utilizing Chat Generative Pre-trained Transformer (ChatGPT) to Support the Development of a Domain Ontology for World Heritage</dcvalue>
+  <dcvalue element="contributor" qualifier="author">El Idrissi, Bouchra</dcvalue>
+  <dcvalue element="date" qualifier="issued">2025</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1177/15705838251336686</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1177/15705838251336686</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">El Idrissi, Bouchra (2025). Utilizing Chat Generative Pre-trained Transformer (ChatGPT) to Support the Development of a Domain Ontology for World Heritage. Applied Ontology. Vol. 20(1), p. 107-124. https://doi.org/10.1177/15705838251336686</dcvalue>
+  <dcvalue element="description" qualifier="abstract">This study presents our experiments with ChatGPT aimed at constructing a prototype domain ontology for World Heritage. We relied on the official United Nations Educational, Scientific and Cultural Organization classification published within the World Heritage Convention and its 2023 operational guidelines document as our trusted data sources. Our focus encompassed four main tasks: (i) gathering competency questions; (ii) constructing classes along with their taxonomy and definitions; (iii) populating the ontology with automatically generated instances; and (iv) evaluating the ontology through SPARQL queries generated from competency questions. By employing a naive approach paired with in-context learning and some prompt engineering techniques, our goal is to assess the capabilities and limitations of ChatGPT in supporting the construction of prototype ontologies by nonexperts or those with limited domain knowledge for application demonstration proposals. The results indicate that while this exciting area can expedite the ontology learning process, it also encounters certain technical limitations in uncovering implicit and less explicit semantics in input data. Additionally, proficient prompting skills are required to guide the model for producing accurate results.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe IRIS</dcvalue>
+  <dcvalue element="subject" qualifier="none">ChatGPT</dcvalue>
+  <dcvalue element="subject" qualifier="none">domain ontology construction</dcvalue>
+  <dcvalue element="subject" qualifier="none">World Heritage</dcvalue>
+  <dcvalue element="subject" qualifier="none">ontology learning</dcvalue>
+  <dcvalue element="subject" qualifier="none">prompt engineering</dcvalue>
+  <dcvalue element="subject" qualifier="none">in-context learning</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Applied Ontology</dcvalue>
+  <dcvalue element="source" qualifier="none">Applied Ontology</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – texte intégral disponible</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

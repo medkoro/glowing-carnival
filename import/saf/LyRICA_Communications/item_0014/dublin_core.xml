@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Mechanism of Overfitting Avoidance Techniques for Training Deep Neural Networks</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Sabiri, Bihi</dcvalue>
+  <dcvalue element="contributor" qualifier="author">El Asri, Bouchra</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Rhanoui, Maryem</dcvalue>
+  <dcvalue element="date" qualifier="issued">2022</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.5220/0011114900003179</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.5220/0011114900003179</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Sabiri, Bihi; El Asri, Bouchra; Rhanoui, Maryem (2022). Mechanism of Overfitting Avoidance Techniques for Training Deep Neural Networks. Proceedings of the 24th International Conference on Enterprise Information Systems. p. 418-427. https://doi.org/10.5220/0011114900003179</dcvalue>
+  <dcvalue element="description" qualifier="abstract">The objective of a deep learning neural network is to have a final model that performs well both on the data used to train it and the new data on which the model will be used to make predictions. Overfitting refers to the fact that the predictive model produced by the machine learning algorithm adapts well to the training set. In this case, the predictive model will capture the generalizable correlations and the noise produced by the data and will be able to give very good predictions on the data of the training set, but it will predict badly on the data that it has not yet seen during his learning phase. This paper proposes two techniques among many others to reduce or prevent overfitting. Furthermore, by analyzing dynamics during training, we propose a consensus classification algorithm that avoids overfitting, we investigate the performance of these two types of techniques in convolutional neural network. Early stopping allowing to save the hyper-parameters of a model at the right time. And the dropout making the learning of the model harder allowing to gain up to more than 50% by decreasing the loss rate of the model.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe MERIDIAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">overfitting</dcvalue>
+  <dcvalue element="subject" qualifier="none">overfitting avoidance</dcvalue>
+  <dcvalue element="subject" qualifier="none">deep neural network</dcvalue>
+  <dcvalue element="subject" qualifier="none">early stopping</dcvalue>
+  <dcvalue element="subject" qualifier="none">dropout</dcvalue>
+  <dcvalue element="subject" qualifier="none">consensus classification</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Proceedings of the 24th International Conference on Enterprise Information Systems</dcvalue>
+  <dcvalue element="source" qualifier="none">Proceedings of the 24th International Conference on Enterprise Information Systems</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY-NC-ND (PDF autorisé, usage non commercial)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by-nc-nd/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">A CNN-BiLSTM Model for Document-Level Sentiment Analysis</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Rhanoui, Maryem</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Mikram, Mounia</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Yousfi, Siham</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Barzali, Soukaina</dcvalue>
+  <dcvalue element="date" qualifier="issued">2019</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.3390/make1030048</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.3390/make1030048</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Rhanoui, Maryem; Mikram, Mounia; Yousfi, Siham; Barzali, Soukaina (2019). A CNN-BiLSTM Model for Document-Level Sentiment Analysis. Machine Learning and Knowledge Extraction. Vol. 1(3), p. 832-847. https://doi.org/10.3390/make1030048</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Document-level sentiment analysis is a challenging task given the large size of the text, which leads to an abundance of words and opinions, at times contradictory, in the same document. This analysis is particularly useful in analyzing press articles and blog posts about a particular product or company, and it requires a high concentration, especially when the topic being discussed is sensitive. Nevertheless, most existing models and techniques are designed to process short text from social networks and collaborative platforms. In this paper, we propose a combination of Convolutional Neural Networks (CNN) and Bidirectional Long Short-Term Memory (BiLSTM) models, with Doc2vec embedding, suitable for opinion analysis in long texts. The CNN-BiLSTM model is compared with CNN, LSTM, BiLSTM and CNN-LSTM models with Word2vec/Doc2vec embeddings. The Doc2vec with CNN-BiLSTM model was applied on French newspapers articles and outperformed the other models with 90.66% accuracy.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe MERIDIAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">document-level sentiment analysis</dcvalue>
+  <dcvalue element="subject" qualifier="none">CNN-BiLSTM</dcvalue>
+  <dcvalue element="subject" qualifier="none">Doc2Vec</dcvalue>
+  <dcvalue element="subject" qualifier="none">word embeddings</dcvalue>
+  <dcvalue element="subject" qualifier="none">sentiment analysis</dcvalue>
+  <dcvalue element="subject" qualifier="none">CNN-LSTM hybrid model</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Machine Learning and Knowledge Extraction</dcvalue>
+  <dcvalue element="source" qualifier="none">Machine Learning and Knowledge Extraction</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY (PDF autorisé)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

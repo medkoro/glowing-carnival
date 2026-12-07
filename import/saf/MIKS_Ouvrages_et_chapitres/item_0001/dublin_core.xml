@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">The LAFBAH AI Framework for a Transformative National AI Strategy: Enhancing Morocco’s Competitiveness and Strategic Intelligence</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Lafram, Abdelmjid</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Bahji, Salah Eddine</dcvalue>
+  <dcvalue element="date" qualifier="issued">2025</dcvalue>
+  <dcvalue element="type" qualifier="none">Chapitre d’ouvrage</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1142/9781800616578_0014</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1142/9781800616578_0014</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Lafram, Abdelmjid; Bahji, Salah Eddine (2025). The LAFBAH AI Framework for a Transformative National AI Strategy: Enhancing Morocco’s Competitiveness and Strategic Intelligence. AI-Driven Revolution. p. 321-349. https://doi.org/10.1142/9781800616578_0014</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-0091-7914</dcvalue>
+  <dcvalue element="description" qualifier="abstract">What are the structural and transformational impacts of a national Artificial Intelligence (AI) strategy on the competitiveness and strategic intelligence of countries? This is the central question that we try to answer by focusing on the Moroccan context. Thus, this chapter attempts to explore this question by presenting our conceptual model called the “LAFBAH AI Framework” in an integrated, structured, and innovative approach for the implementation of a holistic, visionary, ethical, and impactful national AI strategy in Morocco. This framework is divided into leadership and vision, agile and accountable governance, future-ready skills and talent development, broad-based collaboration, advanced data and infrastructures, and human-centered approach. It aims to achieve strategic goals called the 5S: Smartness of Strategic State, Sovereignty, Security, Soft Power, and Sustainability. It sheds light on the strategic role of the state in its prospective vision, the competitive and structuring dimensions of public policies, and the design of sectoral strategies boosted by the transformative potential of AI. Our conceptual model is the result of a reflection supported by a mixed methodological triangulation approach. It is based on an in-depth analysis of the best global practices relating to national AI policies and strategies. In addition, a focus was placed on the impact of AI on the competitiveness and strategic intelligence of countries. By combining interviews with confirmed experts in the field of AI and a systemic approach, we diagnosed the Moroccan AI ecosystem in terms of actors and initiatives by addressing the major challenges and opportunities for an impactful, ethical, responsible, safe, and trusted AI…</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe CIAS</dcvalue>
+  <dcvalue element="subject" qualifier="none">national AI strategy</dcvalue>
+  <dcvalue element="subject" qualifier="none">AI governance</dcvalue>
+  <dcvalue element="subject" qualifier="none">AI policy</dcvalue>
+  <dcvalue element="subject" qualifier="none">national competitiveness</dcvalue>
+  <dcvalue element="subject" qualifier="none">strategic intelligence</dcvalue>
+  <dcvalue element="subject" qualifier="none">human-centered AI</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">AI-Driven Revolution</dcvalue>
+  <dcvalue element="source" qualifier="none">AI-Driven Revolution</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

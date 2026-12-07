@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Security Analysis of Classical and Post-Quantum Blockchains</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Dahhak, Hajar</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Afifi, Nadia</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Hilal, Imane</dcvalue>
+  <dcvalue element="date" qualifier="issued">2024</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1080/08874417.2024.2433263</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1080/08874417.2024.2433263</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Dahhak, Hajar; Afifi, Nadia; Hilal, Imane (2024). Security Analysis of Classical and Post-Quantum Blockchains. Journal of Computer Information Systems. p. 1-14. https://doi.org/10.1080/08874417.2024.2433263</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-0082-5438</dcvalue>
+  <dcvalue element="description" qualifier="abstract">In recent years, the emergence of quantum computing has created substantial problems to the security of cryptographic methods often utilized in blockchain technology. As quantum computers become more powerful, the possibility of them breaking classical cryptography algorithms such as ECDSA grows, forcing researchers to look for quantum-resistant alternatives. Post-quantum cryptographic algorithms, such as Falcon, have emerged as possible alternatives for long-term blockchain security. This study examines the performance and security of classical (ECDSA) and post-quantum (Falcon) blockchains under a variety of attack scenarios, including DDoS, replay, and Sybil attacks. Our research will evaluate the computational and resource needs of several cryptographic approaches, as well as examine how these infrastructures respond under various attack situations and emphasize the trade-offs between higher security and resource consumption. Our results show that, while post-quantum blockchains are more resistant to quantum computing threats, they need much more CPU and memory than their classical equivalents. This increased resource requirement affects scalability and efficiency, especially in high-load scenarios. Despite their resistance to quantum attacks, post-quantum blockchains are still vulnerable to traditional attack vectors, as demonstrated by the significant computing cost seen throughout our testing. These research results underscore the need of balanced blockchain systems that successfully handle the trade-offs between security and performance.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">ECDSA</dcvalue>
+  <dcvalue element="subject" qualifier="none">quantum computing threats</dcvalue>
+  <dcvalue element="subject" qualifier="none">DDoS attacks</dcvalue>
+  <dcvalue element="subject" qualifier="none">replay attacks</dcvalue>
+  <dcvalue element="subject" qualifier="none">Sybil attack</dcvalue>
+  <dcvalue element="subject" qualifier="none">blockchain security</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Journal of Computer Information Systems</dcvalue>
+  <dcvalue element="source" qualifier="none">Journal of Computer Information Systems</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

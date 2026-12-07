@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Federate learning for Solar Power Forecasting in smart cities</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Hassna, Ait-Ali</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Fatima, Mourchid</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Abdellatif, Kobbane</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Mohammed, El Koutbi</dcvalue>
+  <dcvalue element="date" qualifier="issued">2024</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1109/globecom52923.2024.10901217</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1109/globecom52923.2024.10901217</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Hassna, Ait-Ali; Fatima, Mourchid; Abdellatif, Kobbane; Mohammed, El Koutbi (2024). Federate learning for Solar Power Forecasting in smart cities. GLOBECOM 2024 - 2024 IEEE Global Communications Conference. p. 3721-3726. https://doi.org/10.1109/globecom52923.2024.10901217</dcvalue>
+  <dcvalue element="description" qualifier="abstract">The integration of solar energy into smart grids introduces challenges for accurate power prediction due to the variability of solar resources and the distributed nature of generation systems. Federated learning offers a promising solution for collaborative model training without centralized data collection. However, its application in solar power prediction faces unique challenges, including data heterogeneity across different geographical regions and communication constraints in edge devices. In this work, we propose a federated learning framework that incorporates data normalization techniques and adaptive model aggregation strategies to address these challenges. We evaluate our approach using real-world solar power datasets and demonstrate its effectiveness in improving prediction accuracy while ensuring data privacy and reducing communication overhead.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe MMLO</dcvalue>
+  <dcvalue element="subject" qualifier="none">federated learning</dcvalue>
+  <dcvalue element="subject" qualifier="none">photovoltaic power forecasting</dcvalue>
+  <dcvalue element="subject" qualifier="none">smart cities</dcvalue>
+  <dcvalue element="subject" qualifier="none">smart grid</dcvalue>
+  <dcvalue element="subject" qualifier="none">data heterogeneity</dcvalue>
+  <dcvalue element="subject" qualifier="none">data normalization</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">GLOBECOM 2024 - 2024 IEEE Global Communications Conference</dcvalue>
+  <dcvalue element="source" qualifier="none">GLOBECOM 2024 - 2024 IEEE Global Communications Conference</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

@@ -1,0 +1,665 @@
+The script has started
+Destination collections:
+Owning Collection: Communications
+	Loading dublin core from /import/saf/LyRICA_Communications/item_0001/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Identifying Near-Duplicate Pairs in Exams: Similarity Detection Using Kshingling, Minhashing, and LSH
+	Schema: dc Element: contributor Qualifier: author Value: Nabila, El Rhezzali
+	Schema: dc Element: contributor Qualifier: author Value: Imane, Hilal
+	Schema: dc Element: contributor Qualifier: author Value: Meriem, Hnida
+	Schema: dc Element: date Qualifier: issued Value: 2023
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1109/sita60746.2023.10373698
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1109/sita60746.2023.10373698
+	Schema: dc Element: identifier Qualifier: citation Value: Nabila, El Rhezzali; Imane, Hilal; Meriem, Hnida (2023). Identifying Near-Duplicate Pairs in Exams: Similarity Detection Using Kshingling, Minhashing, and LSH. 2023 14th International Conference on Intelligent Systems: Theories and Applications (SITA). p. 1-6. https://doi.org/10.1109/sita60746.2023.10373698
+	Schema: dc Element: description Qualifier: abstract Value: In the field of data mining, identifying near-duplicate documents is a key challenge. This task, crucial for detecting cheating in online exams, can be approached using techniques from Natural Language Processing: Shingling and Minhashing. Furthermore, using the Locality Similarity Hashing (LSH) approach refines the process by focusing on high-probability document comparisons. This paper introduces a novel method that combines K-shingling, Minhashing, LSH, to uncover near-duplicate pairs in online exams. Experimental results highlight the success of this integrated approach in enhancing detection accuracy, ultimately strengthening the capability to address academic dishonesty.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: near-duplicate detection
+	Schema: dc Element: subject Qualifier: none Value: plagiarism detection
+	Schema: dc Element: subject Qualifier: none Value: locality-sensitive hashing
+	Schema: dc Element: subject Qualifier: none Value: document similarity
+	Schema: dc Element: subject Qualifier: none Value: academic dishonesty
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: 2023 14th International Conference on Intelligent Systems: Theories and Applications (SITA)
+	Schema: dc Element: source Qualifier: none Value: 2023 14th International Conference on Intelligent Systems: Theories and Applications (SITA)
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Communications/item_0001/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+0 item_0001
+	Loading dublin core from /import/saf/LyRICA_Communications/item_0002/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: From Development to Deployment: An Approach to MLOps Monitoring for Machine Learning Model Operationalization
+	Schema: dc Element: contributor Qualifier: author Value: Bodor, Anas
+	Schema: dc Element: contributor Qualifier: author Value: Hnida, Meriem
+	Schema: dc Element: contributor Qualifier: author Value: Najima, Daoudi
+	Schema: dc Element: date Qualifier: issued Value: 2023
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1109/sita60746.2023.10373733
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1109/sita60746.2023.10373733
+	Schema: dc Element: identifier Qualifier: citation Value: Bodor, Anas; Hnida, Meriem; Najima, Daoudi (2023). From Development to Deployment: An Approach to MLOps Monitoring for Machine Learning Model Operationalization. 2023 14th International Conference on Intelligent Systems: Theories and Applications (SITA). p. 1-7. https://doi.org/10.1109/sita60746.2023.10373733
+	Schema: dc Element: description Qualifier: abstract Value: Machine Learning Operations (MLOps) has emerged as an innovative and critical discipline in the development and deployment of Machine Learning models, ensuring smooth and efficient model management throughout their lifecycle. In this paper, we propose an implementation of MLOps concept using a pipeline. For instance, we propose a solution to automate the deployment of Machine Learning Models in production, while ensuring the monitoring of various predefined metrics, in order to guarantee the prediction quality of a model throughout its deployment. Maintaining the ML model in production, while exploring the possibility of using the AutoML concept, is essential to guarantee simplified, automated model management, enabling effective adaptation to change in data and continuous improvement in system performance.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: MLOps
+	Schema: dc Element: subject Qualifier: none Value: model deployment
+	Schema: dc Element: subject Qualifier: none Value: automated machine learning
+	Schema: dc Element: subject Qualifier: none Value: model lifecycle management
+	Schema: dc Element: subject Qualifier: none Value: prediction quality
+	Schema: dc Element: subject Qualifier: none Value: monitoring indicators
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: 2023 14th International Conference on Intelligent Systems: Theories and Applications (SITA)
+	Schema: dc Element: source Qualifier: none Value: 2023 14th International Conference on Intelligent Systems: Theories and Applications (SITA)
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Communications/item_0002/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+1 item_0002
+	Loading dublin core from /import/saf/LyRICA_Communications/item_0003/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: On the Use of Modeling 3D Reconstruction and 3D Printing Methods to Improve Simulation-Based Training in Cardiology
+	Schema: dc Element: contributor Qualifier: author Value: Farahat, Zineb
+	Schema: dc Element: contributor Qualifier: author Value: Lalondre, Laura
+	Schema: dc Element: contributor Qualifier: author Value: Zrira, Nabila
+	Schema: dc Element: contributor Qualifier: author Value: Marzouki, Kamal
+	Schema: dc Element: contributor Qualifier: author Value: Abdeljelil, Azar
+	Schema: dc Element: contributor Qualifier: author Value: Hannat, Mohamed
+	Schema: dc Element: contributor Qualifier: author Value: Serraji, Ikhlass
+	Schema: dc Element: contributor Qualifier: author Value: Joualla, Wassim
+	Schema: dc Element: contributor Qualifier: author Value: Hilal, Imane
+	Schema: dc Element: contributor Qualifier: author Value: Benmiloud, Ibtissam
+	Schema: dc Element: contributor Qualifier: author Value: Ngote, Nabil
+	Schema: dc Element: contributor Qualifier: author Value: Megdiche, Kawtar
+	Schema: dc Element: date Qualifier: issued Value: 2023
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1145/3625007.3631604
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1145/3625007.3631604
+	Schema: dc Element: identifier Qualifier: citation Value: Farahat, Zineb; Lalondre, Laura; Zrira, Nabila; Marzouki, Kamal; Abdeljelil, Azar; Hannat, Mohamed; Serraji, Ikhlass; Joualla, Wassim; Hilal, Imane; Benmiloud, Ibtissam; Ngote, Nabil; Megdiche, Kawtar (2023). On the Use of Modeling 3D Reconstruction and 3D Printing Methods to Improve Simulation-Based Training in Cardiology. Proceedings of the International Conference on Advances in Social Networks Analysis and Mining. p. 543-550. https://doi.org/10.1145/3625007.3631604
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-0082-5438
+	Schema: dc Element: description Qualifier: abstract Value: Simulation in healthcare originates from risky intervention. This training method is nowadays essential and aims to help medical students master medical and surgical gestures. Also, it reduces and limits medical error frequency. Cardiac catheterization allows doctors to place a stent inside a blocked artery in order to hold it open and prevent it from blocking again. This technique remains both frequent and delicate. Therefore, the use of a simulator before practicing it on real patients will allow doctors to acquire good gestural techniques. From this perspective, this paper deals with the creation of a stenting simulator called "Sim-Heart Abulcasis". Therefore, it is a two-part project, the first one consists of reconstructing a heart volume based on CT scans and then printing it in PLA material. The second is modeling a stent using SolidWorks software and then printing it in resin material. Finally, both printed pieces were fused to create a simulator prototype.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: cardiac catheterization
+	Schema: dc Element: subject Qualifier: none Value: simulation-based training
+	Schema: dc Element: subject Qualifier: none Value: 3D printing
+	Schema: dc Element: subject Qualifier: none Value: medical education
+	Schema: dc Element: subject Qualifier: none Value: polylactic acid
+	Schema: dc Element: subject Qualifier: none Value: resin printing
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Proceedings of the International Conference on Advances in Social Networks Analysis and Mining
+	Schema: dc Element: source Qualifier: none Value: Proceedings of the International Conference on Advances in Social Networks Analysis and Mining
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – texte intégral disponible
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Communications/item_0003/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+2 item_0003
+	Loading dublin core from /import/saf/LyRICA_Communications/item_0004/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Improved Ureteroscopies Care Through the Use of 3D Printing Techniques
+	Schema: dc Element: contributor Qualifier: author Value: Farahat, Zineb
+	Schema: dc Element: contributor Qualifier: author Value: Payen, Mailys
+	Schema: dc Element: contributor Qualifier: author Value: Zrira, Nabila
+	Schema: dc Element: contributor Qualifier: author Value: Anouzla, Adnan
+	Schema: dc Element: contributor Qualifier: author Value: El Abdi, Bahia
+	Schema: dc Element: contributor Qualifier: author Value: Tlemsani, Zakaria
+	Schema: dc Element: contributor Qualifier: author Value: Benmiloud, Ibtissam
+	Schema: dc Element: contributor Qualifier: author Value: Hilal, Imane
+	Schema: dc Element: contributor Qualifier: author Value: Elhadiq, Rawane
+	Schema: dc Element: contributor Qualifier: author Value: Ngote, Nabil
+	Schema: dc Element: contributor Qualifier: author Value: Megdiche, Kawtar
+	Schema: dc Element: date Qualifier: issued Value: 2023
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1145/3625007.3631603
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1145/3625007.3631603
+	Schema: dc Element: identifier Qualifier: citation Value: Farahat, Zineb; Payen, Mailys; Zrira, Nabila; Anouzla, Adnan; El Abdi, Bahia; Tlemsani, Zakaria; Benmiloud, Ibtissam; Hilal, Imane; Elhadiq, Rawane; Ngote, Nabil; Megdiche, Kawtar (2023). Improved Ureteroscopies Care Through the Use of 3D Printing Techniques. Proceedings of the International Conference on Advances in Social Networks Analysis and Mining. p. 566-570. https://doi.org/10.1145/3625007.3631603
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-0082-5438
+	Schema: dc Element: description Qualifier: abstract Value: Simulation is widely used in medical schools, nursing programs, and other healthcare training institutions. This training method is nowadays essential and aims to reduce and limit the frequency of medical errors. Flexible ureteroscopy will allow the diagnosis and treatment of kidney stones located at the top of the urinary tract. This technique, which is efficient, reproducible, and not very traumatic, is very frequently used to treat nephrolithiasis often caused by poor hydration and/or nutrition. Complications of this surgical technique remain rare but the use of a simulator before the operation allows to initiate and prepare doctors in order to acquire good gestural techniques. From this perspective, this paper will deal with the creation and 3D printing of a urinary tract simulator named "UreteroSim-Abulcasis". For this purpose, uro-scans provided by the Cheikh Zaid International Hospital in Rabat (Morocco) were used to obtain a 3D reconstruction of the urinary tract. A list of modeling and 3D reconstruction simulators was first established to determine the one that would be the most suitable, and then a prototype was created using a 3D fused deposition modeling printer.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: flexible ureteroscopy
+	Schema: dc Element: subject Qualifier: none Value: 3D printing
+	Schema: dc Element: subject Qualifier: none Value: kidney stones
+	Schema: dc Element: subject Qualifier: none Value: surgical simulation
+	Schema: dc Element: subject Qualifier: none Value: fused deposition modeling
+	Schema: dc Element: subject Qualifier: none Value: 3D reconstruction
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Proceedings of the International Conference on Advances in Social Networks Analysis and Mining
+	Schema: dc Element: source Qualifier: none Value: Proceedings of the International Conference on Advances in Social Networks Analysis and Mining
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – texte intégral disponible
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Communications/item_0004/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+3 item_0004
+	Loading dublin core from /import/saf/LyRICA_Communications/item_0005/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Designing a Middleware course for a real time interactive learning in Social Learning Environment
+	Schema: dc Element: contributor Qualifier: author Value: Zankadi, Hajar
+	Schema: dc Element: contributor Qualifier: author Value: Hilal, Imane
+	Schema: dc Element: contributor Qualifier: author Value: Idrissi, Abdellah
+	Schema: dc Element: date Qualifier: issued Value: 2019
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1109/icssd47982.2019.9002672
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1109/icssd47982.2019.9002672
+	Schema: dc Element: identifier Qualifier: citation Value: Zankadi, Hajar; Hilal, Imane; Idrissi, Abdellah (2019). Designing a Middleware course for a real time interactive learning in Social Learning Environment. 2019 1st International Conference on Smart Systems and Data Science (ICSSD). p. 1-5. https://doi.org/10.1109/icssd47982.2019.9002672
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-0082-5438
+	Schema: dc Element: description Qualifier: abstract Value: E-learning environments have witnessed a growing demand and shown great potential to provide learning opportunities for the seeker of knowledge around the world. However, e-learning environments have been plagued by extremely high drop-out rate due to the lack of interactivity. In this context, e-learning environments should adopt a model for a new form of communication and interaction in order to improve the performance of their learners. We suggest in this paper a social course design that helps learners to explore and finish their courses in an interactive and social way. At the same time, learners will be able to evaluate the effectiveness of the course which will make it easier for tutors to have an idea about the learners’ satisfaction.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: social learning environment
+	Schema: dc Element: subject Qualifier: none Value: online course design
+	Schema: dc Element: subject Qualifier: none Value: middleware
+	Schema: dc Element: subject Qualifier: none Value: real-time interaction
+	Schema: dc Element: subject Qualifier: none Value: learner dropout
+	Schema: dc Element: subject Qualifier: none Value: student satisfaction
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: 2019 1st International Conference on Smart Systems and Data Science (ICSSD)
+	Schema: dc Element: source Qualifier: none Value: 2019 1st International Conference on Smart Systems and Data Science (ICSSD)
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Communications/item_0005/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+4 item_0005
+	Loading dublin core from /import/saf/LyRICA_Communications/item_0006/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Towards a social learning environment
+	Schema: dc Element: contributor Qualifier: author Value: Zankadi, Hajar
+	Schema: dc Element: contributor Qualifier: author Value: Hilal, Imane
+	Schema: dc Element: contributor Qualifier: author Value: Daoudi, Najima
+	Schema: dc Element: contributor Qualifier: author Value: Idrissi, Abdellah
+	Schema: dc Element: date Qualifier: issued Value: 2019
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1145/3366030.3366120
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1145/3366030.3366120
+	Schema: dc Element: identifier Qualifier: citation Value: Zankadi, Hajar; Hilal, Imane; Daoudi, Najima; Idrissi, Abdellah (2019). Towards a social learning environment. Proceedings of the 21st International Conference on Information Integration and Web-based Applications & Services. p. 607-610. https://doi.org/10.1145/3366030.3366120
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-0082-5438
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-4668-3068
+	Schema: dc Element: description Qualifier: abstract Value: Nowadays, e-learning environments have proved a prominent success among the learners as they provide them with open access to educational resources. Despite their benefits, many learners decide to stop their online learning due to the lack of interaction and satisfaction. The missing of appropriate course design encourages learners to be inactive and then take the decision to dropout. Redesigned e-learning environments' courses is essential in order to respond to learners' personal needs vis-à-vis their online courses.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: social learning environment
+	Schema: dc Element: subject Qualifier: none Value: online learning
+	Schema: dc Element: subject Qualifier: none Value: learner dropout
+	Schema: dc Element: subject Qualifier: none Value: student interaction
+	Schema: dc Element: subject Qualifier: none Value: student satisfaction
+	Schema: dc Element: subject Qualifier: none Value: course design
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Proceedings of the 21st International Conference on Information Integration and Web-based Applications & Services
+	Schema: dc Element: source Qualifier: none Value: Proceedings of the 21st International Conference on Information Integration and Web-based Applications & Services
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Communications/item_0006/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+5 item_0006
+	Loading dublin core from /import/saf/LyRICA_Communications/item_0007/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Learner Profile Enrichment and Semantic Modeling of Learning Actors for MOOC Recommendation
+	Schema: dc Element: contributor Qualifier: author Value: Assami, Sara
+	Schema: dc Element: contributor Qualifier: author Value: Daoudi, Najima
+	Schema: dc Element: contributor Qualifier: author Value: Ajhoun, Rachida
+	Schema: dc Element: date Qualifier: issued Value: 2022
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1007/978-3-031-20601-6_62
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1007/978-3-031-20601-6_62
+	Schema: dc Element: identifier Qualifier: citation Value: Assami, Sara; Daoudi, Najima; Ajhoun, Rachida (2022). Learner Profile Enrichment and Semantic Modeling of Learning Actors for MOOC Recommendation. Lecture Notes on Data Engineering and Communications Technologies. p. 753-767. https://doi.org/10.1007/978-3-031-20601-6_62
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-4668-3068
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0003-3796-1123
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: semantic modeling
+	Schema: dc Element: subject Qualifier: none Value: LinkedIn data
+	Schema: dc Element: subject Qualifier: none Value: learner data
+	Schema: dc Element: subject Qualifier: none Value: adaptive learning
+	Schema: dc Element: subject Qualifier: none Value: student motivation
+	Schema: dc Element: subject Qualifier: none Value: ontology instantiation
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Lecture Notes on Data Engineering and Communications Technologies
+	Schema: dc Element: source Qualifier: none Value: Lecture Notes on Data Engineering and Communications Technologies
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Communications/item_0007/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+6 item_0007
+	Loading dublin core from /import/saf/LyRICA_Communications/item_0008/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: MLOps: Overview of Current State and Future Directions
+	Schema: dc Element: contributor Qualifier: author Value: Bodor, Anas
+	Schema: dc Element: contributor Qualifier: author Value: Hnida, Meriem
+	Schema: dc Element: contributor Qualifier: author Value: Najima, Daoudi
+	Schema: dc Element: date Qualifier: issued Value: 2023
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1007/978-3-031-26852-6_14
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1007/978-3-031-26852-6_14
+	Schema: dc Element: identifier Qualifier: citation Value: Bodor, Anas; Hnida, Meriem; Najima, Daoudi (2023). MLOps: Overview of Current State and Future Directions. Lecture Notes in Networks and Systems. p. 156-165. https://doi.org/10.1007/978-3-031-26852-6_14
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: MLOps
+	Schema: dc Element: subject Qualifier: none Value: machine learning pipelines
+	Schema: dc Element: subject Qualifier: none Value: machine learning lifecycle
+	Schema: dc Element: subject Qualifier: none Value: embedded machine learning
+	Schema: dc Element: subject Qualifier: none Value: edge computing
+	Schema: dc Element: subject Qualifier: none Value: Internet of Things
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Lecture Notes in Networks and Systems
+	Schema: dc Element: source Qualifier: none Value: Lecture Notes in Networks and Systems
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Communications/item_0008/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+7 item_0008
+	Loading dublin core from /import/saf/LyRICA_Communications/item_0009/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: A Comparative Analysis of OSN and SIoT Trust Models for a trust model adapted to MOOCs platforms
+	Schema: dc Element: contributor Qualifier: author Value: Elghomary, Khadija
+	Schema: dc Element: contributor Qualifier: author Value: Bouzidi, Driss
+	Schema: dc Element: contributor Qualifier: author Value: Daoudi, Najima
+	Schema: dc Element: date Qualifier: issued Value: 2019
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1145/3320326.3320335
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1145/3320326.3320335
+	Schema: dc Element: identifier Qualifier: citation Value: Elghomary, Khadija; Bouzidi, Driss; Daoudi, Najima (2019). A Comparative Analysis of OSN and SIoT Trust Models for a trust model adapted to MOOCs platforms. Proceedings of the 2nd International Conference on Networking, Information Systems & Security. p. 1-8. https://doi.org/10.1145/3320326.3320335
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-4668-3068
+	Schema: dc Element: description Qualifier: abstract Value: There is no doubt that the major concerns of MOOCs platforms are to enhance the quality of learners' interactions for a meaningful collaboration and effective engagement. In fact, in MOOCs learners are stimulated to be in touch with their Online Social Networks (OSN) and various smart devices to share opinions and resources in attention to achieve their goals learning. Whereas they have a partial knowledge of their environment which can expose them on many trust issues and make them avoid interactions among their peers. To reduce this problem, it's strongly recommended designing a trust model which allows them to assess a level of trust of each other for choosing the most trusted peer who has a commitment to cooperate and offering a certain service or competence. In this work we provide a comparative study of some relevant trust models belonging to two different ecosystems namely OSN and Social Internet of Thing (SIoT), in order to analyze their methods and techniques used on evaluating trust among entities. This study helps us achieve the following goals: i) better understanding these trust models and comprehending how to calculate trust among system nodes ii) identifying the mains components and ingredients required for an accurate and dynamic trust model. iii) Being able to define the set of parameters and criteria which have to be taken into account when developing the future trust model tailored to MOOCs platforms.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: trust model
+	Schema: dc Element: subject Qualifier: none Value: social networking sites
+	Schema: dc Element: subject Qualifier: none Value: social Internet of Things
+	Schema: dc Element: subject Qualifier: none Value: MOOCs
+	Schema: dc Element: subject Qualifier: none Value: learner collaboration
+	Schema: dc Element: subject Qualifier: none Value: smart devices
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Proceedings of the 2nd International Conference on Networking, Information Systems & Security
+	Schema: dc Element: source Qualifier: none Value: Proceedings of the 2nd International Conference on Networking, Information Systems & Security
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Communications/item_0009/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+8 item_0009
+	Loading dublin core from /import/saf/LyRICA_Communications/item_0010/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Ontology-Based Modeling for a Personalized MOOC Recommender System
+	Schema: dc Element: contributor Qualifier: author Value: Assami, Sara
+	Schema: dc Element: contributor Qualifier: author Value: Daoudi, Najima
+	Schema: dc Element: contributor Qualifier: author Value: Ajhoun, Rachida
+	Schema: dc Element: date Qualifier: issued Value: 2018
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1007/978-3-030-03577-8_3
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1007/978-3-030-03577-8_3
+	Schema: dc Element: identifier Qualifier: citation Value: Assami, Sara; Daoudi, Najima; Ajhoun, Rachida (2018). Ontology-Based Modeling for a Personalized MOOC Recommender System. Smart Innovation, Systems and Technologies. p. 21-28. https://doi.org/10.1007/978-3-030-03577-8_3
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-4668-3068
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0003-3796-1123
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: ontology modeling
+	Schema: dc Element: subject Qualifier: none Value: personalized recommendation systems
+	Schema: dc Element: subject Qualifier: none Value: learning pace
+	Schema: dc Element: subject Qualifier: none Value: cognitive learning styles
+	Schema: dc Element: subject Qualifier: none Value: learning history
+	Schema: dc Element: subject Qualifier: none Value: MOOC dropout
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Smart Innovation, Systems and Technologies
+	Schema: dc Element: source Qualifier: none Value: Smart Innovation, Systems and Technologies
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Communications/item_0010/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+9 item_0010
+	Loading dublin core from /import/saf/LyRICA_Communications/item_0011/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Transformer-Driven segmentation of New Lesions in Multiple Sclerosis scans
+	Schema: dc Element: contributor Qualifier: author Value: Khaoula, Alaoui Belghiti
+	Schema: dc Element: contributor Qualifier: author Value: Mounia, Mikram
+	Schema: dc Element: contributor Qualifier: author Value: Maryem, Rhanoui
+	Schema: dc Element: date Qualifier: issued Value: 2023
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1109/sita60746.2023.10373762
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1109/sita60746.2023.10373762
+	Schema: dc Element: identifier Qualifier: citation Value: Khaoula, Alaoui Belghiti; Mounia, Mikram; Maryem, Rhanoui (2023). Transformer-Driven segmentation of New Lesions in Multiple Sclerosis scans. 2023 14th International Conference on Intelligent Systems: Theories and Applications (SITA). p. 1-7. https://doi.org/10.1109/sita60746.2023.10373762
+	Schema: dc Element: description Qualifier: abstract Value: Multiple sclerosis (MS) is a chronic neurological disorder characterized by the development of lesions in the central nervous system, typically occurring in the brain whose diagnosis and efficacy of treatment monitoring are vital. Timely detection of new lesions is crucial to analyse disease progression and evaluate treatment efficacy. In this study, we use a novel deep learning model; ChangeFormer, for automated detection of the new and enlarging lesions in brain magnetic resonance imaging (MRI) data of MS patients. ChangeFormer utilizes a transformer-based Siamese architecture, leveraging the concept of spacial change detection we applied the model to identify the change in MRI scans, appearing as MS lesions. We evaluate the performance of the model on a publicly available MS dataset and compare it with state-of-the-art methods. Our experimental results demonstrate the effectiveness of ChangeFormer in accurately detecting new and enlarging lesions, showcasing its potential as a valuable tool in clinical practice for monitoring disease activity in MS patients.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe MERIDIAN
+	Schema: dc Element: subject Qualifier: none Value: multiple sclerosis
+	Schema: dc Element: subject Qualifier: none Value: lesion detection
+	Schema: dc Element: subject Qualifier: none Value: lesion expansion
+	Schema: dc Element: subject Qualifier: none Value: brain MRI
+	Schema: dc Element: subject Qualifier: none Value: transformer models
+	Schema: dc Element: subject Qualifier: none Value: Siamese architecture
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: 2023 14th International Conference on Intelligent Systems: Theories and Applications (SITA)
+	Schema: dc Element: source Qualifier: none Value: 2023 14th International Conference on Intelligent Systems: Theories and Applications (SITA)
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Communications/item_0011/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+10 item_0011
+	Loading dublin core from /import/saf/LyRICA_Communications/item_0012/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Enhancing Large Language Models’ Utility for Medical Question-Answering: A Patient Health Question Summarization Approach
+	Schema: dc Element: contributor Qualifier: author Value: Zekaoui, Nour Eddine
+	Schema: dc Element: contributor Qualifier: author Value: Yousfi, Siham
+	Schema: dc Element: contributor Qualifier: author Value: Mikram, Mounia
+	Schema: dc Element: contributor Qualifier: author Value: Rhanoui, Maryem
+	Schema: dc Element: date Qualifier: issued Value: 2023
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1109/sita60746.2023.10373720
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1109/sita60746.2023.10373720
+	Schema: dc Element: identifier Qualifier: citation Value: Zekaoui, Nour Eddine; Yousfi, Siham; Mikram, Mounia; Rhanoui, Maryem (2023). Enhancing Large Language Models’ Utility for Medical Question-Answering: A Patient Health Question Summarization Approach. 2023 14th International Conference on Intelligent Systems: Theories and Applications (SITA). p. 1-8. https://doi.org/10.1109/sita60746.2023.10373720
+	Schema: dc Element: description Qualifier: abstract Value: Large language models (LLMs) offer tremendous potential for answering diverse questions and providing valuable insights. However, to maximize their utility, it is essential to formulate effective prompts or questions. This challenge is particularly pronounced when searching for health-related information inundates the web with questions from consumers about their health. In fact, patients with limited technical vocabulary and inadequate phrasing may struggle to submit questions that accurately convey their concerns, resulting in a significantly higher occurrence of false positives in answer generation. To address this pressing issue, we propose a solution for generating concise and understandable medical questions by summarizing consumer health questions (CHQs). Moreover, our method leverages state-of-the-art language models, has shown effective results. Specifically, we fine-tune a set of Transformer-based models, including Flan-T5, on low resources, using three different medical question summarization datasets. Furthermore, through ablation studies, we demonstrate how generative configuration choices and instruction fine-tuning can significantly impact the final results. Our best English model achieves scores of 54.32%, 38.08%, and 51.98% in terms of ROUGE-1, ROUGE-2, and ROUGE-L, respectively, outperforming exiting methods by 5.82 ROUGE-1 points and providing a potential means to craft good prompts.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe MERIDIAN
+	Schema: dc Element: subject Qualifier: none Value: large language models
+	Schema: dc Element: subject Qualifier: none Value: medical question answering
+	Schema: dc Element: subject Qualifier: none Value: prompt engineering
+	Schema: dc Element: subject Qualifier: none Value: Flan-T5
+	Schema: dc Element: subject Qualifier: none Value: low-resource fine-tuning
+	Schema: dc Element: subject Qualifier: none Value: instruction tuning
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: 2023 14th International Conference on Intelligent Systems: Theories and Applications (SITA)
+	Schema: dc Element: source Qualifier: none Value: 2023 14th International Conference on Intelligent Systems: Theories and Applications (SITA)
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Communications/item_0012/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+11 item_0012
+	Loading dublin core from /import/saf/LyRICA_Communications/item_0013/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Analyzing BERT’s Performance Compared to Traditional Text Classification Models
+	Schema: dc Element: contributor Qualifier: author Value: Sabiri, Bihi
+	Schema: dc Element: contributor Qualifier: author Value: Khtira, Amal
+	Schema: dc Element: contributor Qualifier: author Value: El Asri, Bouchra
+	Schema: dc Element: contributor Qualifier: author Value: Rhanoui, Maryem
+	Schema: dc Element: date Qualifier: issued Value: 2023
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.5220/0011983100003467
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.5220/0011983100003467
+	Schema: dc Element: identifier Qualifier: citation Value: Sabiri, Bihi; Khtira, Amal; El Asri, Bouchra; Rhanoui, Maryem (2023). Analyzing BERT’s Performance Compared to Traditional Text Classification Models. Proceedings of the 25th International Conference on Enterprise Information Systems. p. 572-582. https://doi.org/10.5220/0011983100003467
+	Schema: dc Element: description Qualifier: abstract Value: Text classification is a task in natural language processing (NLP) in which text data is classified into one or more predefined categories or labels. Various techniques, including machine learning algorithms like SVMs, decision trees, and neural networks, can be used to perform this task. Other approaches involve a new model Bidirectional Encoder Representations from Transformers (BERT) which caused controversy in the machine learning community by presenting state-of-the-art results on various NLP tasks. We conducted an experiment to compare the performance of different natural language processing (NLP) pipelines and analysis models (traditional and new) of classification on two datasets. This study could shed significant light on improving the accuracy during text classification. We found that using lemmatization and knowledge-based n-gram features with LinearSVC classifier and BERT resulted in the high accuracies of 98% and 97% respectively surpassing other classification models used in the same corpus. This means that BERT, TF-IDF vectorization and LinearSVC classification model used Text categorization scores to get the best performance, with an advantage in favor of BERT, allowing the improvement of accuracy by increasing the number of epochs.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe MERIDIAN
+	Schema: dc Element: subject Qualifier: none Value: text classification
+	Schema: dc Element: subject Qualifier: none Value: BERT
+	Schema: dc Element: subject Qualifier: none Value: TF-IDF
+	Schema: dc Element: subject Qualifier: none Value: lemmatization
+	Schema: dc Element: subject Qualifier: none Value: model performance comparison
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Proceedings of the 25th International Conference on Enterprise Information Systems
+	Schema: dc Element: source Qualifier: none Value: Proceedings of the 25th International Conference on Enterprise Information Systems
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY-NC-ND (PDF autorisé, usage non commercial)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by-nc-nd/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Communications/item_0013/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+12 item_0013
+	Loading dublin core from /import/saf/LyRICA_Communications/item_0014/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Mechanism of Overfitting Avoidance Techniques for Training Deep Neural Networks
+	Schema: dc Element: contributor Qualifier: author Value: Sabiri, Bihi
+	Schema: dc Element: contributor Qualifier: author Value: El Asri, Bouchra
+	Schema: dc Element: contributor Qualifier: author Value: Rhanoui, Maryem
+	Schema: dc Element: date Qualifier: issued Value: 2022
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.5220/0011114900003179
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.5220/0011114900003179
+	Schema: dc Element: identifier Qualifier: citation Value: Sabiri, Bihi; El Asri, Bouchra; Rhanoui, Maryem (2022). Mechanism of Overfitting Avoidance Techniques for Training Deep Neural Networks. Proceedings of the 24th International Conference on Enterprise Information Systems. p. 418-427. https://doi.org/10.5220/0011114900003179
+	Schema: dc Element: description Qualifier: abstract Value: The objective of a deep learning neural network is to have a final model that performs well both on the data used to train it and the new data on which the model will be used to make predictions. Overfitting refers to the fact that the predictive model produced by the machine learning algorithm adapts well to the training set. In this case, the predictive model will capture the generalizable correlations and the noise produced by the data and will be able to give very good predictions on the data of the training set, but it will predict badly on the data that it has not yet seen during his learning phase. This paper proposes two techniques among many others to reduce or prevent overfitting. Furthermore, by analyzing dynamics during training, we propose a consensus classification algorithm that avoids overfitting, we investigate the performance of these two types of techniques in convolutional neural network. Early stopping allowing to save the hyper-parameters of a model at the right time. And the dropout making the learning of the model harder allowing to gain up to more than 50% by decreasing the loss rate of the model.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe MERIDIAN
+	Schema: dc Element: subject Qualifier: none Value: overfitting
+	Schema: dc Element: subject Qualifier: none Value: overfitting avoidance
+	Schema: dc Element: subject Qualifier: none Value: deep neural network
+	Schema: dc Element: subject Qualifier: none Value: early stopping
+	Schema: dc Element: subject Qualifier: none Value: dropout
+	Schema: dc Element: subject Qualifier: none Value: consensus classification
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Proceedings of the 24th International Conference on Enterprise Information Systems
+	Schema: dc Element: source Qualifier: none Value: Proceedings of the 24th International Conference on Enterprise Information Systems
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY-NC-ND (PDF autorisé, usage non commercial)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by-nc-nd/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Communications/item_0014/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+13 item_0014
+	Loading dublin core from /import/saf/LyRICA_Communications/item_0015/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Lightweight Ordinal Learning for Diabetic Retinopathy Grading: Balancing Performance and Computational Efficiency
+	Schema: dc Element: contributor Qualifier: author Value: Chigane, Youssef
+	Schema: dc Element: contributor Qualifier: author Value: Mikram, Mounia
+	Schema: dc Element: contributor Qualifier: author Value: Rhanoui, Maryem
+	Schema: dc Element: date Qualifier: issued Value: 2026
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.3390/engproc2026168025
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.3390/engproc2026168025
+	Schema: dc Element: identifier Qualifier: citation Value: Chigane, Youssef; Mikram, Mounia; Rhanoui, Maryem (2026). Lightweight Ordinal Learning for Diabetic Retinopathy Grading: Balancing Performance and Computational Efficiency. ICATH 2026. p. 25. https://doi.org/10.3390/engproc2026168025
+	Schema: dc Element: description Qualifier: abstract Value: Lightweight models are of growing interest for medical image analysis, particularly for screening contexts where specialised hardware is not always available. A fair comparison between such models and heavier baselines requires that every architecture be trained and evaluated under the same conditions, since differences in preprocessing, data splits, or training recipes can otherwise account for part of any observed gap. We compare eight architectures spanning 1.3 to 23.5 M parameters—six lightweight backbones (ShuffleNetV2, MobileNetV3-Small, EfficientNet-B0, MobileNetV3-Large, GhostNetV2, DeiT-Tiny) and two widely used references (DenseNet121, ResNet50)—on diabetic retinopathy (DR) grading using APTOS 2019 (3662 fundus images), with all models sharing the same five-fold stratified splits, CLAHE preprocessing, training recipe, and evaluation protocol, so that observed differences are attributable to the architectures. We additionally evaluate two ordinal regression objectives that encode the ordered structure of DR grades, where distant misclassifications carry a greater clinical cost than adjacent ones: ORCU, which targets a discretised Gaussian soft label with a unimodality penalty, and CORN, which uses K−1 conditional binary heads. Averaged across the eight backbones, ORCU improves quadratic weighted kappa (QWK) by +0.010 and CORN by +0.011 over focal cross-entropy, with the largest gains on the most compact models (up to +0.021 for ShuffleNetV2 under CORN). MobileNetV3-Large with ORCU (4.2 M parameters, 0.891 QWK) reaches a mean QWK within 0.001 of the 23.5 M-parameter ResNet50 baseline, with 82% fewer parameters, 18× fewer multiply–adds, and 4.6× lower CPU inference latency…
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe MERIDIAN
+	Schema: dc Element: subject Qualifier: none Value: diabetic retinopathy grading
+	Schema: dc Element: subject Qualifier: none Value: lightweight neural networks
+	Schema: dc Element: subject Qualifier: none Value: ordinal regression
+	Schema: dc Element: subject Qualifier: none Value: APTOS 2019
+	Schema: dc Element: subject Qualifier: none Value: fundus images
+	Schema: dc Element: subject Qualifier: none Value: model compression
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: ICATH 2026
+	Schema: dc Element: source Qualifier: none Value: ICATH 2026
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Communications/item_0015/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+14 item_0015
+	Loading dublin core from /import/saf/LyRICA_Communications/item_0016/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Optimization of support vector machine hyperparameters in the tissue classification of lung cancer via gene expression
+	Schema: dc Element: contributor Qualifier: author Value: Salma, Hajji
+	Schema: dc Element: contributor Qualifier: author Value: Boubker, Sbihi
+	Schema: dc Element: contributor Qualifier: author Value: Fatima, Mourchid
+	Schema: dc Element: contributor Qualifier: author Value: Amine, Sennouni
+	Schema: dc Element: contributor Qualifier: author Value: Rachid, Gouarti
+	Schema: dc Element: date Qualifier: issued Value: 2026
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1109/iraset68627.2026.11538528
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1109/iraset68627.2026.11538528
+	Schema: dc Element: identifier Qualifier: citation Value: Salma, Hajji; Boubker, Sbihi; Fatima, Mourchid; Amine, Sennouni; Rachid, Gouarti (2026). Optimization of support vector machine hyperparameters in the tissue classification of lung cancer via gene expression. 2026 6th International Conference on Innovative Research in Applied Science, Engineering and Technology (IRASET). p. 1-5. https://doi.org/10.1109/iraset68627.2026.11538528
+	Schema: dc Element: description Qualifier: abstract Value: According to 2022 statistics of the World Health Organization (WHO), lung cancer remained the leading cause of mortality, due to late diagnosis and insufficient treatment, which contributed to the increase in the incidence and mortality rates. This article investigates the integration of principal component analysis (PCA) for dimensionality reduction with a support vector machine (SVM) model to classify and predict lung squamous cell carcinoma (LUSC) tissue types using unbalanced cancer data. The study aims to identify optimal model hyperparameters for improved classification of gene expression data (RNA-Seq) from the TCGA-LUSC project. Model optimization involves a comparison between exhaustive search and a Bayesian-based framework, with training and evaluation conducted using classification metrics and $\mathbf{1 0}$-fold cross-validation. The findings include a tissue classification accuracy of at least 99% in cross-validation and a comprehensive list of the SVM model’s hyperparameter values.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe TICAR
+	Schema: dc Element: subject Qualifier: none Value: lung squamous cell carcinoma
+	Schema: dc Element: subject Qualifier: none Value: tissue classification
+	Schema: dc Element: subject Qualifier: none Value: gene expression
+	Schema: dc Element: subject Qualifier: none Value: support vector machine
+	Schema: dc Element: subject Qualifier: none Value: hyperparameter optimization
+	Schema: dc Element: subject Qualifier: none Value: principal component analysis
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: 2026 6th International Conference on Innovative Research in Applied Science, Engineering and Technology (IRASET)
+	Schema: dc Element: source Qualifier: none Value: 2026 6th International Conference on Innovative Research in Applied Science, Engineering and Technology (IRASET)
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Communications/item_0016/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+15 item_0016
+	Loading dublin core from /import/saf/LyRICA_Communications/item_0017/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Improving Alzheimer’s Disease Detection from Speech with NLP and PSO: The Impact of Stop Words
+	Schema: dc Element: contributor Qualifier: author Value: Mettahri, Abdelaziz
+	Schema: dc Element: contributor Qualifier: author Value: El Khamlichi, Sokaina
+	Schema: dc Element: contributor Qualifier: author Value: El Haloui, M’barek
+	Schema: dc Element: contributor Qualifier: author Value: Ettaki, Badia
+	Schema: dc Element: date Qualifier: issued Value: 2026
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.3390/engproc2026168029
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.3390/engproc2026168029
+	Schema: dc Element: identifier Qualifier: citation Value: Mettahri, Abdelaziz; El Khamlichi, Sokaina; El Haloui, M’barek; Ettaki, Badia (2026). Improving Alzheimer’s Disease Detection from Speech with NLP and PSO: The Impact of Stop Words. ICATH 2026. p. 29. https://doi.org/10.3390/engproc2026168029
+	Schema: dc Element: description Qualifier: abstract Value: Detecting Alzheimer’s Disease (AD) early through speech is an optimistic and non-invasive method. In this study, we examined how Natural Language Processing (NLP) and Particle Swarm Optimization (PSO) for hyperparameter tuning affect classification results using the Pitt Corpus dataset. We found that preprocessing has a strong impact on performance. Keeping stop words helps detection by preserving important language cues. Our feature importance analysis shows that discourse-related words are key indicators of cognitive decline. PSO also improves results, especially for ensemble models, such as Random Forest (RF-PSO), which achieved an AUC of 89.1%. Taken together, these findings confidently show that combining appropriate preprocessing techniques with optimization helps improve reliable AD detection.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle
+	Schema: dc Element: subject Qualifier: none Value: Alzheimer's disease detection
+	Schema: dc Element: subject Qualifier: none Value: speech analysis
+	Schema: dc Element: subject Qualifier: none Value: stop words
+	Schema: dc Element: subject Qualifier: none Value: particle swarm optimization
+	Schema: dc Element: subject Qualifier: none Value: hyperparameter optimization
+	Schema: dc Element: subject Qualifier: none Value: text preprocessing
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: ICATH 2026
+	Schema: dc Element: source Qualifier: none Value: ICATH 2026
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Communications/item_0017/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+16 item_0017
+	Loading dublin core from /import/saf/LyRICA_Communications/item_0018/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: An Intelligent Decision-Oriented Framework for Managing Digital Strategies through Enterprise Architecture
+	Schema: dc Element: contributor Qualifier: author Value: Jalidy, Assia
+	Schema: dc Element: contributor Qualifier: author Value: Houari, Meryeme El
+	Schema: dc Element: contributor Qualifier: author Value: Haloui, M’Barek El
+	Schema: dc Element: contributor Qualifier: author Value: Ettaki, Badia
+	Schema: dc Element: date Qualifier: issued Value: 2026
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1109/iraset68627.2026.11538650
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1109/iraset68627.2026.11538650
+	Schema: dc Element: identifier Qualifier: citation Value: Jalidy, Assia; Houari, Meryeme El; Haloui, M’Barek El; Ettaki, Badia (2026). An Intelligent Decision-Oriented Framework for Managing Digital Strategies through Enterprise Architecture. 2026 6th International Conference on Innovative Research in Applied Science, Engineering and Technology (IRASET). p. 1-8. https://doi.org/10.1109/iraset68627.2026.11538650
+	Schema: dc Element: description Qualifier: abstract Value: In the context of digital transformation, organizations operate in dynamic environments where strategic objectives continuously evolve. However, Enterprise Architecture (EA) is still commonly treated as a static practice, mainly focused on documenting and aligning information systems with predefined strategies. This limitation reduces the ability of organizations to respond effectively to ongoing strategic changes. This paper addresses the problem of dynamic strategy handling within EA from a decision-oriented perspective. We propose a conceptual framework that integrates strategy as a dynamic and evolving element within EA to support informed architectural decision making. The framework establishes structured links between strategic changes, architectural elements, and decision criteria through an iterative feedback mechanism. ArchiMate is used as a modeling support to illustrate and structure the proposed framework. The proposed method demonstrates how EA can support strategic adaptation by making it possible to analyze architectural consequences of changing strategic inputs. In this way, the proposed framework opens perspectives for more intelligent and adaptive EA practices, and provides a conceptual basis for future intelligent decision-support agents.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle
+	Schema: dc Element: subject Qualifier: none Value: enterprise architecture
+	Schema: dc Element: subject Qualifier: none Value: digital strategy
+	Schema: dc Element: subject Qualifier: none Value: architectural decision-making
+	Schema: dc Element: subject Qualifier: none Value: strategic adaptation
+	Schema: dc Element: subject Qualifier: none Value: ArchiMate
+	Schema: dc Element: subject Qualifier: none Value: decision support
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: 2026 6th International Conference on Innovative Research in Applied Science, Engineering and Technology (IRASET)
+	Schema: dc Element: source Qualifier: none Value: 2026 6th International Conference on Innovative Research in Applied Science, Engineering and Technology (IRASET)
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Communications/item_0018/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+17 item_0018
+	Loading dublin core from /import/saf/LyRICA_Communications/item_0019/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: MEGA-Score: Meta-learning for Essay Scoring with Generalization across Assessment Prompts
+	Schema: dc Element: contributor Qualifier: author Value: Ikiss, Soumia
+	Schema: dc Element: contributor Qualifier: author Value: Daoudi, Najima
+	Schema: dc Element: contributor Qualifier: author Value: Bellafkih, Mostafa
+	Schema: dc Element: date Qualifier: issued Value: 2025
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1109/sita67914.2025.11273193
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1109/sita67914.2025.11273193
+	Schema: dc Element: identifier Qualifier: citation Value: Ikiss, Soumia; Daoudi, Najima; Bellafkih, Mostafa (2025). MEGA-Score: Meta-learning for Essay Scoring with Generalization across Assessment Prompts. 2025 International Conference on Intelligent Systems: Theories and Applications (SITA). p. 1-7. https://doi.org/10.1109/sita67914.2025.11273193
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-4668-3068
+	Schema: dc Element: description Qualifier: abstract Value: Automated Essay Scoring systems have achieved high accuracy when trained and evaluated on essays written in response to the same prompt. However, their performance often degrades when deployed on unseen prompts due to domain shift in topics, writing styles, and vocabulary. The MEGA-Score was the solution that we attempted to offer in this research in order to address the problem of prompt-aware robotic essay grading. Meta-learning is utilized by this essay scoring framework, which is not specific to any particular prompt to improve generalization over a wide range of prompts. Additionally, we simulate domain shift during training by separating source prompts into meta-train and meta-test tasks. This is done in order to implement a training protocol that involves leaving one prompt out. A transformer-based encoder (RoBERTa) captures deep semantic features, while meta-learning encourages the model to learn prompt-invariant representations. Experiments on the ASAP dataset show that our technique greatly outperforms multiple strong baselines, reaching the highest average QWK across prompts while not using any data from the target prompt during training.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle
+	Schema: dc Element: subject Qualifier: none Value: automated essay scoring
+	Schema: dc Element: subject Qualifier: none Value: meta-learning
+	Schema: dc Element: subject Qualifier: none Value: domain shift
+	Schema: dc Element: subject Qualifier: none Value: RoBERTa
+	Schema: dc Element: subject Qualifier: none Value: ASAP dataset
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: 2025 International Conference on Intelligent Systems: Theories and Applications (SITA)
+	Schema: dc Element: source Qualifier: none Value: 2025 International Conference on Intelligent Systems: Theories and Applications (SITA)
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Communications/item_0019/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+18 item_0019
+	Loading dublin core from /import/saf/LyRICA_Communications/item_0020/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Fostering Inclusive, Interactive, and Collaborative Learning with IKRAA Features
+	Schema: dc Element: contributor Qualifier: author Value: El Azhari, Khadija
+	Schema: dc Element: contributor Qualifier: author Value: Hilal, Imane
+	Schema: dc Element: contributor Qualifier: author Value: Daoudi, Najima
+	Schema: dc Element: contributor Qualifier: author Value: Ajhoun, Rachida
+	Schema: dc Element: date Qualifier: issued Value: 2024
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1109/aiccsa63423.2024.10912541
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1109/aiccsa63423.2024.10912541
+	Schema: dc Element: identifier Qualifier: citation Value: El Azhari, Khadija; Hilal, Imane; Daoudi, Najima; Ajhoun, Rachida (2024). Fostering Inclusive, Interactive, and Collaborative Learning with IKRAA Features. 2024 IEEE/ACS 21st International Conference on Computer Systems and Applications (AICCSA). p. 1-6. https://doi.org/10.1109/aiccsa63423.2024.10912541
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-0082-5438
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-4668-3068
+	Schema: dc Element: description Qualifier: abstract Value: In recent years, the field of education has undergone a significant transformation, moving from traditional classrooms to virtual learning environments. This shift has involved various actors working together to develop educational materials, support learners, and address technical challenges. However, several major issues remain: the availability of tutors and teachers to respond to learner inquiries, the reliability of information from numerous online sources, learners' limited interaction with peers, the lack of human engagement within the virtual learning environment, and high dropout rates among learners. Therefore, additional efforts are required to support these actors throughout the distance learning process. This paper tackles these challenges by introducing IKRAA, an inclusive and collaborative educational system based on Artificial (AI) technologies, including three main services: IkraaBot, IkraaCL, and IkraaChat. These services are designed to promote inclusive interaction, foster collaboration, and support learners regardless of their differences. The proposed system not only provides reliable information but also fosters a rich, engaging learning experience.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle
+	Schema: dc Element: subject Qualifier: none Value: inclusive learning
+	Schema: dc Element: subject Qualifier: none Value: cooperative learning
+	Schema: dc Element: subject Qualifier: none Value: virtual learning environments
+	Schema: dc Element: subject Qualifier: none Value: distance education
+	Schema: dc Element: subject Qualifier: none Value: artificial intelligence in education
+	Schema: dc Element: subject Qualifier: none Value: chatbots
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: 2024 IEEE/ACS 21st International Conference on Computer Systems and Applications (AICCSA)
+	Schema: dc Element: source Qualifier: none Value: 2024 IEEE/ACS 21st International Conference on Computer Systems and Applications (AICCSA)
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Communications/item_0020/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+19 item_0020
+	Loading dublin core from /import/saf/LyRICA_Communications/item_0021/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Federate learning for Solar Power Forecasting in smart cities
+	Schema: dc Element: contributor Qualifier: author Value: Hassna, Ait-Ali
+	Schema: dc Element: contributor Qualifier: author Value: Fatima, Mourchid
+	Schema: dc Element: contributor Qualifier: author Value: Abdellatif, Kobbane
+	Schema: dc Element: contributor Qualifier: author Value: Mohammed, El Koutbi
+	Schema: dc Element: date Qualifier: issued Value: 2024
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1109/globecom52923.2024.10901217
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1109/globecom52923.2024.10901217
+	Schema: dc Element: identifier Qualifier: citation Value: Hassna, Ait-Ali; Fatima, Mourchid; Abdellatif, Kobbane; Mohammed, El Koutbi (2024). Federate learning for Solar Power Forecasting in smart cities. GLOBECOM 2024 - 2024 IEEE Global Communications Conference. p. 3721-3726. https://doi.org/10.1109/globecom52923.2024.10901217
+	Schema: dc Element: description Qualifier: abstract Value: The integration of solar energy into smart grids introduces challenges for accurate power prediction due to the variability of solar resources and the distributed nature of generation systems. Federated learning offers a promising solution for collaborative model training without centralized data collection. However, its application in solar power prediction faces unique challenges, including data heterogeneity across different geographical regions and communication constraints in edge devices. In this work, we propose a federated learning framework that incorporates data normalization techniques and adaptive model aggregation strategies to address these challenges. We evaluate our approach using real-world solar power datasets and demonstrate its effectiveness in improving prediction accuracy while ensuring data privacy and reducing communication overhead.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe MMLO
+	Schema: dc Element: subject Qualifier: none Value: federated learning
+	Schema: dc Element: subject Qualifier: none Value: photovoltaic power forecasting
+	Schema: dc Element: subject Qualifier: none Value: smart cities
+	Schema: dc Element: subject Qualifier: none Value: smart grid
+	Schema: dc Element: subject Qualifier: none Value: data heterogeneity
+	Schema: dc Element: subject Qualifier: none Value: data normalization
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: GLOBECOM 2024 - 2024 IEEE Global Communications Conference
+	Schema: dc Element: source Qualifier: none Value: GLOBECOM 2024 - 2024 IEEE Global Communications Conference
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Communications/item_0021/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+20 item_0021
+	Loading dublin core from /import/saf/LyRICA_Communications/item_0022/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Combination of Stylo-based Features and Frequency-based Features for Identifying the Author of Short Arabic Text
+	Schema: dc Element: contributor Qualifier: author Value: Al-Sarem, Mohammed
+	Schema: dc Element: contributor Qualifier: author Value: Cherif, Walid
+	Schema: dc Element: contributor Qualifier: author Value: Wahab, Ahmed Abdel
+	Schema: dc Element: contributor Qualifier: author Value: Emara, Abdel-Hamid
+	Schema: dc Element: contributor Qualifier: author Value: Kissi, Mohamed
+	Schema: dc Element: date Qualifier: issued Value: 2018
+	Schema: dc Element: type Qualifier: none Value: Communication
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1145/3289402.3289500
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1145/3289402.3289500
+	Schema: dc Element: identifier Qualifier: citation Value: Al-Sarem, Mohammed; Cherif, Walid; Wahab, Ahmed Abdel; Emara, Abdel-Hamid; Kissi, Mohamed (2018). Combination of Stylo-based Features and Frequency-based Features for Identifying the Author of Short Arabic Text. Proceedings of the 12th International Conference on Intelligent Systems: Theories and Applications. p. 1-6. https://doi.org/10.1145/3289402.3289500
+	Schema: dc Element: description Qualifier: abstract Value: Authorship verification (AV) is a binary classification task which aims at verifying whether a given text is written by a specific author. In terms of Arabic language, this task is poorly addressed especially with short texts. The current study examines the performance of authorship verifications in the context of short Arabic documents. The Bagging classifier is applied on two different datasets. First, a balanced dataset is examined with different features combinations. In terms of authorship features, two features types are used: stylo-based features (SF) and frequency-based features (FF). And secondly, the same experiment is conducted with an unbalanced dataset.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle
+	Schema: dc Element: subject Qualifier: none Value: authorship verification
+	Schema: dc Element: subject Qualifier: none Value: Arabic text
+	Schema: dc Element: subject Qualifier: none Value: short text
+	Schema: dc Element: subject Qualifier: none Value: frequency-based features
+	Schema: dc Element: subject Qualifier: none Value: feature combination
+	Schema: dc Element: subject Qualifier: none Value: bagging classifier
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Proceedings of the 12th International Conference on Intelligent Systems: Theories and Applications
+	Schema: dc Element: source Qualifier: none Value: Proceedings of the 12th International Conference on Intelligent Systems: Theories and Applications
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Communications/item_0022/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+21 item_0022
+Started: 2026-12-06T10:15:38.793637367Z
+Ended: 2026-12-06T10:15:47.596217778Z
+Elapsed time: 8 secs (8803 msecs)
+The script has completed
+time="2026-12-06T10:15:31Z" level=warning msg="Found orphan containers (esi-dspace-angular, esi-dspace, esi-dspacedb, esi-dspacesolr) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container esi-dspace-cli-run-751cae6715f7 Creating 
+ Container esi-dspace-cli-run-751cae6715f7 Created 

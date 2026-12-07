@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Augmented Reality and Virtual Reality in Education. Myth or Reality?</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Elmqaddem, Noureddine</dcvalue>
+  <dcvalue element="date" qualifier="issued">2019</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.3991/ijet.v14i03.9289</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.3991/ijet.v14i03.9289</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Elmqaddem, Noureddine (2019). Augmented Reality and Virtual Reality in Education. Myth or Reality?. International Journal of Emerging Technologies in Learning (iJET). Vol. 14(03), p. 234. https://doi.org/10.3991/ijet.v14i03.9289</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Augmented Reality and Virtual Reality are not new technologies. But several constraints prevented their actual adoption. Recent technological progresses added to the proliferation of affordable hardware and software have made AR and VR more viable and desirable in many domains, including educa-tion; they have been relaunched with new promises previously unimaginable. The nature of AR and VR promises new teaching and learning models that better meet the needs of the 21st century learner. We’re now on a path to re-invent education. This work consists of explaining the reasons behind the new rise of AR and VR and why their actual adoption in education will be a reality in a near fu-ture.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe ITS</dcvalue>
+  <dcvalue element="subject" qualifier="none">augmented reality</dcvalue>
+  <dcvalue element="subject" qualifier="none">virtual reality</dcvalue>
+  <dcvalue element="subject" qualifier="none">educational technology adoption</dcvalue>
+  <dcvalue element="subject" qualifier="none">immersive learning</dcvalue>
+  <dcvalue element="subject" qualifier="none">21st century learning</dcvalue>
+  <dcvalue element="subject" qualifier="none">teaching-learning model</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">International Journal of Emerging Technologies in Learning (iJET)</dcvalue>
+  <dcvalue element="source" qualifier="none">International Journal of Emerging Technologies in Learning (iJET)</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY (PDF autorisé)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Open-Source Digital Repositories and Preservation Systems for Digital Preservation: A Comparative Study</dcvalue>
+  <dcvalue element="contributor" qualifier="author">El-Kasri, Ouafae</dcvalue>
+  <dcvalue element="contributor" qualifier="author">El Idrissi, Bouchra</dcvalue>
+  <dcvalue element="date" qualifier="issued">2026</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1515/pdtc-2025-0074</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1515/pdtc-2025-0074</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">El-Kasri, Ouafae; El Idrissi, Bouchra (2026). Open-Source Digital Repositories and Preservation Systems for Digital Preservation: A Comparative Study. Preservation, Digital Technology &amp; Culture. Vol. 55(2), p. 79-89. https://doi.org/10.1515/pdtc-2025-0074</dcvalue>
+  <dcvalue element="description" qualifier="abstract">This study presents a comparative analysis of open-source digital repositories and preservation systems used in digital preservation workflows. As long-term digital preservation becomes increasingly essential due to rapid technological changes, this research examines five widely adopted systems and repositories: Archivematica, DSpace, RODA, LOCKSS, and Fedora Repository. The analysis focuses on their alignment with the Open Archival Information System (OAIS) reference model, specifically in terms of the functional model, informational model, mandatory responsibilities, and terminology. Additionally, the study evaluates their essential features, strengths, and weaknesses. The results demonstrate that none of the selected systems and repositories are fully aligned with the OAIS model. The findings also provide valuable guidance for identifying appropriate systems and repositories for effective long-term digital preservation.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe IRIS</dcvalue>
+  <dcvalue element="subject" qualifier="none">digital preservation</dcvalue>
+  <dcvalue element="subject" qualifier="none">open source software</dcvalue>
+  <dcvalue element="subject" qualifier="none">digital repositories</dcvalue>
+  <dcvalue element="subject" qualifier="none">Archivematica</dcvalue>
+  <dcvalue element="subject" qualifier="none">DSpace</dcvalue>
+  <dcvalue element="subject" qualifier="none">Roda</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Preservation, Digital Technology &amp; Culture</dcvalue>
+  <dcvalue element="source" qualifier="none">Preservation, Digital Technology &amp; Culture</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY (PDF autorisé)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Dynamic Sharding and Monte Carlo for Post-Quantum Blockchain Resilience</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Hajar, Dahhak</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Afifi, Nadia</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Hilal, Imane</dcvalue>
+  <dcvalue element="date" qualifier="issued">2025</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.3390/cryptography9020022</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.3390/cryptography9020022</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Hajar, Dahhak; Afifi, Nadia; Hilal, Imane (2025). Dynamic Sharding and Monte Carlo for Post-Quantum Blockchain Resilience. Cryptography. Vol. 9(2), p. 22. https://doi.org/10.3390/cryptography9020022</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-0082-5438</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Scalability and security restrictions are posing new challenges for blockchain networks, especially in the face of Distributed Denial-of-Service (DDoS) attacks and upcoming quantum threats. Previous research also found that post-quantum blockchains, despite their improved cryptographic algorithms, are still vulnerable to DDoS attacks, emphasizing the need for more resilient architectural solutions. This research studies the use of dynamic sharding, an innovative approach for post-quantum blockchains that allows for adaptive division of the network into shards based on workload and network conditions. Unlike static sharding, dynamic sharding optimizes resource allocation in real time, increasing transaction throughput and minimizing DDoS-induced disruptions. We provide a detailed study using Monte Carlo simulations to examine transaction success rates, resource consumption, and fault tolerance for both dynamic sharding-based and non-sharded post-quantum blockchains under simulated DDoS attack scenarios. The findings show that dynamic sharding leads to higher transaction success rates and more efficient resource use than non-sharded infrastructures, even in high-intensity attack scenarios. Furthermore, the combination of dynamic sharding and the Falcon post-quantum signature technique creates a layered strategy that combines cryptographic robustness, scalability, and resilience. This paper provides light on the potential of adaptive blockchain designs to address major scalability and security issues, opening the path for quantum-resilient systems.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">DDoS attacks</dcvalue>
+  <dcvalue element="subject" qualifier="none">post-quantum cryptography</dcvalue>
+  <dcvalue element="subject" qualifier="none">transaction throughput</dcvalue>
+  <dcvalue element="subject" qualifier="none">resource allocation</dcvalue>
+  <dcvalue element="subject" qualifier="none">fault tolerance</dcvalue>
+  <dcvalue element="subject" qualifier="none">blockchain scalability</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Cryptography</dcvalue>
+  <dcvalue element="source" qualifier="none">Cryptography</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY (PDF autorisé)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

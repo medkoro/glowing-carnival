@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Big Data - Open Data : Quelles valeurs ? Quels enjeux ?</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Yousfi, Siham</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Rhanoui, Maryem</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Mikram, Mounia</dcvalue>
+  <dcvalue element="date" qualifier="issued">2015</dcvalue>
+  <dcvalue element="type" qualifier="none">Chapitre d’ouvrage</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.3917/dbu.chron.2015.01.0265</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.3917/dbu.chron.2015.01.0265</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Yousfi, Siham; Rhanoui, Maryem; Mikram, Mounia (2015). Big Data - Open Data : Quelles valeurs ? Quels enjeux ?. Big Data - Open Data : Quelles valeurs ? Quels enjeux ?. p. 265-272. https://doi.org/10.3917/dbu.chron.2015.01.0265</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Recently, a large amount of records, especially in electronic form, is generated every day. The traditional systems managing these records are no more able to support the indexing of these huge and fast mass of data. New technologies summarized as ‘big data’ have emerged such as MapReduce that allows parallel data processing. In this context the objective of this paper is to propose an implementation of MapReduce programming model in order to optimize Big Electronic Records semantic indexing.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe MERIDIAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">big data</dcvalue>
+  <dcvalue element="subject" qualifier="none">open data</dcvalue>
+  <dcvalue element="subject" qualifier="none">MapReduce</dcvalue>
+  <dcvalue element="subject" qualifier="none">semantic indexing</dcvalue>
+  <dcvalue element="subject" qualifier="none">electronic records</dcvalue>
+  <dcvalue element="subject" qualifier="none">parallel data processing</dcvalue>
+  <dcvalue element="language" qualifier="iso">fr</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Big Data - Open Data : Quelles valeurs ? Quels enjeux ?</dcvalue>
+  <dcvalue element="source" qualifier="none">Big Data - Open Data : Quelles valeurs ? Quels enjeux ?</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">A Comparative Analysis of OSN and SIoT Trust Models for a trust model adapted to MOOCs platforms</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Elghomary, Khadija</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Bouzidi, Driss</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Daoudi, Najima</dcvalue>
+  <dcvalue element="date" qualifier="issued">2019</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1145/3320326.3320335</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1145/3320326.3320335</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Elghomary, Khadija; Bouzidi, Driss; Daoudi, Najima (2019). A Comparative Analysis of OSN and SIoT Trust Models for a trust model adapted to MOOCs platforms. Proceedings of the 2nd International Conference on Networking, Information Systems &amp; Security. p. 1-8. https://doi.org/10.1145/3320326.3320335</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-4668-3068</dcvalue>
+  <dcvalue element="description" qualifier="abstract">There is no doubt that the major concerns of MOOCs platforms are to enhance the quality of learners' interactions for a meaningful collaboration and effective engagement. In fact, in MOOCs learners are stimulated to be in touch with their Online Social Networks (OSN) and various smart devices to share opinions and resources in attention to achieve their goals learning. Whereas they have a partial knowledge of their environment which can expose them on many trust issues and make them avoid interactions among their peers. To reduce this problem, it's strongly recommended designing a trust model which allows them to assess a level of trust of each other for choosing the most trusted peer who has a commitment to cooperate and offering a certain service or competence. In this work we provide a comparative study of some relevant trust models belonging to two different ecosystems namely OSN and Social Internet of Thing (SIoT), in order to analyze their methods and techniques used on evaluating trust among entities. This study helps us achieve the following goals: i) better understanding these trust models and comprehending how to calculate trust among system nodes ii) identifying the mains components and ingredients required for an accurate and dynamic trust model. iii) Being able to define the set of parameters and criteria which have to be taken into account when developing the future trust model tailored to MOOCs platforms.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">trust model</dcvalue>
+  <dcvalue element="subject" qualifier="none">social networking sites</dcvalue>
+  <dcvalue element="subject" qualifier="none">social Internet of Things</dcvalue>
+  <dcvalue element="subject" qualifier="none">MOOCs</dcvalue>
+  <dcvalue element="subject" qualifier="none">learner collaboration</dcvalue>
+  <dcvalue element="subject" qualifier="none">smart devices</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Proceedings of the 2nd International Conference on Networking, Information Systems &amp; Security</dcvalue>
+  <dcvalue element="source" qualifier="none">Proceedings of the 2nd International Conference on Networking, Information Systems &amp; Security</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

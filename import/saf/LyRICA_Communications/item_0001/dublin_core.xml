@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Identifying Near-Duplicate Pairs in Exams: Similarity Detection Using Kshingling, Minhashing, and LSH</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Nabila, El Rhezzali</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Imane, Hilal</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Meriem, Hnida</dcvalue>
+  <dcvalue element="date" qualifier="issued">2023</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1109/sita60746.2023.10373698</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1109/sita60746.2023.10373698</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Nabila, El Rhezzali; Imane, Hilal; Meriem, Hnida (2023). Identifying Near-Duplicate Pairs in Exams: Similarity Detection Using Kshingling, Minhashing, and LSH. 2023 14th International Conference on Intelligent Systems: Theories and Applications (SITA). p. 1-6. https://doi.org/10.1109/sita60746.2023.10373698</dcvalue>
+  <dcvalue element="description" qualifier="abstract">In the field of data mining, identifying near-duplicate documents is a key challenge. This task, crucial for detecting cheating in online exams, can be approached using techniques from Natural Language Processing: Shingling and Minhashing. Furthermore, using the Locality Similarity Hashing (LSH) approach refines the process by focusing on high-probability document comparisons. This paper introduces a novel method that combines K-shingling, Minhashing, LSH, to uncover near-duplicate pairs in online exams. Experimental results highlight the success of this integrated approach in enhancing detection accuracy, ultimately strengthening the capability to address academic dishonesty.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">near-duplicate detection</dcvalue>
+  <dcvalue element="subject" qualifier="none">plagiarism detection</dcvalue>
+  <dcvalue element="subject" qualifier="none">locality-sensitive hashing</dcvalue>
+  <dcvalue element="subject" qualifier="none">document similarity</dcvalue>
+  <dcvalue element="subject" qualifier="none">academic dishonesty</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">2023 14th International Conference on Intelligent Systems: Theories and Applications (SITA)</dcvalue>
+  <dcvalue element="source" qualifier="none">2023 14th International Conference on Intelligent Systems: Theories and Applications (SITA)</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

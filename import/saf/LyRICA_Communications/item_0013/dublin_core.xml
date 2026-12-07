@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Analyzing BERT’s Performance Compared to Traditional Text Classification Models</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Sabiri, Bihi</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Khtira, Amal</dcvalue>
+  <dcvalue element="contributor" qualifier="author">El Asri, Bouchra</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Rhanoui, Maryem</dcvalue>
+  <dcvalue element="date" qualifier="issued">2023</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.5220/0011983100003467</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.5220/0011983100003467</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Sabiri, Bihi; Khtira, Amal; El Asri, Bouchra; Rhanoui, Maryem (2023). Analyzing BERT’s Performance Compared to Traditional Text Classification Models. Proceedings of the 25th International Conference on Enterprise Information Systems. p. 572-582. https://doi.org/10.5220/0011983100003467</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Text classification is a task in natural language processing (NLP) in which text data is classified into one or more predefined categories or labels. Various techniques, including machine learning algorithms like SVMs, decision trees, and neural networks, can be used to perform this task. Other approaches involve a new model Bidirectional Encoder Representations from Transformers (BERT) which caused controversy in the machine learning community by presenting state-of-the-art results on various NLP tasks. We conducted an experiment to compare the performance of different natural language processing (NLP) pipelines and analysis models (traditional and new) of classification on two datasets. This study could shed significant light on improving the accuracy during text classification. We found that using lemmatization and knowledge-based n-gram features with LinearSVC classifier and BERT resulted in the high accuracies of 98% and 97% respectively surpassing other classification models used in the same corpus. This means that BERT, TF-IDF vectorization and LinearSVC classification model used Text categorization scores to get the best performance, with an advantage in favor of BERT, allowing the improvement of accuracy by increasing the number of epochs.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe MERIDIAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">text classification</dcvalue>
+  <dcvalue element="subject" qualifier="none">BERT</dcvalue>
+  <dcvalue element="subject" qualifier="none">TF-IDF</dcvalue>
+  <dcvalue element="subject" qualifier="none">lemmatization</dcvalue>
+  <dcvalue element="subject" qualifier="none">model performance comparison</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Proceedings of the 25th International Conference on Enterprise Information Systems</dcvalue>
+  <dcvalue element="source" qualifier="none">Proceedings of the 25th International Conference on Enterprise Information Systems</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY-NC-ND (PDF autorisé, usage non commercial)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by-nc-nd/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

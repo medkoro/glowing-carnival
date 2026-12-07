@@ -1,0 +1,117 @@
+{
+  "root": {
+    "name": "ESI – École des Sciences de l’Information",
+    "uuid": "ff3f3ec4-d2a0-431f-9fc4-36cf9ba52d68",
+    "handle": "123456789/1"
+  },
+  "structures": {
+    "GDCC": {
+      "name": "Département Génie des données, des contenus et des connaissances (GDCC)",
+      "uuid": "4d8d112e-675d-4174-8749-85b267389322",
+      "handle": "123456789/2",
+      "collections": {
+        "Articles scientifiques": {
+          "uuid": "eeddef93-51e6-4744-96fa-98e2099f3a0b",
+          "handle": "123456789/3",
+          "name": "Articles scientifiques"
+        },
+        "Communications": {
+          "uuid": "cc15465d-cd5d-40b7-b0bb-a6c600f4afa0",
+          "handle": "123456789/4",
+          "name": "Communications"
+        },
+        "Ouvrages et chapitres": {
+          "uuid": "c6345030-26d6-45bf-be03-459e0c8a2d5e",
+          "handle": "123456789/5",
+          "name": "Ouvrages et chapitres"
+        },
+        "Thèses et mémoires": {
+          "uuid": "0772d2c9-4a06-41c9-b6a2-f7c17c8ce2eb",
+          "handle": "123456789/6",
+          "name": "Thèses et mémoires"
+        }
+      }
+    },
+    "GDVSRM": {
+      "name": "Département Génie documentaire, veille stratégique et records management (GDVSRM)",
+      "uuid": "3a810c3f-69fa-4445-8a04-cac4a9c35f2b",
+      "handle": "123456789/7",
+      "collections": {
+        "Articles scientifiques": {
+          "uuid": "53504cfa-dc76-4a6a-9099-e1475f2a2f5d",
+          "handle": "123456789/8",
+          "name": "Articles scientifiques"
+        },
+        "Communications": {
+          "uuid": "62db8022-dc31-4370-8978-e6eb3ff6b84a",
+          "handle": "123456789/9",
+          "name": "Communications"
+        },
+        "Ouvrages et chapitres": {
+          "uuid": "24271df8-584b-42e5-8226-adb9a9606d17",
+          "handle": "123456789/10",
+          "name": "Ouvrages et chapitres"
+        },
+        "Thèses et mémoires": {
+          "uuid": "d9d0fa2a-22ac-444e-b4f7-0c7fd0f62325",
+          "handle": "123456789/11",
+          "name": "Thèses et mémoires"
+        }
+      }
+    },
+    "LyRICA": {
+      "name": "Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle",
+      "uuid": "6f901d39-a365-4f0d-9021-49d0da22e59b",
+      "handle": "123456789/12",
+      "collections": {
+        "Articles scientifiques": {
+          "uuid": "3680ec6d-5344-41c3-991f-6bc5b38d455f",
+          "handle": "123456789/13",
+          "name": "Articles scientifiques"
+        },
+        "Communications": {
+          "uuid": "28ba4738-fa7d-476d-a7de-1edaa5d4b83b",
+          "handle": "123456789/14",
+          "name": "Communications"
+        },
+        "Ouvrages et chapitres": {
+          "uuid": "f161d62f-e040-41fa-914b-a15d14eebac0",
+          "handle": "123456789/15",
+          "name": "Ouvrages et chapitres"
+        },
+        "Thèses et mémoires": {
+          "uuid": "699a6c32-07d5-464d-9635-14d7f8f33011",
+          "handle": "123456789/16",
+          "name": "Thèses et mémoires"
+        }
+      }
+    },
+    "MIKS": {
+      "name": "Laboratoire MIKS – Médiation, Information, Knowledge, Society",
+      "uuid": "eebd0f03-8afb-42ec-aa40-f6941441913d",
+      "handle": "123456789/17",
+      "collections": {
+        "Articles scientifiques": {
+          "uuid": "cc09519d-ca14-464f-8b9a-5716f0618c2a",
+          "handle": "123456789/18",
+          "name": "Articles scientifiques"
+        },
+        "Communications": {
+          "uuid": "20a0d555-65bb-45a7-bcdd-328146e0e6c8",
+          "handle": "123456789/19",
+          "name": "Communications"
+        },
+        "Ouvrages et chapitres": {
+          "uuid": "1af77b9a-2069-4b5b-950d-d4225de9f116",
+          "handle": "123456789/20",
+          "name": "Ouvrages et chapitres"
+        },
+        "Thèses et mémoires": {
+          "uuid": "7ccd79a8-76a2-4893-9114-d8634f44c866",
+          "handle": "123456789/21",
+          "name": "Thèses et mémoires"
+        }
+      }
+    }
+  }
+}

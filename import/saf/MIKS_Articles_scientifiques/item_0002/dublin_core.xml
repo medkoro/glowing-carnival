@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">AI-driven knowledge sharing : a systematic literature review and future agenda</dcvalue>
+  <dcvalue element="contributor" qualifier="author">El Kaabi, Ahmed</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Abouliatim, Imane</dcvalue>
+  <dcvalue element="contributor" qualifier="author">El Maallam, Mina</dcvalue>
+  <dcvalue element="date" qualifier="issued">2026</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.31341/jios.50.2.5</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.31341/jios.50.2.5</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">El Kaabi, Ahmed; Abouliatim, Imane; El Maallam, Mina (2026). AI-driven knowledge sharing : a systematic literature review and future agenda. Journal of information and organizational sciences. Vol. 50(2), p. 349-369. https://doi.org/10.31341/jios.50.2.5</dcvalue>
+  <dcvalue element="description" qualifier="abstract">The quantity of publications devoted to Artificial Intelligence (AI) has increased significantly in recent decades, reflecting its growing incorporation within knowledge management systems. Although research has examined the value of AI technologies for solving specific problems, the precise mechanisms through which these technologies enhance and transform knowledge sharing (KS) remain underexplored. To address this gap, this study provides a systematic literature review of 35 peer-reviewed articles with the purpose of shedding new light on the connection between AI and KS. By performing a critical review of the literature, it proposes an Integrative AI-KS Framework that maps hypothesized pathways between technologies and organizational outcomes. The review synthesizes current theoretical frameworks, identifies potential outcomes and benefits, and investigates pervasive human implementation barriers. The integration of AI appears to have had three significant effects: (1) it has been associated with greater organizational effectiveness and innovation; (2) it has supported users' learning and adaptation through conversational interfaces that encourage engagement; and (3) it has enabled new knowledge-based competences, especially in the area of privacy-preserving collaboration. However, the analysis also reveals a critical Efficiency-Veracity Paradox, where the risks of algorithmic bias and hallucination offset the speed of sharing. The review contributes two concepts, the Efficiency-Veracity Paradox and a functional account of algorithmic agency, together with a future research agenda. These findings hold implications for managerial practice and provide an opportunity for theory expansion and new management strategies.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe IRIS</dcvalue>
+  <dcvalue element="subject" qualifier="none">artificial intelligence</dcvalue>
+  <dcvalue element="subject" qualifier="none">knowledge sharing</dcvalue>
+  <dcvalue element="subject" qualifier="none">knowledge management systems</dcvalue>
+  <dcvalue element="subject" qualifier="none">organizational effectiveness</dcvalue>
+  <dcvalue element="subject" qualifier="none">innovation</dcvalue>
+  <dcvalue element="subject" qualifier="none">conversational interfaces</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Journal of information and organizational sciences</dcvalue>
+  <dcvalue element="source" qualifier="none">Journal of information and organizational sciences</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY-NC-ND (PDF autorisé, usage non commercial)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by-nc-nd/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

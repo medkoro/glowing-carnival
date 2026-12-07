@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">RDF/OWL storage and management in relational database management systems: A comparative study</dcvalue>
+  <dcvalue element="contributor" qualifier="author">El Idrissi, Bouchra</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Baïna, Salah</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Mamouny, Anass</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Elmaallam, Mina</dcvalue>
+  <dcvalue element="date" qualifier="issued">2022</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1016/j.jksuci.2021.08.018</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1016/j.jksuci.2021.08.018</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">El Idrissi, Bouchra; Baïna, Salah; Mamouny, Anass; Elmaallam, Mina (2022). RDF/OWL storage and management in relational database management systems: A comparative study. Journal of King Saud University - Computer and Information Sciences. Vol. 34(9), p. 7604-7620. https://doi.org/10.1016/j.jksuci.2021.08.018</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0009-0001-2880-2828</dcvalue>
+  <dcvalue element="description" qualifier="abstract">This paper details RDF/OWL storage and management in two popular Relational Database Management Systems (RDBMSs): Oracle and Virtuoso. Popularity, sustainability, and conformance with the SPARQL language are the main reasons for choosing these systems. This work combines empirical and analytical studies guided by a comparative framework developed and motivated in the paper. Several dimensions are considered, including RDF data type preservation, SPARQL query and update processing, reasoning capabilities, custom inferences, blank node management, and other functional and non-functional features. Furthermore, a review of the performance assessments reported in the literature has been conducted. This study’s results identify the advantages and shortcomings of these RDBMSs for storing and managing RDF/OWL. They can help improve these systems or serve as a guide in choosing an appropriate system to use in a project context. Opportunities for further research efforts are also suggested.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe IRIS</dcvalue>
+  <dcvalue element="subject" qualifier="none">RDF storage</dcvalue>
+  <dcvalue element="subject" qualifier="none">owls</dcvalue>
+  <dcvalue element="subject" qualifier="none">relational database management systems</dcvalue>
+  <dcvalue element="subject" qualifier="none">oracles</dcvalue>
+  <dcvalue element="subject" qualifier="none">Virtuoso</dcvalue>
+  <dcvalue element="subject" qualifier="none">SPARQL query processing</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Journal of King Saud University - Computer and Information Sciences</dcvalue>
+  <dcvalue element="source" qualifier="none">Journal of King Saud University - Computer and Information Sciences</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY-NC-ND (PDF autorisé, usage non commercial)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by-nc-nd/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

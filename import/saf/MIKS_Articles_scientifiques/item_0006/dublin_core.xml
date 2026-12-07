@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Knowledge Management and Reuse in Virtual Learning Communities</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Sekkal, Houda</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Amrous, Naila</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Bennani, Samir</dcvalue>
+  <dcvalue element="date" qualifier="issued">2019</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.3991/ijet.v14i16.10588</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.3991/ijet.v14i16.10588</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Sekkal, Houda; Amrous, Naila; Bennani, Samir (2019). Knowledge Management and Reuse in Virtual Learning Communities. International Journal of Emerging Technologies in Learning (iJET). Vol. 14(16), p. 23. https://doi.org/10.3991/ijet.v14i16.10588</dcvalue>
+  <dcvalue element="description" qualifier="abstract">One of the main sources of knowledge in the web is the social networks and especially online communitie because they contain human experiences which are considered as a rich source of information. This knowledge is in the most cases unstructured and is in the form of discussions organized generally by topics. The aim of this paper is to propose a process of knowledge extraction and Management in Online or Virtual Communities. With the widespread of communities in social media due to the services provided by those technologies, many of those communities are in the form of Learning communities created by expert to share knowledge about a topic of their interest. The knowledge shared by members in the online communities is unfortunately not structured and not capitalized. Many members try to access and learn from the shared knowledge in the community but cannot benefit from it due to its unstructured form. If that knowledge could be represented and stored in order to be reused, it would facilitate the knowledge acquisition by members. For this purpose, the present paper try to analyze the studies that treat the question of extracting and managing knowledge in Online Learning Communities based on several criteria exposed all along this paper. Then we propose a framework for managing knowledge in Virtual Learning communities inspired from the different previous frameworks presented in the analyzed studies, and try to propose and approach to overpass the different challenges present in the actual knowledge Management processes of Virtual Communities.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire MIKS – Médiation, Information, Knowledge, Society — Équipe CIAS</dcvalue>
+  <dcvalue element="subject" qualifier="none">knowledge management</dcvalue>
+  <dcvalue element="subject" qualifier="none">knowledge reuse</dcvalue>
+  <dcvalue element="subject" qualifier="none">online learning communities</dcvalue>
+  <dcvalue element="subject" qualifier="none">online communities</dcvalue>
+  <dcvalue element="subject" qualifier="none">knowledge extraction</dcvalue>
+  <dcvalue element="subject" qualifier="none">unstructured knowledge</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">International Journal of Emerging Technologies in Learning (iJET)</dcvalue>
+  <dcvalue element="source" qualifier="none">International Journal of Emerging Technologies in Learning (iJET)</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY (PDF autorisé)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

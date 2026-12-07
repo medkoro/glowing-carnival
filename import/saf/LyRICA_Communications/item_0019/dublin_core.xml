@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">MEGA-Score: Meta-learning for Essay Scoring with Generalization across Assessment Prompts</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Ikiss, Soumia</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Daoudi, Najima</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Bellafkih, Mostafa</dcvalue>
+  <dcvalue element="date" qualifier="issued">2025</dcvalue>
+  <dcvalue element="type" qualifier="none">Communication</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1109/sita67914.2025.11273193</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1109/sita67914.2025.11273193</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Ikiss, Soumia; Daoudi, Najima; Bellafkih, Mostafa (2025). MEGA-Score: Meta-learning for Essay Scoring with Generalization across Assessment Prompts. 2025 International Conference on Intelligent Systems: Theories and Applications (SITA). p. 1-7. https://doi.org/10.1109/sita67914.2025.11273193</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-4668-3068</dcvalue>
+  <dcvalue element="description" qualifier="abstract">Automated Essay Scoring systems have achieved high accuracy when trained and evaluated on essays written in response to the same prompt. However, their performance often degrades when deployed on unseen prompts due to domain shift in topics, writing styles, and vocabulary. The MEGA-Score was the solution that we attempted to offer in this research in order to address the problem of prompt-aware robotic essay grading. Meta-learning is utilized by this essay scoring framework, which is not specific to any particular prompt to improve generalization over a wide range of prompts. Additionally, we simulate domain shift during training by separating source prompts into meta-train and meta-test tasks. This is done in order to implement a training protocol that involves leaving one prompt out. A transformer-based encoder (RoBERTa) captures deep semantic features, while meta-learning encourages the model to learn prompt-invariant representations. Experiments on the ASAP dataset show that our technique greatly outperforms multiple strong baselines, reaching the highest average QWK across prompts while not using any data from the target prompt during training.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle</dcvalue>
+  <dcvalue element="subject" qualifier="none">automated essay scoring</dcvalue>
+  <dcvalue element="subject" qualifier="none">meta-learning</dcvalue>
+  <dcvalue element="subject" qualifier="none">domain shift</dcvalue>
+  <dcvalue element="subject" qualifier="none">RoBERTa</dcvalue>
+  <dcvalue element="subject" qualifier="none">ASAP dataset</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">2025 International Conference on Intelligent Systems: Theories and Applications (SITA)</dcvalue>
+  <dcvalue element="source" qualifier="none">2025 International Conference on Intelligent Systems: Theories and Applications (SITA)</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

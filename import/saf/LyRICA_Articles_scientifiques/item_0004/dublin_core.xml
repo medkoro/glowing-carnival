@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Toward an efficient extractive Arabic text summarisation system based on Arabic large language models</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Bourahouat, Ghizlane</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Abourezq, Manar</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Daoudi, Najima</dcvalue>
+  <dcvalue element="date" qualifier="issued">2024</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.1007/s41060-024-00618-6</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.1007/s41060-024-00618-6</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Bourahouat, Ghizlane; Abourezq, Manar; Daoudi, Najima (2024). Toward an efficient extractive Arabic text summarisation system based on Arabic large language models. International Journal of Data Science and Analytics. Vol. 20(3), p. 2445-2457. https://doi.org/10.1007/s41060-024-00618-6</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-4668-3068</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">TextRank</dcvalue>
+  <dcvalue element="subject" qualifier="none">KeyBERT</dcvalue>
+  <dcvalue element="subject" qualifier="none">ROUGE evaluation</dcvalue>
+  <dcvalue element="subject" qualifier="none">human evaluation of summaries</dcvalue>
+  <dcvalue element="subject" qualifier="none">model comparison</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">International Journal of Data Science and Analytics</dcvalue>
+  <dcvalue element="source" qualifier="none">International Journal of Data Science and Analytics</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès restreint – métadonnées seules (politique éditeur)</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

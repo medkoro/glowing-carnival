@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">An Integrated AI Specification to Improve Distance Learning</dcvalue>
+  <dcvalue element="contributor" qualifier="author">El Azhari, Khadija</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Hilal, Imane</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Daoudi, Najima</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Ajhoun, Rachida</dcvalue>
+  <dcvalue element="date" qualifier="issued">2025</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.3991/ijep.v15i1.51881</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.3991/ijep.v15i1.51881</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">El Azhari, Khadija; Hilal, Imane; Daoudi, Najima; Ajhoun, Rachida (2025). An Integrated AI Specification to Improve Distance Learning. International Journal of Engineering Pedagogy (iJEP). Vol. 15(1), p. 41-55. https://doi.org/10.3991/ijep.v15i1.51881</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-0082-5438</dcvalue>
+  <dcvalue element="identifier" qualifier="orcid">0000-0002-4668-3068</dcvalue>
+  <dcvalue element="description" qualifier="abstract">The distance learning domain has undergone an increasing interest in recent artificial intelligence (AI) technological innovations, aiming to improve the quality of learning while saving time, energy, and cost. Nevertheless, despite using these technologies, during the COVID-19 pandemic, distance learning actors, including tutors, content producers, and learners, encountered difficulties in learning through online sessions and virtual classrooms. They suffer from issues related to the availability of tutors and teachers, reliability of knowledge, restricted learner behavior, limited human interaction, and learners’ dropout. To address these challenges, this paper proposes the “PIKU” specification, focusing on four main requirements, particularly, 1) pedagogy, 2) inclusivity, 3) knowledge management, and 4) user-centricity. This specification aims to support learners, promote interaction, and foster collaboration while enhancing learners’ engagement. We propose providing reliable knowledge while ensuring equitable learning and prioritizing learners’ preferences, improving the overall learning experience. Furthermore, we illustrate the feasibility of the “PIKU” specification by proposing an educational system capable of automatically supporting learners. This system not only meets the “PIKU” requirements but also demonstrates its ability to promote an engaging and rich learning experience.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">distance education</dcvalue>
+  <dcvalue element="subject" qualifier="none">online learning</dcvalue>
+  <dcvalue element="subject" qualifier="none">artificial intelligence in education</dcvalue>
+  <dcvalue element="subject" qualifier="none">pedagogy</dcvalue>
+  <dcvalue element="subject" qualifier="none">inclusivity</dcvalue>
+  <dcvalue element="subject" qualifier="none">knowledge management</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">International Journal of Engineering Pedagogy (iJEP)</dcvalue>
+  <dcvalue element="source" qualifier="none">International Journal of Engineering Pedagogy (iJEP)</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY (PDF autorisé)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>

@@ -1,0 +1,613 @@
+The script has started
+Destination collections:
+Owning Collection: Articles scientifiques
+	Loading dublin core from /import/saf/LyRICA_Articles_scientifiques/item_0001/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Identifying learners’ topical interests from social media content to enrich their course preferences in MOOCs using topic modeling and NLP techniques
+	Schema: dc Element: contributor Qualifier: author Value: Zankadi, Hajar
+	Schema: dc Element: contributor Qualifier: author Value: Idrissi, Abdellah
+	Schema: dc Element: contributor Qualifier: author Value: Daoudi, Najima
+	Schema: dc Element: contributor Qualifier: author Value: Hilal, Imane
+	Schema: dc Element: date Qualifier: issued Value: 2022
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1007/s10639-022-11373-1
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1007/s10639-022-11373-1
+	Schema: dc Element: identifier Qualifier: citation Value: Zankadi, Hajar; Idrissi, Abdellah; Daoudi, Najima; Hilal, Imane (2022). Identifying learners’ topical interests from social media content to enrich their course preferences in MOOCs using topic modeling and NLP techniques. Education and Information Technologies. Vol. 28(5), p. 5567-5584. https://doi.org/10.1007/s10639-022-11373-1
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-0082-5438
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-4668-3068
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: student learning interest
+	Schema: dc Element: subject Qualifier: none Value: MOOCs
+	Schema: dc Element: subject Qualifier: none Value: course preferences
+	Schema: dc Element: subject Qualifier: none Value: social media content
+	Schema: dc Element: subject Qualifier: none Value: user-generated content
+	Schema: dc Element: subject Qualifier: none Value: topic modeling
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Education and Information Technologies
+	Schema: dc Element: source Qualifier: none Value: Education and Information Technologies
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – texte intégral disponible
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Articles_scientifiques/item_0001/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+0 item_0001
+	Loading dublin core from /import/saf/LyRICA_Articles_scientifiques/item_0002/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Implementation of a Machine Learning-Based MOOC Recommender System Using Learner Motivation Prediction
+	Schema: dc Element: contributor Qualifier: author Value: Assami, Sara
+	Schema: dc Element: contributor Qualifier: author Value: Daoudi, Najima
+	Schema: dc Element: contributor Qualifier: author Value: Ajhoun, Rachida
+	Schema: dc Element: date Qualifier: issued Value: 2022
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.3991/ijep.v12i5.30523
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.3991/ijep.v12i5.30523
+	Schema: dc Element: identifier Qualifier: citation Value: Assami, Sara; Daoudi, Najima; Ajhoun, Rachida (2022). Implementation of a Machine Learning-Based MOOC Recommender System Using Learner Motivation Prediction. International Journal of Engineering Pedagogy (iJEP). Vol. 12(5), p. 68-85. https://doi.org/10.3991/ijep.v12i5.30523
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-4668-3068
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0003-3796-1123
+	Schema: dc Element: description Qualifier: abstract Value: The phenomenon of high dropout rates has been the concern of MOOC providers and educators since the emergence of this disruptive technology in online learning. This led to the focus on learner motivation studies from different aspects: demotivation signs detection, learning path personalization, course recommendation, etc. Our paper aims to predict learner motivation for MOOCs to select the right MOOC for the right learner. So, we predict the motivation in an educational data mining approach by extracting and preprocessing learners' navigation traces on a MOOC platform and building a machine learning model that predicts accurately a given learner motivation for a MOOC. The comparison of the performance of four supervised learning algorithms resulted in the selection of the random forest classifier as a modeling technique for motivation prediction. Afterward, the Machine Learning-based recommendation function was tested for learners of the MOOC platform dataset to recommend the Top-10 MOOCs suitable for the target learner. Finally, further research on learner characteristics considered in recommender systems could enlarge the recommendation scope of MOOCs and maintain learner motivation.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: MOOCs
+	Schema: dc Element: subject Qualifier: none Value: course recommendation
+	Schema: dc Element: subject Qualifier: none Value: dropout
+	Schema: dc Element: subject Qualifier: none Value: educational data mining
+	Schema: dc Element: subject Qualifier: none Value: random forest
+	Schema: dc Element: subject Qualifier: none Value: recommender systems
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: International Journal of Engineering Pedagogy (iJEP)
+	Schema: dc Element: source Qualifier: none Value: International Journal of Engineering Pedagogy (iJEP)
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Articles_scientifiques/item_0002/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+1 item_0002
+	Loading dublin core from /import/saf/LyRICA_Articles_scientifiques/item_0003/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Systematic Literature Review on Open Educational Resources Recommender Systems
+	Schema: dc Element: contributor Qualifier: author Value: Sandoussi, Rima
+	Schema: dc Element: contributor Qualifier: author Value: Hnida, Meriem
+	Schema: dc Element: contributor Qualifier: author Value: Daoudi, Najima
+	Schema: dc Element: contributor Qualifier: author Value: Ajhoun, Rachida
+	Schema: dc Element: date Qualifier: issued Value: 2022
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.3991/ijim.v16i18.32197
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.3991/ijim.v16i18.32197
+	Schema: dc Element: identifier Qualifier: citation Value: Sandoussi, Rima; Hnida, Meriem; Daoudi, Najima; Ajhoun, Rachida (2022). Systematic Literature Review on Open Educational Resources Recommender Systems. International Journal of Interactive Mobile Technologies (iJIM). Vol. 16(18), p. 44-77. https://doi.org/10.3991/ijim.v16i18.32197
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-4668-3068
+	Schema: dc Element: description Qualifier: abstract Value: background: In recent years, recommender systems (RS) have grown in popularity among learning and education stakeholders, while open educational resources (OER) have begun to be deployed to improve the education field. The selection of OERs should not be haphazard; rather, it should be based on the learning objectives and (RS) commonly utilized to overcome the abundance of OER. Objective: The aim of this paper is to examine the current advances in OER recommenders and the different commonly used recommendation approaches and technical features, to position our future research alongside the existing. Method: A systematic literature review with a deductive approach using the grounded theory technique, combining quantitative and qualitative analysis by adopting open coding (inductive and deductive) for content analysis. Databases: we employed Google Scholar as a search engine to crawl data. Results: The findings are presented according to the (Bernard, H. Russell .2000) process. We present the results of the analysis using quotes from interviews that illuminate the theory (exemplars). Conclusion: The review reveals an emerging interest in the area; nevertheless, hybrid interactive systems; chatbot-based, dedicated to course creators are lacking. Further and future research is needed
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: open educational resources
+	Schema: dc Element: subject Qualifier: none Value: recommender systems
+	Schema: dc Element: subject Qualifier: none Value: hybrid recommendation system
+	Schema: dc Element: subject Qualifier: none Value: learning objectives
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: International Journal of Interactive Mobile Technologies (iJIM)
+	Schema: dc Element: source Qualifier: none Value: International Journal of Interactive Mobile Technologies (iJIM)
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Articles_scientifiques/item_0003/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+2 item_0003
+	Loading dublin core from /import/saf/LyRICA_Articles_scientifiques/item_0004/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Toward an efficient extractive Arabic text summarisation system based on Arabic large language models
+	Schema: dc Element: contributor Qualifier: author Value: Bourahouat, Ghizlane
+	Schema: dc Element: contributor Qualifier: author Value: Abourezq, Manar
+	Schema: dc Element: contributor Qualifier: author Value: Daoudi, Najima
+	Schema: dc Element: date Qualifier: issued Value: 2024
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1007/s41060-024-00618-6
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1007/s41060-024-00618-6
+	Schema: dc Element: identifier Qualifier: citation Value: Bourahouat, Ghizlane; Abourezq, Manar; Daoudi, Najima (2024). Toward an efficient extractive Arabic text summarisation system based on Arabic large language models. International Journal of Data Science and Analytics. Vol. 20(3), p. 2445-2457. https://doi.org/10.1007/s41060-024-00618-6
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-4668-3068
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: TextRank
+	Schema: dc Element: subject Qualifier: none Value: KeyBERT
+	Schema: dc Element: subject Qualifier: none Value: ROUGE evaluation
+	Schema: dc Element: subject Qualifier: none Value: human evaluation of summaries
+	Schema: dc Element: subject Qualifier: none Value: model comparison
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: International Journal of Data Science and Analytics
+	Schema: dc Element: source Qualifier: none Value: International Journal of Data Science and Analytics
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Articles_scientifiques/item_0004/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+3 item_0004
+	Loading dublin core from /import/saf/LyRICA_Articles_scientifiques/item_0005/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Optimizing Cheating Detection in Online Exams with K-Shingling, MinHashing, and LSH: A Comparative Analysis with TF-IDF and BoW
+	Schema: dc Element: contributor Qualifier: author Value: El Rhezzali, Nabila
+	Schema: dc Element: contributor Qualifier: author Value: Hilal, Imane
+	Schema: dc Element: contributor Qualifier: author Value: Hnida, Meriem
+	Schema: dc Element: date Qualifier: issued Value: 2025
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.3991/ijep.v15i4.54419
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.3991/ijep.v15i4.54419
+	Schema: dc Element: identifier Qualifier: citation Value: El Rhezzali, Nabila; Hilal, Imane; Hnida, Meriem (2025). Optimizing Cheating Detection in Online Exams with K-Shingling, MinHashing, and LSH: A Comparative Analysis with TF-IDF and BoW. International Journal of Engineering Pedagogy (iJEP). Vol. 15(4), p. 40-56. https://doi.org/10.3991/ijep.v15i4.54419
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-0082-5438
+	Schema: dc Element: description Qualifier: abstract Value: Detecting cheating in online exams is a major challenge, not least to guarantee the originality and independence of answers. This paper presents a comparative analysis of three feature extraction methods for cheating detection based on similarity detection: Term frequencyinverse document frequency (TF-IDF), Bag of Words (BoW), and a new approach combining K-Shingling, MinHashing, and Locality Sensitive Hashing (LSH). We evaluate these methods in terms of their ability to accurately and efficiently identify similarities between student responses. Experimental results show that the K-Shingling, MinHashing, and LSH pipelines consistently outperform or match traditional approaches. Logistic regression and random forest classifiers with MinHashing + LSH achieve perfect scores of 1.00 in terms of precision, recall, F1 score, and accuracy, demonstrating the robustness and effectiveness of the method. In comparison, TF-IDF and BoW show mixed performance between classifiers, with notable limitations in terms of scalability and sensitivity to text variations. This study highlights the scalability and computational efficiency of the K-shingling, MinHashing, and LSH approaches, making them particularly suitable for large-scale online examination environments. By offering a detailed performance comparison, we demonstrate that K-shingling, MinHashing, and LSH provide a more reliable and efficient solution for detecting cheating in online exams, paving the way for greater academic integrity in digital education.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: cheating detection
+	Schema: dc Element: subject Qualifier: none Value: online examinations
+	Schema: dc Element: subject Qualifier: none Value: locality-sensitive hashing
+	Schema: dc Element: subject Qualifier: none Value: TF-IDF
+	Schema: dc Element: subject Qualifier: none Value: bag-of-words
+	Schema: dc Element: subject Qualifier: none Value: similarity check
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: International Journal of Engineering Pedagogy (iJEP)
+	Schema: dc Element: source Qualifier: none Value: International Journal of Engineering Pedagogy (iJEP)
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Articles_scientifiques/item_0005/contents
+	Bitstream: article.pdf
+Processing handle file: handle
+It appears there is no handle file -- generating one
+4 item_0005
+	Loading dublin core from /import/saf/LyRICA_Articles_scientifiques/item_0006/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: MOERID: enhancing open educational resource discoverability through an artificial intelligence-powered chatbot recommender system
+	Schema: dc Element: contributor Qualifier: author Value: Rima, Sandoussi
+	Schema: dc Element: contributor Qualifier: author Value: Meriem, Hnida
+	Schema: dc Element: contributor Qualifier: author Value: Najima, Daoudi
+	Schema: dc Element: contributor Qualifier: author Value: Rachida, Ajhoun
+	Schema: dc Element: date Qualifier: issued Value: 2025
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.11591/ijece.v15i3.pp3107-3117
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.11591/ijece.v15i3.pp3107-3117
+	Schema: dc Element: identifier Qualifier: citation Value: Rima, Sandoussi; Meriem, Hnida; Najima, Daoudi; Rachida, Ajhoun (2025). MOERID: enhancing open educational resource discoverability through an artificial intelligence-powered chatbot recommender system. International Journal of Electrical and Computer Engineering (IJECE). Vol. 15(3), p. 3107. https://doi.org/10.11591/ijece.v15i3.pp3107-3117
+	Schema: dc Element: description Qualifier: abstract Value: Open educational resources (OER) are valuable assets in learning and teaching. They ensure cost-effectiveness and customizability, and contribute to global collaboration in the education realm. Hence, education stakeholders face a critical challenge in locating suitable OERs that meet their needs and pedagogical objectives. To cater to this issue, researchers propose diverse digital solutions, one being recommender systems (RS). While a wide array of the suggested tools focused on learners only, this study introduces MOERID, an AI-powered OER Recommender Chatbot aimed at the teaching community. It aspires to facilitate resource discoverability, allowing instructors to save time and energy to concentrate on other pedagogical duties. MOERID engages NLP and recommendation filtering techniques to locate and deliver relevant OERs to instructors. The study describes the implementation of MOERID, highlights its efficacy and provides actionable recommendations for future research by outlining the research gaps.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: open educational resources
+	Schema: dc Element: subject Qualifier: none Value: recommender systems
+	Schema: dc Element: subject Qualifier: none Value: chatbots
+	Schema: dc Element: subject Qualifier: none Value: artificial intelligence
+	Schema: dc Element: subject Qualifier: none Value: instructor support
+	Schema: dc Element: subject Qualifier: none Value: resource recommendation
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: International Journal of Electrical and Computer Engineering (IJECE)
+	Schema: dc Element: source Qualifier: none Value: International Journal of Electrical and Computer Engineering (IJECE)
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY-SA (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by-sa/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Articles_scientifiques/item_0006/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+5 item_0006
+	Loading dublin core from /import/saf/LyRICA_Articles_scientifiques/item_0007/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: An Integrated AI Specification to Improve Distance Learning
+	Schema: dc Element: contributor Qualifier: author Value: El Azhari, Khadija
+	Schema: dc Element: contributor Qualifier: author Value: Hilal, Imane
+	Schema: dc Element: contributor Qualifier: author Value: Daoudi, Najima
+	Schema: dc Element: contributor Qualifier: author Value: Ajhoun, Rachida
+	Schema: dc Element: date Qualifier: issued Value: 2025
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.3991/ijep.v15i1.51881
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.3991/ijep.v15i1.51881
+	Schema: dc Element: identifier Qualifier: citation Value: El Azhari, Khadija; Hilal, Imane; Daoudi, Najima; Ajhoun, Rachida (2025). An Integrated AI Specification to Improve Distance Learning. International Journal of Engineering Pedagogy (iJEP). Vol. 15(1), p. 41-55. https://doi.org/10.3991/ijep.v15i1.51881
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-0082-5438
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-4668-3068
+	Schema: dc Element: description Qualifier: abstract Value: The distance learning domain has undergone an increasing interest in recent artificial intelligence (AI) technological innovations, aiming to improve the quality of learning while saving time, energy, and cost. Nevertheless, despite using these technologies, during the COVID-19 pandemic, distance learning actors, including tutors, content producers, and learners, encountered difficulties in learning through online sessions and virtual classrooms. They suffer from issues related to the availability of tutors and teachers, reliability of knowledge, restricted learner behavior, limited human interaction, and learners’ dropout. To address these challenges, this paper proposes the “PIKU” specification, focusing on four main requirements, particularly, 1) pedagogy, 2) inclusivity, 3) knowledge management, and 4) user-centricity. This specification aims to support learners, promote interaction, and foster collaboration while enhancing learners’ engagement. We propose providing reliable knowledge while ensuring equitable learning and prioritizing learners’ preferences, improving the overall learning experience. Furthermore, we illustrate the feasibility of the “PIKU” specification by proposing an educational system capable of automatically supporting learners. This system not only meets the “PIKU” requirements but also demonstrates its ability to promote an engaging and rich learning experience.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: distance education
+	Schema: dc Element: subject Qualifier: none Value: online learning
+	Schema: dc Element: subject Qualifier: none Value: artificial intelligence in education
+	Schema: dc Element: subject Qualifier: none Value: pedagogy
+	Schema: dc Element: subject Qualifier: none Value: inclusivity
+	Schema: dc Element: subject Qualifier: none Value: knowledge management
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: International Journal of Engineering Pedagogy (iJEP)
+	Schema: dc Element: source Qualifier: none Value: International Journal of Engineering Pedagogy (iJEP)
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Articles_scientifiques/item_0007/contents
+	Bitstream: article.pdf
+Processing handle file: handle
+It appears there is no handle file -- generating one
+6 item_0007
+	Loading dublin core from /import/saf/LyRICA_Articles_scientifiques/item_0008/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Security Analysis of Classical and Post-Quantum Blockchains
+	Schema: dc Element: contributor Qualifier: author Value: Dahhak, Hajar
+	Schema: dc Element: contributor Qualifier: author Value: Afifi, Nadia
+	Schema: dc Element: contributor Qualifier: author Value: Hilal, Imane
+	Schema: dc Element: date Qualifier: issued Value: 2024
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1080/08874417.2024.2433263
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1080/08874417.2024.2433263
+	Schema: dc Element: identifier Qualifier: citation Value: Dahhak, Hajar; Afifi, Nadia; Hilal, Imane (2024). Security Analysis of Classical and Post-Quantum Blockchains. Journal of Computer Information Systems. p. 1-14. https://doi.org/10.1080/08874417.2024.2433263
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-0082-5438
+	Schema: dc Element: description Qualifier: abstract Value: In recent years, the emergence of quantum computing has created substantial problems to the security of cryptographic methods often utilized in blockchain technology. As quantum computers become more powerful, the possibility of them breaking classical cryptography algorithms such as ECDSA grows, forcing researchers to look for quantum-resistant alternatives. Post-quantum cryptographic algorithms, such as Falcon, have emerged as possible alternatives for long-term blockchain security. This study examines the performance and security of classical (ECDSA) and post-quantum (Falcon) blockchains under a variety of attack scenarios, including DDoS, replay, and Sybil attacks. Our research will evaluate the computational and resource needs of several cryptographic approaches, as well as examine how these infrastructures respond under various attack situations and emphasize the trade-offs between higher security and resource consumption. Our results show that, while post-quantum blockchains are more resistant to quantum computing threats, they need much more CPU and memory than their classical equivalents. This increased resource requirement affects scalability and efficiency, especially in high-load scenarios. Despite their resistance to quantum attacks, post-quantum blockchains are still vulnerable to traditional attack vectors, as demonstrated by the significant computing cost seen throughout our testing. These research results underscore the need of balanced blockchain systems that successfully handle the trade-offs between security and performance.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: ECDSA
+	Schema: dc Element: subject Qualifier: none Value: quantum computing threats
+	Schema: dc Element: subject Qualifier: none Value: DDoS attacks
+	Schema: dc Element: subject Qualifier: none Value: replay attacks
+	Schema: dc Element: subject Qualifier: none Value: Sybil attack
+	Schema: dc Element: subject Qualifier: none Value: blockchain security
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Journal of Computer Information Systems
+	Schema: dc Element: source Qualifier: none Value: Journal of Computer Information Systems
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Articles_scientifiques/item_0008/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+7 item_0008
+	Loading dublin core from /import/saf/LyRICA_Articles_scientifiques/item_0009/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Dynamic Sharding and Monte Carlo for Post-Quantum Blockchain Resilience
+	Schema: dc Element: contributor Qualifier: author Value: Hajar, Dahhak
+	Schema: dc Element: contributor Qualifier: author Value: Afifi, Nadia
+	Schema: dc Element: contributor Qualifier: author Value: Hilal, Imane
+	Schema: dc Element: date Qualifier: issued Value: 2025
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.3390/cryptography9020022
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.3390/cryptography9020022
+	Schema: dc Element: identifier Qualifier: citation Value: Hajar, Dahhak; Afifi, Nadia; Hilal, Imane (2025). Dynamic Sharding and Monte Carlo for Post-Quantum Blockchain Resilience. Cryptography. Vol. 9(2), p. 22. https://doi.org/10.3390/cryptography9020022
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-0082-5438
+	Schema: dc Element: description Qualifier: abstract Value: Scalability and security restrictions are posing new challenges for blockchain networks, especially in the face of Distributed Denial-of-Service (DDoS) attacks and upcoming quantum threats. Previous research also found that post-quantum blockchains, despite their improved cryptographic algorithms, are still vulnerable to DDoS attacks, emphasizing the need for more resilient architectural solutions. This research studies the use of dynamic sharding, an innovative approach for post-quantum blockchains that allows for adaptive division of the network into shards based on workload and network conditions. Unlike static sharding, dynamic sharding optimizes resource allocation in real time, increasing transaction throughput and minimizing DDoS-induced disruptions. We provide a detailed study using Monte Carlo simulations to examine transaction success rates, resource consumption, and fault tolerance for both dynamic sharding-based and non-sharded post-quantum blockchains under simulated DDoS attack scenarios. The findings show that dynamic sharding leads to higher transaction success rates and more efficient resource use than non-sharded infrastructures, even in high-intensity attack scenarios. Furthermore, the combination of dynamic sharding and the Falcon post-quantum signature technique creates a layered strategy that combines cryptographic robustness, scalability, and resilience. This paper provides light on the potential of adaptive blockchain designs to address major scalability and security issues, opening the path for quantum-resilient systems.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: DDoS attacks
+	Schema: dc Element: subject Qualifier: none Value: post-quantum cryptography
+	Schema: dc Element: subject Qualifier: none Value: transaction throughput
+	Schema: dc Element: subject Qualifier: none Value: resource allocation
+	Schema: dc Element: subject Qualifier: none Value: fault tolerance
+	Schema: dc Element: subject Qualifier: none Value: blockchain scalability
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Cryptography
+	Schema: dc Element: source Qualifier: none Value: Cryptography
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Articles_scientifiques/item_0009/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+8 item_0009
+	Loading dublin core from /import/saf/LyRICA_Articles_scientifiques/item_0010/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: SMART Chatbots in the E-learning Domain: A Systematic Literature Review
+	Schema: dc Element: contributor Qualifier: author Value: El Azhari, Khadija
+	Schema: dc Element: contributor Qualifier: author Value: Hilal, Imane
+	Schema: dc Element: contributor Qualifier: author Value: Daoudi, Najima
+	Schema: dc Element: contributor Qualifier: author Value: Ajhoun, Rachida
+	Schema: dc Element: date Qualifier: issued Value: 2023
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.3991/ijim.v17i15.40315
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.3991/ijim.v17i15.40315
+	Schema: dc Element: identifier Qualifier: citation Value: El Azhari, Khadija; Hilal, Imane; Daoudi, Najima; Ajhoun, Rachida (2023). SMART Chatbots in the E-learning Domain: A Systematic Literature Review. International Journal of Interactive Mobile Technologies (iJIM). Vol. 17(15), p. 4-37. https://doi.org/10.3991/ijim.v17i15.40315
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-0082-5438
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-4668-3068
+	Schema: dc Element: description Qualifier: abstract Value: Integrating Artificial Intelligence (AI) technologies implied significant growth in variousdomains. Furthermore, many companies integrate AI technologies into their products toenhance the quality of their services. Chatbots are among the AI technologies widely used inseveral areas, especially E-learning. Chatbots support learners in their learning processes byhelping them to find the appropriate answers to their questions. We aim to conduct a systematicliterature review (SLR) to uncover the use of AI chatbots to offload teachers from repetitive andmassive tasks. This article surveys the literature over the period 2016–2022 on the use of AIchatbots in the E-learning domain as they automatically answer learners’ questions. Thus, weidentify, collect, and synthesize multiple research studies on the application of AI chatbots in theE-learning field. Based on the renowned frameworks, PRISMA and PICO, we have succeeded in(1) Developing our research questions and (2) Automatically implementing a solution based onPython language to analyze selected papers, highlighting research gaps, and opening new windowsto guide our future works. Our study shows that chatbots effectively interact with learners. However, there are some drawbacks: (1) Educational chatbots are still limited in their localKnowledge Base (KB), which makes them unable to answer students’ questions correctly. Thus,Chatbot’s KB needs to be extended through external sources, enabling the chatbot to update itsKB over time, making it rich and saving time. (2) Lack of reliable external sources to enrich thechatbot’s KB and make it up to date. (3) Lack of educational chatbots with smart services suchas speech recognition and sentiment analysis to boost the user experience and make learningeasier…
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: chatbots
+	Schema: dc Element: subject Qualifier: none Value: online learning
+	Schema: dc Element: subject Qualifier: none Value: educational chatbots
+	Schema: dc Element: subject Qualifier: none Value: question answering
+	Schema: dc Element: subject Qualifier: none Value: knowledge base
+	Schema: dc Element: subject Qualifier: none Value: knowledge base enrichment
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: International Journal of Interactive Mobile Technologies (iJIM)
+	Schema: dc Element: source Qualifier: none Value: International Journal of Interactive Mobile Technologies (iJIM)
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Articles_scientifiques/item_0010/contents
+	Bitstream: article.pdf
+Processing handle file: handle
+It appears there is no handle file -- generating one
+9 item_0010
+	Loading dublin core from /import/saf/LyRICA_Articles_scientifiques/item_0011/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Software quality assurance in the era of Agentic AI: a systematic mapping study
+	Schema: dc Element: contributor Qualifier: author Value: Ouaarous, Randa
+	Schema: dc Element: contributor Qualifier: author Value: Hilal, Imane
+	Schema: dc Element: contributor Qualifier: author Value: Mezrioui, Abdellatif
+	Schema: dc Element: date Qualifier: issued Value: 2026
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.3389/fcomp.2026.1936730
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.3389/fcomp.2026.1936730
+	Schema: dc Element: identifier Qualifier: citation Value: Ouaarous, Randa; Hilal, Imane; Mezrioui, Abdellatif (2026). Software quality assurance in the era of Agentic AI: a systematic mapping study. Frontiers in Computer Science. Vol. 8. https://doi.org/10.3389/fcomp.2026.1936730
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-0082-5438
+	Schema: dc Element: description Qualifier: abstract Value: The growing complexity of software systems has increased demand for intelligent solutions in Software Quality Assurance (SQA). Agentic Artificial Intelligence (AI) offers autonomous decision-making, adaptive behavior, and proactive quality improvement, yet its applications across SQA remain fragmented. This systematic mapping study examines Agentic AI integration in SQA, analyzing application distribution, agent characteristics, and supported stakeholder roles to identify coverage, trends, benefits, limitations, and gaps. Following systematic mapping protocols and PRISMA, five digital libraries were searched, retrieving 37 primary studies. Data were classified through frequency analysis and qualitative categorization aligned with Agentic AI behavior, architecture, and autonomy dimensions. Applications concentrate in Product Assurance, mainly test generation and defect management, with fewer studies in Process or Planning activities. Most agents exhibit goal-oriented or diagnostic behaviors, moderate autonomy, and hybrid or multi-agent architectures. Benefits include efficiency, accuracy, and maintainability improvements; limitations involve scalability, generalizability, and transparency. Role coverage focuses on execution-level stakeholders, while managerial and leadership roles receive minimal support. Agentic AI shows potential for strengthening SQA intelligence and adaptability but remains unevenly distributed across activities and roles. Transparency, validation, and leadership support are priority research gaps for developing trustworthy, process-aware Agentic systems across the full SQA lifecycle.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: software quality assurance
+	Schema: dc Element: subject Qualifier: none Value: agentic AI
+	Schema: dc Element: subject Qualifier: none Value: autonomous agents
+	Schema: dc Element: subject Qualifier: none Value: software testing
+	Schema: dc Element: subject Qualifier: none Value: test case generation
+	Schema: dc Element: subject Qualifier: none Value: defect management
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Frontiers in Computer Science
+	Schema: dc Element: source Qualifier: none Value: Frontiers in Computer Science
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Articles_scientifiques/item_0011/contents
+	Bitstream: article.pdf
+Processing handle file: handle
+It appears there is no handle file -- generating one
+10 item_0011
+	Loading dublin core from /import/saf/LyRICA_Articles_scientifiques/item_0012/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: An Annotated Dataset for Sentence Classification from Educational Problem Sets
+	Schema: dc Element: contributor Qualifier: author Value: Benghachoua, Widad
+	Schema: dc Element: contributor Qualifier: author Value: Afifi, Nadia
+	Schema: dc Element: contributor Qualifier: author Value: Hilal, Imane
+	Schema: dc Element: date Qualifier: issued Value: 2026
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.3390/data11100280
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.3390/data11100280
+	Schema: dc Element: identifier Qualifier: citation Value: Benghachoua, Widad; Afifi, Nadia; Hilal, Imane (2026). An Annotated Dataset for Sentence Classification from Educational Problem Sets. Data. Vol. 11(10), p. 280. https://doi.org/10.3390/data11100280
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-0082-5438
+	Schema: dc Element: description Qualifier: abstract Value: High-quality, annotated datasets are crucial for enhancing the application of natural language processing tasks. Nevertheless, in the educational domain, they are limited compared to the vast amount of learning content. In the context of smart learning environments, game-based learning and artificial intelligence technologies enable the development of interactive and engaging learning experiences. In this paper, we provide an annotated dataset for sentence classification from educational problem sets to automate educational content structuring. The initial collection was extracted from the Vaia platform, including 13 disciplines with 91,590 problem sets. A subset of 1678 problem sets was manually labeled using the Doccano tool. Our annotation schema includes four sentence categories: Background, Given Data, Instruction, and Question, which represent the required components of educational problem sets and support escape game design applications. To validate our dataset, deep learning models are tested on the proposed dataset to provide a comparative study. The results demonstrate that a simple transformer architecture, the BERT classifier, achieved the best overall performance with a Macro F1-score of 0.94.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: sentence classification
+	Schema: dc Element: subject Qualifier: none Value: annotated dataset
+	Schema: dc Element: subject Qualifier: none Value: game-based learning
+	Schema: dc Element: subject Qualifier: none Value: BERT
+	Schema: dc Element: subject Qualifier: none Value: annotation scheme
+	Schema: dc Element: subject Qualifier: none Value: smart learning environments
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Data
+	Schema: dc Element: source Qualifier: none Value: Data
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Articles_scientifiques/item_0012/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+11 item_0012
+	Loading dublin core from /import/saf/LyRICA_Articles_scientifiques/item_0013/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Internet of Things for Industry 4.0: A Systematic Literature Review of Technologies, Architectures, Applications, and Challenges
+	Schema: dc Element: contributor Qualifier: author Value: Haqiq, Nasreddine
+	Schema: dc Element: contributor Qualifier: author Value: Zaim, Mounia
+	Schema: dc Element: contributor Qualifier: author Value: Haqiq, Abdelhay
+	Schema: dc Element: contributor Qualifier: author Value: Sbihi, Mohamed
+	Schema: dc Element: contributor Qualifier: author Value: El Ouaazizi, Aziza
+	Schema: dc Element: date Qualifier: issued Value: 2026
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.3390/iot7020046
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.3390/iot7020046
+	Schema: dc Element: identifier Qualifier: citation Value: Haqiq, Nasreddine; Zaim, Mounia; Haqiq, Abdelhay; Sbihi, Mohamed; El Ouaazizi, Aziza (2026). Internet of Things for Industry 4.0: A Systematic Literature Review of Technologies, Architectures, Applications, and Challenges. IoT. Vol. 7(2), p. 46. https://doi.org/10.3390/iot7020046
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-2509-9065
+	Schema: dc Element: description Qualifier: abstract Value: Industry 4.0 is speeding up the move to connected, data-driven, and automated production, where the Internet of Things (IoT) enables sensing, communication, and real-time support for decisions. At the same time, rapid growth in industrial IoT studies has led to scattered technologies, architectures, and results. This paper fills this gap through a systematic literature review on IoT for Industry 4.0. It also helps readers compare methods and choose suitable building blocks for real deployments today. We focus on key technologies, integration architectures, application areas, challenges, trends, and reported benefits. Using PRISMA 2020, we searched five major databases (Scopus, MDPI, IEEE Xplore, ScienceDirect, and Web of Science) for 2020–2025 and found 584 records. After removing duplicates and screening, we kept 96 peer-reviewed studies for detailed analysis. Results show that most studies use a layered stack that combines sensing/actuation, industrial networking, data collection pipelines, and analytics across edge, fog, and cloud resources. MQTT, OPC UA, CoAP, LPWAN, and 5G connectivity are often used for communication, while RAMI 4.0, IIRA, and similar layered models guide system design. Many architectures follow an edge–cloud pattern, with growing focus on digital twin/CPS links and security-by-design. Applications are mainly smart manufacturing, predictive maintenance, and logistics, with added work in energy management, Construction 4.0, and agri-food monitoring. The key barriers remain interoperability, data quality and evaluation gaps, cybersecurity risks, legacy integration, and deployment limits. The review points to future work on edge AI/TinyML, deterministic connectivity, scalable digital twins, trusted data sharing, and sustainable industrial IoT.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: Industrial Internet of Things
+	Schema: dc Element: subject Qualifier: none Value: Industry 4.0
+	Schema: dc Element: subject Qualifier: none Value: IoT architecture
+	Schema: dc Element: subject Qualifier: none Value: edge-cloud architecture
+	Schema: dc Element: subject Qualifier: none Value: fog computing
+	Schema: dc Element: subject Qualifier: none Value: digital twin
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: IoT
+	Schema: dc Element: source Qualifier: none Value: IoT
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Articles_scientifiques/item_0013/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+12 item_0013
+	Loading dublin core from /import/saf/LyRICA_Articles_scientifiques/item_0014/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Machine Learning Models Monitoring in MLOps Context: Metrics and Tools
+	Schema: dc Element: contributor Qualifier: author Value: Bodor, Anas
+	Schema: dc Element: contributor Qualifier: author Value: Hnida, Meriem
+	Schema: dc Element: contributor Qualifier: author Value: Daoudi, Najima
+	Schema: dc Element: date Qualifier: issued Value: 2023
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.3991/ijim.v17i23.43479
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.3991/ijim.v17i23.43479
+	Schema: dc Element: identifier Qualifier: citation Value: Bodor, Anas; Hnida, Meriem; Daoudi, Najima (2023). Machine Learning Models Monitoring in MLOps Context: Metrics and Tools. International Journal of Interactive Mobile Technologies (iJIM). Vol. 17(23), p. 125-139. https://doi.org/10.3991/ijim.v17i23.43479
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-4668-3068
+	Schema: dc Element: description Qualifier: abstract Value: In many machine learning projects, the lack of an effective monitoring system is a worrying issue. This leads to a series of challenges and risks that compromise the quality, reliability and sustainability of models deployed in production. As Machine Learning gains importance in various fields, poorly implemented monitoring represents a major obstacle to realizing its full potential. This article presents a comprehensive guide of machine learning models monitoring metrics and tool used in the MLOps context. The monitoring of metrics is important to evaluate and validate the performance of a machine-learning model, not only throughout the development phase but also during its deployment in the production environment. It enables real-time data to be collected on various metrics. The purpose of monitoring in MLOps context is to identify potential issues and adjustments made accordingly, guaranteeing consistent model quality and reliability. This article provides a comprehensive guide that introduces and explains a wide range of metrics used for continuous monitoring of ML systems at various stages of the MLOps lifecycle. Additionally, it presents a comparative analysis of available monitoring tools, enabling organizations to optimize their performance and ensure the seamless deployment of their machine learning applications. In essence, it underscores the critical importance of continuous monitoring and tailored metrics for ensuring the success and reliability of machine learning systems.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: MLOps
+	Schema: dc Element: subject Qualifier: none Value: monitoring indicators
+	Schema: dc Element: subject Qualifier: none Value: monitoring tools
+	Schema: dc Element: subject Qualifier: none Value: model deployment
+	Schema: dc Element: subject Qualifier: none Value: model quality
+	Schema: dc Element: subject Qualifier: none Value: continuous monitoring
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: International Journal of Interactive Mobile Technologies (iJIM)
+	Schema: dc Element: source Qualifier: none Value: International Journal of Interactive Mobile Technologies (iJIM)
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Articles_scientifiques/item_0014/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+13 item_0014
+	Loading dublin core from /import/saf/LyRICA_Articles_scientifiques/item_0015/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: A Social Profile Ontology to Enhance Learner Experience in MOOCs
+	Schema: dc Element: contributor Qualifier: author Value: Zankadi, Hajar
+	Schema: dc Element: contributor Qualifier: author Value: Hilal, Imane
+	Schema: dc Element: contributor Qualifier: author Value: Idrissi, Abdellah
+	Schema: dc Element: contributor Qualifier: author Value: Daoudi, Najima
+	Schema: dc Element: date Qualifier: issued Value: 2022
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.3991/ijet.v17i04.27389
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.3991/ijet.v17i04.27389
+	Schema: dc Element: identifier Qualifier: citation Value: Zankadi, Hajar; Hilal, Imane; Idrissi, Abdellah; Daoudi, Najima (2022). A Social Profile Ontology to Enhance Learner Experience in MOOCs. International Journal of Emerging Technologies in Learning (iJET). Vol. 17(04), p. 148-170. https://doi.org/10.3991/ijet.v17i04.27389
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-0082-5438
+	Schema: dc Element: identifier Qualifier: orcid Value: 0000-0002-4668-3068
+	Schema: dc Element: description Qualifier: abstract Value: Learners are more active and interactive interactive in social media as they freely express themselves and share their thoughts and feeling which generates much useful information about their characteristics. However, the same learners are not usually interactive in MOOCs as much as they do in social media. Therefore, focusing on the Learner’s social profile is a key component towards a successful and enriched experience of learning. Especially that MOOCs offer the possibility to sign up using social media accounts. Thereby, profile modelling is an essential step to capture the knowledge about the learners. In this paper, we aim to explore the information generated by the learner’s participation in social media and combine it with his characteristics in MOOCs. Our approach is based on implementing an ontological learner profile that combines other ontologies (IMS-LIP standard, FOAF, and SIOC ontology) as well as some of the major concepts that describe a user in social media. The result of our solution is a social profile ontology (SPOnt) that describes the main concepts of a learner in each environment (MOOCs and social media). We rely on ontology mapping and merging techniques to maintain the semantic links between the different concepts of the two implemented ontologies.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe ITQAN
+	Schema: dc Element: subject Qualifier: none Value: MOOCs
+	Schema: dc Element: subject Qualifier: none Value: learner profiles
+	Schema: dc Element: subject Qualifier: none Value: social media
+	Schema: dc Element: subject Qualifier: none Value: student experience
+	Schema: dc Element: subject Qualifier: none Value: ontology integration
+	Schema: dc Element: subject Qualifier: none Value: ontology mapping
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: International Journal of Emerging Technologies in Learning (iJET)
+	Schema: dc Element: source Qualifier: none Value: International Journal of Emerging Technologies in Learning (iJET)
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Articles_scientifiques/item_0015/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+14 item_0015
+	Loading dublin core from /import/saf/LyRICA_Articles_scientifiques/item_0016/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Hybrid Quality-Based Recommender Systems: A Systematic Literature Review
+	Schema: dc Element: contributor Qualifier: author Value: Sabiri, Bihi
+	Schema: dc Element: contributor Qualifier: author Value: Khtira, Amal
+	Schema: dc Element: contributor Qualifier: author Value: El Asri, Bouchra
+	Schema: dc Element: contributor Qualifier: author Value: Rhanoui, Maryem
+	Schema: dc Element: date Qualifier: issued Value: 2025
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.3390/jimaging11010012
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.3390/jimaging11010012
+	Schema: dc Element: identifier Qualifier: citation Value: Sabiri, Bihi; Khtira, Amal; El Asri, Bouchra; Rhanoui, Maryem (2025). Hybrid Quality-Based Recommender Systems: A Systematic Literature Review. Journal of Imaging. Vol. 11(1), p. 12. https://doi.org/10.3390/jimaging11010012
+	Schema: dc Element: description Qualifier: abstract Value: As technology develops, consumer behavior and how people search for what they want are constantly evolving. Online shopping has fundamentally changed the e-commerce industry. Although there are more products available than ever before, only a small portion of them are noticed; as a result, a few items gain disproportionate attention. Recommender systems can help to increase the visibility of lesser-known products. Major technology businesses have adopted these technologies as essential offerings, resulting in better user experiences and more sales. As a result, recommender systems have achieved considerable economic, social, and global advancements. Companies are improving their algorithms with hybrid techniques that combine more recommendation methodologies as these systems are a major research focus. This review provides a thorough examination of several hybrid models by combining ideas from the current research and emphasizing their practical uses, strengths, and limits. The review identifies special problems and opportunities for designing and implementing hybrid recommender systems by focusing on the unique aspects of big data, notably volume, velocity, and variety. Adhering to the Cochrane Handbook and the principles developed by Kitchenham and Charters guarantees that the assessment process is transparent and high in quality. The current aim is to conduct a systematic review of several recent developments in the area of hybrid recommender systems. The study covers the state of the art of the relevant research over the last four years regarding four knowledge bases (ACM, Google Scholar, Scopus, and Springer), as well as all Web of Science articles regardless of their date of publication…
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe MERIDIAN
+	Schema: dc Element: subject Qualifier: none Value: hybrid recommendation
+	Schema: dc Element: subject Qualifier: none Value: recommender systems
+	Schema: dc Element: subject Qualifier: none Value: online shopping
+	Schema: dc Element: subject Qualifier: none Value: e-commerce
+	Schema: dc Element: subject Qualifier: none Value: big data
+	Schema: dc Element: subject Qualifier: none Value: recommendation algorithms
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Journal of Imaging
+	Schema: dc Element: source Qualifier: none Value: Journal of Imaging
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Articles_scientifiques/item_0016/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+15 item_0016
+	Loading dublin core from /import/saf/LyRICA_Articles_scientifiques/item_0017/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: A CNN-BiLSTM Model for Document-Level Sentiment Analysis
+	Schema: dc Element: contributor Qualifier: author Value: Rhanoui, Maryem
+	Schema: dc Element: contributor Qualifier: author Value: Mikram, Mounia
+	Schema: dc Element: contributor Qualifier: author Value: Yousfi, Siham
+	Schema: dc Element: contributor Qualifier: author Value: Barzali, Soukaina
+	Schema: dc Element: date Qualifier: issued Value: 2019
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.3390/make1030048
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.3390/make1030048
+	Schema: dc Element: identifier Qualifier: citation Value: Rhanoui, Maryem; Mikram, Mounia; Yousfi, Siham; Barzali, Soukaina (2019). A CNN-BiLSTM Model for Document-Level Sentiment Analysis. Machine Learning and Knowledge Extraction. Vol. 1(3), p. 832-847. https://doi.org/10.3390/make1030048
+	Schema: dc Element: description Qualifier: abstract Value: Document-level sentiment analysis is a challenging task given the large size of the text, which leads to an abundance of words and opinions, at times contradictory, in the same document. This analysis is particularly useful in analyzing press articles and blog posts about a particular product or company, and it requires a high concentration, especially when the topic being discussed is sensitive. Nevertheless, most existing models and techniques are designed to process short text from social networks and collaborative platforms. In this paper, we propose a combination of Convolutional Neural Networks (CNN) and Bidirectional Long Short-Term Memory (BiLSTM) models, with Doc2vec embedding, suitable for opinion analysis in long texts. The CNN-BiLSTM model is compared with CNN, LSTM, BiLSTM and CNN-LSTM models with Word2vec/Doc2vec embeddings. The Doc2vec with CNN-BiLSTM model was applied on French newspapers articles and outperformed the other models with 90.66% accuracy.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe MERIDIAN
+	Schema: dc Element: subject Qualifier: none Value: document-level sentiment analysis
+	Schema: dc Element: subject Qualifier: none Value: CNN-BiLSTM
+	Schema: dc Element: subject Qualifier: none Value: Doc2Vec
+	Schema: dc Element: subject Qualifier: none Value: word embeddings
+	Schema: dc Element: subject Qualifier: none Value: sentiment analysis
+	Schema: dc Element: subject Qualifier: none Value: CNN-LSTM hybrid model
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Machine Learning and Knowledge Extraction
+	Schema: dc Element: source Qualifier: none Value: Machine Learning and Knowledge Extraction
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Articles_scientifiques/item_0017/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+16 item_0017
+	Loading dublin core from /import/saf/LyRICA_Articles_scientifiques/item_0018/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Supervised classification by thresholds: Application to automated text categorization and opinion mining
+	Schema: dc Element: contributor Qualifier: author Value: Cherif, Walid
+	Schema: dc Element: contributor Qualifier: author Value: Madani, Abdellah
+	Schema: dc Element: contributor Qualifier: author Value: Kissi, Mohamed
+	Schema: dc Element: date Qualifier: issued Value: 2021
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.1002/cpe.6613
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.1002/cpe.6613
+	Schema: dc Element: identifier Qualifier: citation Value: Cherif, Walid; Madani, Abdellah; Kissi, Mohamed (2021). Supervised classification by thresholds: Application to automated text categorization and opinion mining. Concurrency and Computation: Practice and Experience. Vol. 34(4). https://doi.org/10.1002/cpe.6613
+	Schema: dc Element: description Qualifier: abstract Value: Over recent years, the world has experienced explosive growth in the volume of textual data, which makes a manual analysis impossible. Machine learning techniques provided an effective solution to this problem. Due to its capacity to organize the huge and varied amounts of data, it offered valuable insights and it has become an emerging investigative field for the research community. Classification techniques are used to classify data into different classes according to desired criteria. By their simplicity, they give rise to a variety of applications: automated text categorization, opinion mining, and so forth. These processes go through three stages: text representation, features extraction, and the classification process; they still face many difficulties due both to the complex nature of text databases and to the high dimensionality of texts representations. This article presents a new classification approach that learns to classify texts from the most reliable features more accurately. The added advantage of the proposed approach is that it automatically classifies a text without necessarily processing all its features. The experimental results showed that this new classification by thresholds outperforms the state‐of‐the‐art methods. As a result, the obtained f‐measure on automatic text categorization was 95.06% while it is lower on opinion mining.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe MERIDIAN
+	Schema: dc Element: subject Qualifier: none Value: supervised classification
+	Schema: dc Element: subject Qualifier: none Value: threshold-based classification
+	Schema: dc Element: subject Qualifier: none Value: sentiment analysis
+	Schema: dc Element: subject Qualifier: none Value: text representation
+	Schema: dc Element: subject Qualifier: none Value: feature extraction
+	Schema: dc Element: subject Qualifier: none Value: high-dimensional text data
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Concurrency and Computation: Practice and Experience
+	Schema: dc Element: source Qualifier: none Value: Concurrency and Computation: Practice and Experience
+	Schema: dc Element: rights Qualifier: none Value: Accès restreint – métadonnées seules (politique éditeur)
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Articles_scientifiques/item_0018/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+17 item_0018
+	Loading dublin core from /import/saf/LyRICA_Articles_scientifiques/item_0019/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: Investigating Contrastive Pair Learning’s Frontiers in Supervised, Semisupervised, and Self-Supervised Learning
+	Schema: dc Element: contributor Qualifier: author Value: Sabiri, Bihi
+	Schema: dc Element: contributor Qualifier: author Value: Khtira, Amal
+	Schema: dc Element: contributor Qualifier: author Value: El Asri, Bouchra
+	Schema: dc Element: contributor Qualifier: author Value: Rhanoui, Maryem
+	Schema: dc Element: date Qualifier: issued Value: 2024
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.3390/jimaging10080196
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.3390/jimaging10080196
+	Schema: dc Element: identifier Qualifier: citation Value: Sabiri, Bihi; Khtira, Amal; El Asri, Bouchra; Rhanoui, Maryem (2024). Investigating Contrastive Pair Learning’s Frontiers in Supervised, Semisupervised, and Self-Supervised Learning. Journal of Imaging. Vol. 10(8), p. 196. https://doi.org/10.3390/jimaging10080196
+	Schema: dc Element: description Qualifier: abstract Value: In recent years, contrastive learning has been a highly favored method for self-supervised representation learning, which significantly improves the unsupervised training of deep image models. Self-supervised learning is a subset of unsupervised learning in which the learning process is supervised by creating pseudolabels from the data themselves. Using supervised final adjustments after unsupervised pretraining is one way to take the most valuable information from a vast collection of unlabeled data and teach from a small number of labeled instances. This study aims firstly to compare contrastive learning with other traditional learning models; secondly to demonstrate by experimental studies the superiority of contrastive learning during classification; thirdly to fine-tune performance using pretrained models and appropriate hyperparameter selection; and finally to address the challenge of using contrastive learning techniques to produce data representations with semantic meaning that are independent of irrelevant factors like position, lighting, and background. Relying on contrastive techniques, the model efficiently captures meaningful representations by discerning similarities and differences between modified copies of the same image. The proposed strategy, involving unsupervised pretraining followed by supervised fine-tuning, improves the robustness, accuracy, and knowledge extraction of deep image models. The results show that even with a modest 5% of data labeled, the semisupervised model achieves an accuracy of 57.72%. However, the use of supervised learning with a contrastive approach and careful hyperparameter tuning increases accuracy to 85.43%. Further adjustment of the hyperparameters resulted in an excellent accuracy of 88.70%.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe MERIDIAN
+	Schema: dc Element: subject Qualifier: none Value: contrastive learning
+	Schema: dc Element: subject Qualifier: none Value: self-supervised representation learning
+	Schema: dc Element: subject Qualifier: none Value: semi-supervised learning
+	Schema: dc Element: subject Qualifier: none Value: supervised fine-tuning
+	Schema: dc Element: subject Qualifier: none Value: unsupervised pre-training
+	Schema: dc Element: subject Qualifier: none Value: image classification
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Journal of Imaging
+	Schema: dc Element: source Qualifier: none Value: Journal of Imaging
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Articles_scientifiques/item_0019/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+18 item_0019
+	Loading dublin core from /import/saf/LyRICA_Articles_scientifiques/item_0020/dublin_core.xml
+	Schema: dc Element: title Qualifier: none Value: A Multi-Aspect Transformer with Explainable AI for Recognizing Implicit Suicidal and Depressive Risk Indicators
+	Schema: dc Element: contributor Qualifier: author Value: Boujeddaine, Aziz
+	Schema: dc Element: contributor Qualifier: author Value: Khalifi, Hamid
+	Schema: dc Element: contributor Qualifier: author Value: Ghanou, Youssef
+	Schema: dc Element: contributor Qualifier: author Value: Riahi, Sara
+	Schema: dc Element: contributor Qualifier: author Value: Cherif, Walid
+	Schema: dc Element: date Qualifier: issued Value: 2026
+	Schema: dc Element: type Qualifier: none Value: Article scientifique
+	Schema: dc Element: identifier Qualifier: doi Value: 10.3390/info17050442
+	Schema: dc Element: identifier Qualifier: uri Value: https://doi.org/10.3390/info17050442
+	Schema: dc Element: identifier Qualifier: citation Value: Boujeddaine, Aziz; Khalifi, Hamid; Ghanou, Youssef; Riahi, Sara; Cherif, Walid (2026). A Multi-Aspect Transformer with Explainable AI for Recognizing Implicit Suicidal and Depressive Risk Indicators. Information. Vol. 17(5), p. 442. https://doi.org/10.3390/info17050442
+	Schema: dc Element: description Qualifier: abstract Value: Early detection of suicidal ideation and depressive risk remains a critical challenge, particularly when individuals express distress implicitly through metaphorical or obfuscated language. Existing approaches primarily rely on explicit linguistic signals, limiting their effectiveness in real-world settings. This paper proposes a unified multi-aspect transformer-based framework that integrates multi-source learning, multi-task optimization, affective feature fusion, and adversarial training to detect implicit psychological risk indicators in textual data. The model jointly learns suicidal ideation detection, depression severity classification, and perceived threat detection, while incorporating emotional representations derived from valence, arousal, and polarity signals. To improve robustness, an adversarial training strategy is employed to simulate obfuscated expressions, enhancing robustness and generalization under linguistic perturbations. Interpretability is ensured through a hybrid explainable AI approach combining attention mechanisms and SHAP-based feature attribution. Extensive experiments conducted on four benchmark datasets demonstrate that the proposed approach achieves state-of-the-art performance (F1-score = 0.91), with statistically significant improvements over strong baselines. Additional analyses, including ablation studies, adversarial evaluation, and calibration assessment, confirm the effectiveness, robustness, and reliability of the proposed framework. These results highlight the potential of the model for deployment in high-stakes applications such as clinical triage and online risk monitoring, where early and interpretable detection of concealed psychological distress is essential.
+	Schema: dc Element: description Qualifier: affiliation Value: Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle
+	Schema: dc Element: subject Qualifier: none Value: suicidal ideation detection
+	Schema: dc Element: subject Qualifier: none Value: depression severity classification
+	Schema: dc Element: subject Qualifier: none Value: metaphorical language
+	Schema: dc Element: subject Qualifier: none Value: multi-task learning
+	Schema: dc Element: subject Qualifier: none Value: adversarial training
+	Schema: dc Element: subject Qualifier: none Value: explainable AI
+	Schema: dc Element: language Qualifier: iso Value: en
+	Schema: dc Element: publisher Qualifier: none Value: Information
+	Schema: dc Element: source Qualifier: none Value: Information
+	Schema: dc Element: rights Qualifier: none Value: Accès ouvert – CC BY (PDF autorisé)
+	Schema: dc Element: rights Qualifier: uri Value: https://creativecommons.org/licenses/by/4.0/
+	Schema: dc Element: description Qualifier: provenance Value: Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06
+	Processing contents file: /import/saf/LyRICA_Articles_scientifiques/item_0020/contents
+No contents file found - but only metadata files found. Assuming metadata only.
+Processing handle file: handle
+It appears there is no handle file -- generating one
+19 item_0020
+Started: 2026-12-06T10:15:19.526823440Z
+Ended: 2026-12-06T10:15:31.219426757Z
+Elapsed time: 11 secs (11693 msecs)
+The script has completed
+time="2026-12-06T10:15:12Z" level=warning msg="Found orphan containers (esi-dspace-angular, esi-dspace, esi-dspacedb, esi-dspacesolr) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container esi-dspace-cli-run-c0650601e688 Creating 
+ Container esi-dspace-cli-run-c0650601e688 Created 

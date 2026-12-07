@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dublin_core schema="dc">
+  <dcvalue element="title" qualifier="none">Investigating Contrastive Pair Learning’s Frontiers in Supervised, Semisupervised, and Self-Supervised Learning</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Sabiri, Bihi</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Khtira, Amal</dcvalue>
+  <dcvalue element="contributor" qualifier="author">El Asri, Bouchra</dcvalue>
+  <dcvalue element="contributor" qualifier="author">Rhanoui, Maryem</dcvalue>
+  <dcvalue element="date" qualifier="issued">2024</dcvalue>
+  <dcvalue element="type" qualifier="none">Article scientifique</dcvalue>
+  <dcvalue element="identifier" qualifier="doi">10.3390/jimaging10080196</dcvalue>
+  <dcvalue element="identifier" qualifier="uri">https://doi.org/10.3390/jimaging10080196</dcvalue>
+  <dcvalue element="identifier" qualifier="citation">Sabiri, Bihi; Khtira, Amal; El Asri, Bouchra; Rhanoui, Maryem (2024). Investigating Contrastive Pair Learning’s Frontiers in Supervised, Semisupervised, and Self-Supervised Learning. Journal of Imaging. Vol. 10(8), p. 196. https://doi.org/10.3390/jimaging10080196</dcvalue>
+  <dcvalue element="description" qualifier="abstract">In recent years, contrastive learning has been a highly favored method for self-supervised representation learning, which significantly improves the unsupervised training of deep image models. Self-supervised learning is a subset of unsupervised learning in which the learning process is supervised by creating pseudolabels from the data themselves. Using supervised final adjustments after unsupervised pretraining is one way to take the most valuable information from a vast collection of unlabeled data and teach from a small number of labeled instances. This study aims firstly to compare contrastive learning with other traditional learning models; secondly to demonstrate by experimental studies the superiority of contrastive learning during classification; thirdly to fine-tune performance using pretrained models and appropriate hyperparameter selection; and finally to address the challenge of using contrastive learning techniques to produce data representations with semantic meaning that are independent of irrelevant factors like position, lighting, and background. Relying on contrastive techniques, the model efficiently captures meaningful representations by discerning similarities and differences between modified copies of the same image. The proposed strategy, involving unsupervised pretraining followed by supervised fine-tuning, improves the robustness, accuracy, and knowledge extraction of deep image models. The results show that even with a modest 5% of data labeled, the semisupervised model achieves an accuracy of 57.72%. However, the use of supervised learning with a contrastive approach and careful hyperparameter tuning increases accuracy to 85.43%. Further adjustment of the hyperparameters resulted in an excellent accuracy of 88.70%.</dcvalue>
+  <dcvalue element="description" qualifier="affiliation">Laboratoire LyRICA – Informatique, Sciences de données et Intelligence Artificielle — Équipe MERIDIAN</dcvalue>
+  <dcvalue element="subject" qualifier="none">contrastive learning</dcvalue>
+  <dcvalue element="subject" qualifier="none">self-supervised representation learning</dcvalue>
+  <dcvalue element="subject" qualifier="none">semi-supervised learning</dcvalue>
+  <dcvalue element="subject" qualifier="none">supervised fine-tuning</dcvalue>
+  <dcvalue element="subject" qualifier="none">unsupervised pre-training</dcvalue>
+  <dcvalue element="subject" qualifier="none">image classification</dcvalue>
+  <dcvalue element="language" qualifier="iso">en</dcvalue>
+  <dcvalue element="publisher" qualifier="none">Journal of Imaging</dcvalue>
+  <dcvalue element="source" qualifier="none">Journal of Imaging</dcvalue>
+  <dcvalue element="rights" qualifier="none">Accès ouvert – CC BY (PDF autorisé)</dcvalue>
+  <dcvalue element="rights" qualifier="uri">https://creativecommons.org/licenses/by/4.0/</dcvalue>
+  <dcvalue element="description" qualifier="provenance">Import par lots (SAF) – Travail de session ESI Open Repository, 2026-12-06</dcvalue>
+</dublin_core>
